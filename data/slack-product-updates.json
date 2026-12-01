@@ -1,7 +1,46 @@
 {
-  "syncedAt": "2026-11-30T00:29:29.431Z",
+  "syncedAt": "2026-12-01T00:38:24.160Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1796059534.850479",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796059534850479",
+      "name": "We saved more than half a mill dollars $$$ in GMV with Apple RM API in November :money-smell:",
+      "message": "We saved more than half a mill dollars $$$ in GMV with Apple RM API in November :money-smell:\nWith this adoption track it could easily overtake Refund Saver next year :rocket:",
+      "releaseDate": "2026-11-30",
+      "thread": [
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "We saved more than half a mill dollars $$$ in GMV with Apple RM API in November :money-smell:\nWith this adoption track it could easily overtake Refund Saver next year :rocket:",
+          "date": "2026-11-30T17:25:34.850Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CN5BLTNF3/image.png"
+          ]
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "what is the impact of RM being out of beta?\ndo we see a decline?",
+          "date": "2026-11-30T21:04:34.562Z",
+          "images": []
+        }
+      ],
+      "content": "[Yurii Kleimenov]: We saved more than half a mill dollars $$$ in GMV with Apple RM API in November :money-smell:\nWith this adoption track it could easily overtake Refund Saver next year :rocket:\n\n[Maxim Borisik]: what is the impact of RM being out of beta?\ndo we see a decline?",
+      "matchingReplies": [
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "what is the impact of RM being out of beta?\ndo we see a decline?",
+          "date": "2026-11-30T21:04:34.562Z",
+          "images": []
+        }
+      ],
+      "hasTeamMention": false,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CN5BLTNF3/image.png"
+      ]
+    },
     {
       "id": "1795688383.010179",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795688383010179",
@@ -587,14 +626,24 @@
           "text": "perfect upd just before the black friday",
           "date": "2026-11-19T14:40:57.354Z",
           "images": []
+        },
+        {
+          "userId": "U07F3ULE4MA",
+          "userName": "Darina Kobzar",
+          "text": "huge thanks from Philips! they have been waiting for this for a while",
+          "date": "2026-11-30T10:51:53.901Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CNTR765K2/cleanshot_2026-11-30_at_11.50.38_2x.png"
+          ]
         }
       ],
-      "content": "[Ekaterina Surmilo]: *Flow Builder: two new countdown timer modes* :timer_clock: \n\nThe Countdown timer in the Flow Builder has two new options in *Behavior*:\n\n• *Until date.* The timer counts down to a fixed date and time that you set in the builder, for example the end of a Black Friday sale. Pick a time zone so that the sale ends at the same moment for every user. Or select *User’s local time* so that it ends at the same clock time in each user’s own time zone. If a user opens the screen after the end, the timer shows zero.\n• *Developer defined.* Your app sets the end date for each user through a *Timer ID*. Use it for personal offers or trials that end at a different time for each user. Enter the Timer ID in the builder, and your developer passes the end date for that ID through the SDK timer resolver. If the app gives no date, the timer counts down one hour.\nBoth modes also work with these features:\n\n• *On timer end* runs once each time the user opens the screen, also when the end date is already past.\n• Timers with the same Timer ID on different screens share one countdown.\n• The builder doesn’t publish a flow until each timer has a valid end date or Timer ID.\n• *Recreate as flow* keeps the Developer defined timers of legacy paywalls.\n\n\n[Ekaterina Surmilo]: <@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi\n\n[Maxim Borisik]: perfect upd just before the black friday",
+      "content": "[Ekaterina Surmilo]: *Flow Builder: two new countdown timer modes* :timer_clock: \n\nThe Countdown timer in the Flow Builder has two new options in *Behavior*:\n\n• *Until date.* The timer counts down to a fixed date and time that you set in the builder, for example the end of a Black Friday sale. Pick a time zone so that the sale ends at the same moment for every user. Or select *User’s local time* so that it ends at the same clock time in each user’s own time zone. If a user opens the screen after the end, the timer shows zero.\n• *Developer defined.* Your app sets the end date for each user through a *Timer ID*. Use it for personal offers or trials that end at a different time for each user. Enter the Timer ID in the builder, and your developer passes the end date for that ID through the SDK timer resolver. If the app gives no date, the timer counts down one hour.\nBoth modes also work with these features:\n\n• *On timer end* runs once each time the user opens the screen, also when the end date is already past.\n• Timers with the same Timer ID on different screens share one countdown.\n• The builder doesn’t publish a flow until each timer has a valid end date or Timer ID.\n• *Recreate as flow* keeps the Developer defined timers of legacy paywalls.\n\n\n[Ekaterina Surmilo]: <@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi\n\n[Maxim Borisik]: perfect upd just before the black friday\n\n[Darina Kobzar]: huge thanks from Philips! they have been waiting for this for a while",
       "matchingReplies": [],
       "hasTeamMention": true,
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CK7J10C0N/monosnap_adapty_2026-11-19_15-38-48.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL3U1MG6L/monosnap_adapty_2026-11-19_15-38-30.png"
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL3U1MG6L/monosnap_adapty_2026-11-19_15-38-30.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CNTR765K2/cleanshot_2026-11-30_at_11.50.38_2x.png"
       ]
     },
     {
@@ -1165,103 +1214,6 @@
       "hasTeamMention": true,
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CD9R5N98C/hero_16_9_2x.png"
-      ]
-    },
-    {
-      "id": "1793203661.436089",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1793203661436089",
-      "name": "hey guyys! day of the releases I see :)",
-      "message": "hey guyys! day of the releases I see :)\nso we released two things today in flow-builder\n\n1. first one is the 12mo commitment plan!\nit is fully supported inside flow builder, so\nyou can set it up in minutes and use it in ur flow, huge hopes on this one!\nexample is on screen 1\n\nhuge kudos here <@U0BB5T65SF6> and <@U07J9LKBQ5U> for pushing it and helping me to bring it to users\n\n2. second one is very important to flow builder stability plan, as many of you know we had big issues with how flows render in web and on mobile, and team did a really great job with bringing flow builder to the state we have now, and today we finally ship one of the biggest pieces of that plan: on mobile, flows are now laid out with native stacks instead of grids\n\nwhat this means to users: until now, the transformer turned every container into a grid and had to guess the size of each element (how tall a text is, how wide a block is) before the SDK ever drew it, when a guess was off, the device showed something different from what you built: blocks shifted, text got cut off, empty space appeared in odd places, and iOS and Android often disagreed with each other. now every container maps to a SDK stack that just have more flexibility and allows us to build flows more reliably\nscreenshot number two is just an example how much better it is now.\nit is not a silver bullet, and we still have a loads of work ahead of us, but it is another great leap towards big beautiful builder\nand it is not a UI change, it is purely about how builder builts flows\n\nhuge thanks to <@U09UZ0GJYKE>, she helped me a lot to push it through\nand of course <@U08EVBTE69E>, Max supported me on the stability plan all the way through, and huge kudos to him as well!",
-      "releaseDate": "2026-10-28",
-      "thread": [
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "hey guyys! day of the releases I see :)\nso we released two things today in flow-builder\n\n1. first one is the 12mo commitment plan!\nit is fully supported inside flow builder, so\nyou can set it up in minutes and use it in ur flow, huge hopes on this one!\nexample is on screen 1\n\nhuge kudos here <@U0BB5T65SF6> and <@U07J9LKBQ5U> for pushing it and helping me to bring it to users\n\n2. second one is very important to flow builder stability plan, as many of you know we had big issues with how flows render in web and on mobile, and team did a really great job with bringing flow builder to the state we have now, and today we finally ship one of the biggest pieces of that plan: on mobile, flows are now laid out with native stacks instead of grids\n\nwhat this means to users: until now, the transformer turned every container into a grid and had to guess the size of each element (how tall a text is, how wide a block is) before the SDK ever drew it, when a guess was off, the device showed something different from what you built: blocks shifted, text got cut off, empty space appeared in odd places, and iOS and Android often disagreed with each other. now every container maps to a SDK stack that just have more flexibility and allows us to build flows more reliably\nscreenshot number two is just an example how much better it is now.\nit is not a silver bullet, and we still have a loads of work ahead of us, but it is another great leap towards big beautiful builder\nand it is not a UI change, it is purely about how builder builts flows\n\nhuge thanks to <@U09UZ0GJYKE>, she helped me a lot to push it through\nand of course <@U08EVBTE69E>, Max supported me on the stability plan all the way through, and huge kudos to him as well!",
-          "date": "2026-10-28T16:07:41.436Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CCR7WNTJ7/image-1793201054420.png",
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CCG3K18H5/image-1793201342597.png"
-          ]
-        },
-        {
-          "userId": "U9JU5J5RC",
-          "userName": "Vitaly Davydov",
-          "text": "Does 12 months plan work just Adapty SDK?",
-          "date": "2026-10-28T16:37:14.838Z",
-          "images": []
-        },
-        {
-          "userId": "U07J9LKBQ5U",
-          "userName": "Yurii Kleimenov",
-          "text": "<@U0A4F2RSMQQ> <@U0BB5T65SF6> Thanks for making this real so fast!",
-          "date": "2026-10-28T16:39:51.380Z",
-          "images": []
-        },
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "yep, but you gotta have SDK 4.3.0+, I think we have some clients that are using it outside flow builder already, and now they can use it inside flow builder too! \n\nps it is not available in US ",
-          "date": "2026-10-28T16:40:13.348Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "SDK 4.3.1 needed. to be certain\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> great news for us and for builder adoption",
-          "date": "2026-10-29T07:54:56.712Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "great job Denis! you rocking it :chefs-kiss:",
-          "date": "2026-10-29T07:55:42.622Z",
-          "images": []
-        },
-        {
-          "userId": "U09EG3DK4US",
-          "userName": "Polina Ishimbaeva",
-          "text": "<@U0ASWP97F61> This one is definitely for our chinese clients!\ncc <@U09QBBKPGMC>",
-          "date": "2026-10-29T12:52:38.438Z",
-          "images": []
-        },
-        {
-          "userId": "U09EG3DK4US",
-          "userName": "Polina Ishimbaeva",
-          "text": "<@U0A4F2RSMQQ> AMAZING UPDATE! Thank you!!!!",
-          "date": "2026-10-29T12:52:53.480Z",
-          "images": []
-        },
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "thhanks! I'll be on vacation from monday, but if you encounter any problem on flow builder side - tag me, don't be shy",
-          "date": "2026-10-29T13:14:11.302Z",
-          "images": []
-        },
-        {
-          "userId": "U0ASWP97F61",
-          "userName": "Stella Zhao",
-          "text": "Thanks team:extreme-teamwork:",
-          "date": "2026-10-29T13:19:06.857Z",
-          "images": []
-        }
-      ],
-      "content": "[Denis Dolbilin]: hey guyys! day of the releases I see :)\nso we released two things today in flow-builder\n\n1. first one is the 12mo commitment plan!\nit is fully supported inside flow builder, so\nyou can set it up in minutes and use it in ur flow, huge hopes on this one!\nexample is on screen 1\n\nhuge kudos here <@U0BB5T65SF6> and <@U07J9LKBQ5U> for pushing it and helping me to bring it to users\n\n2. second one is very important to flow builder stability plan, as many of you know we had big issues with how flows render in web and on mobile, and team did a really great job with bringing flow builder to the state we have now, and today we finally ship one of the biggest pieces of that plan: on mobile, flows are now laid out with native stacks instead of grids\n\nwhat this means to users: until now, the transformer turned every container into a grid and had to guess the size of each element (how tall a text is, how wide a block is) before the SDK ever drew it, when a guess was off, the device showed something different from what you built: blocks shifted, text got cut off, empty space appeared in odd places, and iOS and Android often disagreed with each other. now every container maps to a SDK stack that just have more flexibility and allows us to build flows more reliably\nscreenshot number two is just an example how much better it is now.\nit is not a silver bullet, and we still have a loads of work ahead of us, but it is another great leap towards big beautiful builder\nand it is not a UI change, it is purely about how builder builts flows\n\nhuge thanks to <@U09UZ0GJYKE>, she helped me a lot to push it through\nand of course <@U08EVBTE69E>, Max supported me on the stability plan all the way through, and huge kudos to him as well!\n\n[Vitaly Davydov]: Does 12 months plan work just Adapty SDK?\n\n[Yurii Kleimenov]: <@U0A4F2RSMQQ> <@U0BB5T65SF6> Thanks for making this real so fast!\n\n[Denis Dolbilin]: yep, but you gotta have SDK 4.3.0+, I think we have some clients that are using it outside flow builder already, and now they can use it inside flow builder too! \n\nps it is not available in US \n\n[Maxim Borisik]: SDK 4.3.1 needed. to be certain\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> great news for us and for builder adoption\n\n[Maxim Borisik]: great job Denis! you rocking it :chefs-kiss:\n\n[Polina Ishimbaeva]: <@U0ASWP97F61> This one is definitely for our chinese clients!\ncc <@U09QBBKPGMC>\n\n[Polina Ishimbaeva]: <@U0A4F2RSMQQ> AMAZING UPDATE! Thank you!!!!\n\n[Denis Dolbilin]: thhanks! I'll be on vacation from monday, but if you encounter any problem on flow builder side - tag me, don't be shy\n\n[Stella Zhao]: Thanks team:extreme-teamwork:",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "SDK 4.3.1 needed. to be certain\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> great news for us and for builder adoption",
-          "date": "2026-10-29T07:54:56.712Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CCR7WNTJ7/image-1793201054420.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CCG3K18H5/image-1793201342597.png"
       ]
     }
   ]
