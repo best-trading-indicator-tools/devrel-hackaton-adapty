@@ -1,7 +1,159 @@
 {
-  "syncedAt": "2026-12-01T00:38:24.160Z",
+  "syncedAt": "2026-12-02T00:33:32.936Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1796145229.982459",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796145229982459",
+      "name": "*Device region and language conditions in flow builder* :earth_africa:",
+      "message": "*Device region and language conditions in flow builder* :earth_africa:\nYour flows can now adapt to where your users are and what language their phone speaks. Show different text, hide or reveal elements, or send people to different screens based on *device region* or *device language*.\n*How it works:*\n*In any condition editor that has platform options (element visibility, conditional actions, conditional text, element states), you’ll now also find Device region* and *Device language*. Pick an operator: _equals_, _does not equal_, _is any of_, or _is none of_. Then choose a country or language from the list, or type in a code.\n*Example:* :us::gb::flag-lr::flag-mm: Users in the US, UK, Liberia, and Myanmar see “miles.” Everyone else sees “km.”\nnote: works on sdk 4.0+, no sdk update needed. the region comes from the device settings\ndocs: <https://adapty.io/docs/onboarding-element-visibility#show-an-element-by-device-region-or-language|adapty.io/docs/onboarding-element-visibility#…> · <https://adapty.io/docs/onboarding-actions#route-users-by-device-language-or-region|adapty.io/docs/onboarding-actions#…>",
+      "releaseDate": "2026-12-01",
+      "thread": [
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "*Device region and language conditions in flow builder* :earth_africa:\nYour flows can now adapt to where your users are and what language their phone speaks. Show different text, hide or reveal elements, or send people to different screens based on *device region* or *device language*.\n*How it works:*\n*In any condition editor that has platform options (element visibility, conditional actions, conditional text, element states), you’ll now also find Device region* and *Device language*. Pick an operator: _equals_, _does not equal_, _is any of_, or _is none of_. Then choose a country or language from the list, or type in a code.\n*Example:* :us::gb::flag-lr::flag-mm: Users in the US, UK, Liberia, and Myanmar see “miles.” Everyone else sees “km.”\nnote: works on sdk 4.0+, no sdk update needed. the region comes from the device settings\ndocs: <https://adapty.io/docs/onboarding-element-visibility#show-an-element-by-device-region-or-language|adapty.io/docs/onboarding-element-visibility#…> · <https://adapty.io/docs/onboarding-actions#route-users-by-device-language-or-region|adapty.io/docs/onboarding-actions#…>",
+          "date": "2026-12-01T17:13:49.982Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CN9RMA1NF/02-language-action.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CNE3ZEG94/01-region-visibility.png"
+          ]
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
+          "date": "2026-12-01T17:15:13.829Z",
+          "images": []
+        }
+      ],
+      "content": "[Ekaterina Surmilo]: *Device region and language conditions in flow builder* :earth_africa:\nYour flows can now adapt to where your users are and what language their phone speaks. Show different text, hide or reveal elements, or send people to different screens based on *device region* or *device language*.\n*How it works:*\n*In any condition editor that has platform options (element visibility, conditional actions, conditional text, element states), you’ll now also find Device region* and *Device language*. Pick an operator: _equals_, _does not equal_, _is any of_, or _is none of_. Then choose a country or language from the list, or type in a code.\n*Example:* :us::gb::flag-lr::flag-mm: Users in the US, UK, Liberia, and Myanmar see “miles.” Everyone else sees “km.”\nnote: works on sdk 4.0+, no sdk update needed. the region comes from the device settings\ndocs: <https://adapty.io/docs/onboarding-element-visibility#show-an-element-by-device-region-or-language|adapty.io/docs/onboarding-element-visibility#…> · <https://adapty.io/docs/onboarding-actions#route-users-by-device-language-or-region|adapty.io/docs/onboarding-actions#…>\n\n[Ekaterina Surmilo]: <@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CN9RMA1NF/02-language-action.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CNE3ZEG94/01-region-visibility.png"
+      ]
+    },
+    {
+      "id": "1796121395.103569",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796121395103569",
+      "name": ":twisted_rightwards_arrows: Flow Builder: copy a flow to another app",
+      "message": ":twisted_rightwards_arrows: Flow Builder: copy a flow to another app\n\nYou can now copy a flow to another app in the same account, so there’s no need to rebuild it by hand. The copy is a new unpublished draft in the app you pick, and the original flow stays the same.\n\nAvailable in both dashboards (screenshots below):\n• <http://app.adapty.io|app.adapty.io>: the builder “…” menu or the flow list row menu → Duplicate to another app → pick an app in the modal.\n• <http://new-app.adapty.io|new-app.adapty.io>: the flow list row menu → Duplicate to another app → pick an app in the submenu.\n\nAfter the copy, a “Flow copied to “ toast shows up, and Open switches you to the copy.\n\nGood to know:\n• Screens, styles, variables and localizations are copied.\n• Products aren’t copied, so bind them in the copy before you publish. Custom fonts are added to the new app automatically. If that app already has a different font with the same name, the copy uses the system font. Import review lists everything to check.\n\nFor developers and agents:\n• CLI: already available in `adapty` 0.36.0: `adapty flows duplicate FLOW --app &lt;source&gt; --to-app &lt;target&gt;`.\n• The flow-generator skill and the docs are updated.\n• MCP: coming soon.",
+      "releaseDate": "2026-12-01",
+      "thread": [
+        {
+          "userId": "U08JY3U9S7P",
+          "userName": "Lera Eroshevich",
+          "text": ":twisted_rightwards_arrows: Flow Builder: copy a flow to another app\n\nYou can now copy a flow to another app in the same account, so there’s no need to rebuild it by hand. The copy is a new unpublished draft in the app you pick, and the original flow stays the same.\n\nAvailable in both dashboards (screenshots below):\n• <http://app.adapty.io|app.adapty.io>: the builder “…” menu or the flow list row menu → Duplicate to another app → pick an app in the modal.\n• <http://new-app.adapty.io|new-app.adapty.io>: the flow list row menu → Duplicate to another app → pick an app in the submenu.\n\nAfter the copy, a “Flow copied to “ toast shows up, and Open switches you to the copy.\n\nGood to know:\n• Screens, styles, variables and localizations are copied.\n• Products aren’t copied, so bind them in the copy before you publish. Custom fonts are added to the new app automatically. If that app already has a different font with the same name, the copy uses the system font. Import review lists everything to check.\n\nFor developers and agents:\n• CLI: already available in `adapty` 0.36.0: `adapty flows duplicate FLOW --app &lt;source&gt; --to-app &lt;target&gt;`.\n• The flow-generator skill and the docs are updated.\n• MCP: coming soon.",
+          "date": "2026-12-01T10:36:35.103Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CP6CFLWGG/image.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CNA2K6Z7G/image.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CN5QGSM9R/image.png"
+          ]
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> finally!",
+          "date": "2026-12-01T11:05:29.606Z",
+          "images": []
+        },
+        {
+          "userId": "U08JY3U9S7P",
+          "userName": "Lera Eroshevich",
+          "text": "Copying a flow to another app is now supported in Adapty MCP too",
+          "date": "2026-12-01T13:41:49.514Z",
+          "images": []
+        }
+      ],
+      "content": "[Lera Eroshevich]: :twisted_rightwards_arrows: Flow Builder: copy a flow to another app\n\nYou can now copy a flow to another app in the same account, so there’s no need to rebuild it by hand. The copy is a new unpublished draft in the app you pick, and the original flow stays the same.\n\nAvailable in both dashboards (screenshots below):\n• <http://app.adapty.io|app.adapty.io>: the builder “…” menu or the flow list row menu → Duplicate to another app → pick an app in the modal.\n• <http://new-app.adapty.io|new-app.adapty.io>: the flow list row menu → Duplicate to another app → pick an app in the submenu.\n\nAfter the copy, a “Flow copied to “ toast shows up, and Open switches you to the copy.\n\nGood to know:\n• Screens, styles, variables and localizations are copied.\n• Products aren’t copied, so bind them in the copy before you publish. Custom fonts are added to the new app automatically. If that app already has a different font with the same name, the copy uses the system font. Import review lists everything to check.\n\nFor developers and agents:\n• CLI: already available in `adapty` 0.36.0: `adapty flows duplicate FLOW --app &lt;source&gt; --to-app &lt;target&gt;`.\n• The flow-generator skill and the docs are updated.\n• MCP: coming soon.\n\n[Maxim Borisik]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> finally!\n\n[Lera Eroshevich]: Copying a flow to another app is now supported in Adapty MCP too",
+      "matchingReplies": [
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> finally!",
+          "date": "2026-12-01T11:05:29.606Z",
+          "images": []
+        }
+      ],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CP6CFLWGG/image.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CNA2K6Z7G/image.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CN5QGSM9R/image.png"
+      ]
+    },
+    {
+      "id": "1796115185.073669",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796115185073669",
+      "name": "hey guys! sooo here comes the final part of our formulas feature in builder",
+      "message": "hey guys! sooo here comes the final part of our formulas feature in builder\n\n*formulas v2: product prices, per-period prices and dates* in flow builder\n• builder: a formula can now read the price of any product from your adapty catalog, even one the screen doesn’t show, so you can show “save $X a year vs weekly”. per-period prices too: `prod_price_per_day`, `_per_week`, `_per_month` and `_per_year` for a catalog product or the selected product of a group.\n• builder: new date formulas and date variables: `today()`, `addDays`, `addWeeks`, `addMonths`, `addYears`, `addOfferDuration`, and `daysBetween`, `weeksBetween`, `monthsBetween`, `yearsBetween` for countdowns like “your trial ends in 7 days”. date variables also get “is empty” and “is not empty” in conditions.\n• builder: the expression field shows each reference as a chip with its name, the list offers only what fits at the cursor, and preview calculates the result from initial values and product prices.\n• skills: the flow-generator skill writes catalog prices, per-period prices and date formulas: ask your agent for a paywall that shows the annual savings or a trial countdown.\n• note: no sdk change needed; a published flow gets it on its next publish.\n• docs: <https://adapty.io/docs/flow-formulas>",
+      "releaseDate": "2026-12-01",
+      "thread": [
+        {
+          "userId": "U0A4F2RSMQQ",
+          "userName": "Denis Dolbilin",
+          "text": "hey guys! sooo here comes the final part of our formulas feature in builder\n\n*formulas v2: product prices, per-period prices and dates* in flow builder\n• builder: a formula can now read the price of any product from your adapty catalog, even one the screen doesn’t show, so you can show “save $X a year vs weekly”. per-period prices too: `prod_price_per_day`, `_per_week`, `_per_month` and `_per_year` for a catalog product or the selected product of a group.\n• builder: new date formulas and date variables: `today()`, `addDays`, `addWeeks`, `addMonths`, `addYears`, `addOfferDuration`, and `daysBetween`, `weeksBetween`, `monthsBetween`, `yearsBetween` for countdowns like “your trial ends in 7 days”. date variables also get “is empty” and “is not empty” in conditions.\n• builder: the expression field shows each reference as a chip with its name, the list offers only what fits at the cursor, and preview calculates the result from initial values and product prices.\n• skills: the flow-generator skill writes catalog prices, per-period prices and date formulas: ask your agent for a paywall that shows the annual savings or a trial countdown.\n• note: no sdk change needed; a published flow gets it on its next publish.\n• docs: <https://adapty.io/docs/flow-formulas>",
+          "date": "2026-12-01T08:53:05.073Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CNASAJY82/formulas-canvas.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CN93CSD7Y/formulas-device.png"
+          ]
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "coool!\ncan we do BMI?",
+          "date": "2026-12-01T08:53:41.667Z",
+          "images": []
+        },
+        {
+          "userId": "U0A4F2RSMQQ",
+          "userName": "Denis Dolbilin",
+          "text": "yep, BMI was available in v1 already!",
+          "date": "2026-12-01T08:55:12.300Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "<!subteam^S07BZPQDBUJ> everything now can be calculated within flow builder- BMI / Dates / Price etc etc",
+          "date": "2026-12-01T11:05:52.226Z",
+          "images": []
+        },
+        {
+          "userId": "U09EG3DK4US",
+          "userName": "Polina Ishimbaeva",
+          "text": "сс <@U09RF6V1YHM> <@U0A266T9SJE> Mobiversite :fire:",
+          "date": "2026-12-01T11:19:36.117Z",
+          "images": []
+        },
+        {
+          "userId": "U0A4F2RSMQQ",
+          "userName": "Denis Dolbilin",
+          "text": "afaik, they also want a BMI slider, I will do it soon",
+          "date": "2026-12-01T12:34:23.246Z",
+          "images": []
+        }
+      ],
+      "content": "[Denis Dolbilin]: hey guys! sooo here comes the final part of our formulas feature in builder\n\n*formulas v2: product prices, per-period prices and dates* in flow builder\n• builder: a formula can now read the price of any product from your adapty catalog, even one the screen doesn’t show, so you can show “save $X a year vs weekly”. per-period prices too: `prod_price_per_day`, `_per_week`, `_per_month` and `_per_year` for a catalog product or the selected product of a group.\n• builder: new date formulas and date variables: `today()`, `addDays`, `addWeeks`, `addMonths`, `addYears`, `addOfferDuration`, and `daysBetween`, `weeksBetween`, `monthsBetween`, `yearsBetween` for countdowns like “your trial ends in 7 days”. date variables also get “is empty” and “is not empty” in conditions.\n• builder: the expression field shows each reference as a chip with its name, the list offers only what fits at the cursor, and preview calculates the result from initial values and product prices.\n• skills: the flow-generator skill writes catalog prices, per-period prices and date formulas: ask your agent for a paywall that shows the annual savings or a trial countdown.\n• note: no sdk change needed; a published flow gets it on its next publish.\n• docs: <https://adapty.io/docs/flow-formulas>\n\n[Maxim Borisik]: coool!\ncan we do BMI?\n\n[Denis Dolbilin]: yep, BMI was available in v1 already!\n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> everything now can be calculated within flow builder- BMI / Dates / Price etc etc\n\n[Polina Ishimbaeva]: сс <@U09RF6V1YHM> <@U0A266T9SJE> Mobiversite :fire:\n\n[Denis Dolbilin]: afaik, they also want a BMI slider, I will do it soon",
+      "matchingReplies": [
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "<!subteam^S07BZPQDBUJ> everything now can be calculated within flow builder- BMI / Dates / Price etc etc",
+          "date": "2026-12-01T11:05:52.226Z",
+          "images": []
+        }
+      ],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CNASAJY82/formulas-canvas.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CN93CSD7Y/formulas-device.png"
+      ]
+    },
     {
       "id": "1796059534.850479",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796059534850479",
@@ -24,9 +176,23 @@
           "text": "what is the impact of RM being out of beta?\ndo we see a decline?",
           "date": "2026-11-30T21:04:34.562Z",
           "images": []
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "<@U08EVBTE69E> Actually the API is still in Beta. Speaking regarding version of RM they released in ASC its still quite limited and we I don’t see a decline of API usage. ",
+          "date": "2026-12-01T08:46:37.994Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "interesting… great to hear",
+          "date": "2026-12-01T08:48:37.851Z",
+          "images": []
         }
       ],
-      "content": "[Yurii Kleimenov]: We saved more than half a mill dollars $$$ in GMV with Apple RM API in November :money-smell:\nWith this adoption track it could easily overtake Refund Saver next year :rocket:\n\n[Maxim Borisik]: what is the impact of RM being out of beta?\ndo we see a decline?",
+      "content": "[Yurii Kleimenov]: We saved more than half a mill dollars $$$ in GMV with Apple RM API in November :money-smell:\nWith this adoption track it could easily overtake Refund Saver next year :rocket:\n\n[Maxim Borisik]: what is the impact of RM being out of beta?\ndo we see a decline?\n\n[Yurii Kleimenov]: <@U08EVBTE69E> Actually the API is still in Beta. Speaking regarding version of RM they released in ASC its still quite limited and we I don’t see a decline of API usage. \n\n[Maxim Borisik]: interesting… great to hear",
       "matchingReplies": [
         {
           "userId": "U08EVBTE69E",
@@ -1078,142 +1244,6 @@
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CH1FECM16/image.png",
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CGNFFLP8W/image.png"
-      ]
-    },
-    {
-      "id": "1793923024.145299",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1793923024145299",
-      "name": "Heey team! Screen transitions are now available in Flow Builder :clapper:",
-      "message": "Heey team! Screen transitions are now available in Flow Builder :clapper:\n\nThe Navigate to Screen action now lets you choose how the next screen appears:\n• Push\n• Slide in\n• Slide out\n• Fade through\n• None\nFor each one you can set the direction, easing (including a soft bounce), duration, and delay. A live preview plays right in the action settings.\n\nTransitions run on iOS and Android. Back plays the same transition in reverse, with no delay.",
-      "releaseDate": "2026-11-05",
-      "thread": [
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "Heey team! Screen transitions are now available in Flow Builder :clapper:\n\nThe Navigate to Screen action now lets you choose how the next screen appears:\n• Push\n• Slide in\n• Slide out\n• Fade through\n• None\nFor each one you can set the direction, easing (including a soft bounce), duration, and delay. A live preview plays right in the action settings.\n\nTransitions run on iOS and Android. Back plays the same transition in reverse, with no delay.",
-          "date": "2026-11-05T23:57:04.145Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CG74RRMK2/image.png"
-          ]
-        },
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "<!subteam^S03KM96DV0U> <@U0A3NG4G5E3> <@U03Q2R7AGLA> fyi",
-          "date": "2026-11-06T07:00:03.752Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> fyi!\n<@U0ASWP97F61> i think vocalbeats wanted it",
-          "date": "2026-11-06T08:11:58.099Z",
-          "images": []
-        },
-        {
-          "userId": "U0ASWP97F61",
-          "userName": "Stella Zhao",
-          "text": "Will add to my workshop",
-          "date": "2026-11-06T08:12:33.905Z",
-          "images": []
-        },
-        {
-          "userId": "U07F3ULE4MA",
-          "userName": "Darina Kobzar",
-          "text": "will inform future moments",
-          "date": "2026-11-08T14:54:05.916Z",
-          "images": []
-        }
-      ],
-      "content": "[Andrii Hermanov]: Heey team! Screen transitions are now available in Flow Builder :clapper:\n\nThe Navigate to Screen action now lets you choose how the next screen appears:\n• Push\n• Slide in\n• Slide out\n• Fade through\n• None\nFor each one you can set the direction, easing (including a soft bounce), duration, and delay. A live preview plays right in the action settings.\n\nTransitions run on iOS and Android. Back plays the same transition in reverse, with no delay.\n\n[Andrii Hermanov]: <!subteam^S03KM96DV0U> <@U0A3NG4G5E3> <@U03Q2R7AGLA> fyi\n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> fyi!\n<@U0ASWP97F61> i think vocalbeats wanted it\n\n[Stella Zhao]: Will add to my workshop\n\n[Darina Kobzar]: will inform future moments",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> fyi!\n<@U0ASWP97F61> i think vocalbeats wanted it",
-          "date": "2026-11-06T08:11:58.099Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CG74RRMK2/image.png"
-      ]
-    },
-    {
-      "id": "1793634412.358299",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1793634412358299",
-      "name": "Hey team",
-      "message": "Hey team\n*Offer prices in flow builder got smarter* :moneybag:\n\nWhat's new:\n• offer_price_per_day / week / month / year - the intro offer price broken down per period\n• \"first week $1.99 - only $0.29 a day\" now builds itself\n• works in text and in conditions\n\nAnd some fixes\n• offer_billing_period and offer_full_duration were empty on devices (on iOS the whole line disappeared)\n• now \"1 week free, then $79.99 a year\" shows up as it should",
-      "releaseDate": "2026-11-02",
-      "thread": [
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "Hey team\n*Offer prices in flow builder got smarter* :moneybag:\n\nWhat's new:\n• offer_price_per_day / week / month / year - the intro offer price broken down per period\n• \"first week $1.99 - only $0.29 a day\" now builds itself\n• works in text and in conditions\n\nAnd some fixes\n• offer_billing_period and offer_full_duration were empty on devices (on iOS the whole line disappeared)\n• now \"1 week free, then $79.99 a year\" shows up as it should",
-          "date": "2026-11-02T15:46:52.358Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CE5R7MASW/image.png"
-          ]
-        },
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "and of course flows published before the fix need a republish\n<!subteam^S03KM96DV0U> fyi",
-          "date": "2026-11-02T15:49:39.171Z",
-          "images": []
-        },
-        {
-          "userId": "U0BB5T65SF6",
-          "userName": "Kamil Lotfullin",
-          "text": "true legend, <@U0903TFULQ3>! well done!",
-          "date": "2026-11-03T08:57:10.512Z",
-          "images": []
-        }
-      ],
-      "content": "[Andrii Hermanov]: Hey team\n*Offer prices in flow builder got smarter* :moneybag:\n\nWhat's new:\n• offer_price_per_day / week / month / year - the intro offer price broken down per period\n• \"first week $1.99 - only $0.29 a day\" now builds itself\n• works in text and in conditions\n\nAnd some fixes\n• offer_billing_period and offer_full_duration were empty on devices (on iOS the whole line disappeared)\n• now \"1 week free, then $79.99 a year\" shows up as it should\n\n[Andrii Hermanov]: and of course flows published before the fix need a republish\n<!subteam^S03KM96DV0U> fyi\n\n[Kamil Lotfullin]: true legend, <@U0903TFULQ3>! well done!",
-      "matchingReplies": [],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CE5R7MASW/image.png"
-      ]
-    },
-    {
-      "id": "1793273802.588259",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1793273802588259",
-      "name": "Hey there! Here are some cool updates from the Core team :okak:",
-      "message": "Hey there! Here are some cool updates from the Core team :okak:\n\n_Apple Retention Messaging_ :money-smell:\n\n• New metrics per message: Saved users, Save rate (no cancel within 24h) and Saved revenue. You see whether a message works the next day, not after the next billing.\n• Title above the image in Default messages (Apple’s headerPosition) <!subteam^S07BZPQDBUJ> I remember some of your clients asked about it.\n\nDocs: <https://adapty.io/docs/retention-messaging-analytics|adapty.io/docs/retention-messaging-analytics> <https://adapty.io/docs/retention-messaging-create#content|adapty.io/docs/retention-messaging-create#…>\n\n_What’s next &amp; coming soon:_ overview charts, bullet images, metrics by product and offer, segmentation, A/B tests of messages, clearer message and locale statuses. Stay tuned :eyes:\n\n_SmakApps requests about A/B testing_ :handshake:\n\nSmakApps re-signed with a list of A/B asks due by the end of Q4. Everything Core owed for the contract renewal is in prod: Users and Installs per A/B variant, test, variant and Flow in purchase events for integrations, fixes for Duplicate and drafts, View metrics for archived tests. <@U07H1ESAH6K> fyi\n\nHuge thanks to <@U0ACSQAKJA1> <@U08ASB4GYR4> <@U0A3M160RB4> <@U0AQZG23D62>",
-      "releaseDate": "2026-10-29",
-      "thread": [
-        {
-          "userId": "U07J9LKBQ5U",
-          "userName": "Yurii Kleimenov",
-          "text": "Hey there! Here are some cool updates from the Core team :okak:\n\n_Apple Retention Messaging_ :money-smell:\n\n• New metrics per message: Saved users, Save rate (no cancel within 24h) and Saved revenue. You see whether a message works the next day, not after the next billing.\n• Title above the image in Default messages (Apple’s headerPosition) <!subteam^S07BZPQDBUJ> I remember some of your clients asked about it.\n\nDocs: <https://adapty.io/docs/retention-messaging-analytics|adapty.io/docs/retention-messaging-analytics> <https://adapty.io/docs/retention-messaging-create#content|adapty.io/docs/retention-messaging-create#…>\n\n_What’s next &amp; coming soon:_ overview charts, bullet images, metrics by product and offer, segmentation, A/B tests of messages, clearer message and locale statuses. Stay tuned :eyes:\n\n_SmakApps requests about A/B testing_ :handshake:\n\nSmakApps re-signed with a list of A/B asks due by the end of Q4. Everything Core owed for the contract renewal is in prod: Users and Installs per A/B variant, test, variant and Flow in purchase events for integrations, fixes for Duplicate and drafts, View metrics for archived tests. <@U07H1ESAH6K> fyi\n\nHuge thanks to <@U0ACSQAKJA1> <@U08ASB4GYR4> <@U0A3M160RB4> <@U0AQZG23D62>",
-          "date": "2026-10-29T11:36:42.588Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CD9R5N98C/hero_16_9_2x.png"
-          ]
-        },
-        {
-          "userId": "U07H1ESAH6K",
-          "userName": "Sofia Pikuleva",
-          "text": "HUGE thanks! Bravo!",
-          "date": "2026-10-29T12:01:12.452Z",
-          "images": []
-        },
-        {
-          "userId": "U09EG3DK4US",
-          "userName": "Polina Ishimbaeva",
-          "text": "<!subteam^S0B8JGJ5QAW> and <@U07H1ESAH6K> Team, thank you! :hearts: Sincerely, altogether we managed to retain a client worth $300k/yr and they continue to grow. And WE, without any doubt, are a part of their growth :rocket:",
-          "date": "2026-10-29T13:03:19.740Z",
-          "images": []
-        }
-      ],
-      "content": "[Yurii Kleimenov]: Hey there! Here are some cool updates from the Core team :okak:\n\n_Apple Retention Messaging_ :money-smell:\n\n• New metrics per message: Saved users, Save rate (no cancel within 24h) and Saved revenue. You see whether a message works the next day, not after the next billing.\n• Title above the image in Default messages (Apple’s headerPosition) <!subteam^S07BZPQDBUJ> I remember some of your clients asked about it.\n\nDocs: <https://adapty.io/docs/retention-messaging-analytics|adapty.io/docs/retention-messaging-analytics> <https://adapty.io/docs/retention-messaging-create#content|adapty.io/docs/retention-messaging-create#…>\n\n_What’s next &amp; coming soon:_ overview charts, bullet images, metrics by product and offer, segmentation, A/B tests of messages, clearer message and locale statuses. Stay tuned :eyes:\n\n_SmakApps requests about A/B testing_ :handshake:\n\nSmakApps re-signed with a list of A/B asks due by the end of Q4. Everything Core owed for the contract renewal is in prod: Users and Installs per A/B variant, test, variant and Flow in purchase events for integrations, fixes for Duplicate and drafts, View metrics for archived tests. <@U07H1ESAH6K> fyi\n\nHuge thanks to <@U0ACSQAKJA1> <@U08ASB4GYR4> <@U0A3M160RB4> <@U0AQZG23D62>\n\n[Sofia Pikuleva]: HUGE thanks! Bravo!\n\n[Polina Ishimbaeva]: <!subteam^S0B8JGJ5QAW> and <@U07H1ESAH6K> Team, thank you! :hearts: Sincerely, altogether we managed to retain a client worth $300k/yr and they continue to grow. And WE, without any doubt, are a part of their growth :rocket:",
-      "matchingReplies": [],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CD9R5N98C/hero_16_9_2x.png"
       ]
     }
   ]
