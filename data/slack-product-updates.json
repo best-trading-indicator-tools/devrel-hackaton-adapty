@@ -1,7 +1,88 @@
 {
-  "syncedAt": "2026-12-04T00:39:18.237Z",
+  "syncedAt": "2026-12-05T00:25:30.561Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1796389670.153159",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796389670153159",
+      "name": "*_A_daptive layout for iPad, iPhone Duo, tablets etc.* :boom:",
+      "message": "*_A_daptive layout for iPad, iPhone Duo, tablets etc.* :boom:\n\nUntil now a paywall on an iPad was the phone layout stretched wide: plan cards in one tall column, lots of empty space. Now a container can turn from a column into a row on wide screens and stay a column on phones.\n\n_How it works:_\n• Select a Vertical or Horizontal container and tick _Adaptive direction_ in its Layout section\n• From 600 pt wide the container takes the other direction: a column becomes a row, a row becomes a column. One fixed breakpoint, nothing to tune\n• Phones keep exactly the layout you designed. iPads, Android tablets, unfolded foldables and turned phones get the wide one\n• Pick an iPad or a tablet in the preview device menu to see it before publishing\n\n_Good to know:_\n• SDK: lays out as designed on `iOS 4.6.0+` and `Android 4.5.0+`. `iOS 4.4–4.5` and `Android 4.1–4.4` also turn the container but may lay it out a bit differently. Older SDKs keep the phone layout, so the screen still works everywhere\n• Works with the gap distribution only: ticking the box switches the container to gap\n• Not available on Free containers\n• Set it on the element itself: a state (selected, custom) can’t turn it on or off\n\n_For agents_: it’s `layout.adaptive` in the flow config, so the CLI and MCP already write it. The `flow-generator` and `flow-audit` skills know it, and the docs cover it.",
+      "releaseDate": "2026-12-04",
+      "thread": [
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "*_A_daptive layout for iPad, iPhone Duo, tablets etc.* :boom:\n\nUntil now a paywall on an iPad was the phone layout stretched wide: plan cards in one tall column, lots of empty space. Now a container can turn from a column into a row on wide screens and stay a column on phones.\n\n_How it works:_\n• Select a Vertical or Horizontal container and tick _Adaptive direction_ in its Layout section\n• From 600 pt wide the container takes the other direction: a column becomes a row, a row becomes a column. One fixed breakpoint, nothing to tune\n• Phones keep exactly the layout you designed. iPads, Android tablets, unfolded foldables and turned phones get the wide one\n• Pick an iPad or a tablet in the preview device menu to see it before publishing\n\n_Good to know:_\n• SDK: lays out as designed on `iOS 4.6.0+` and `Android 4.5.0+`. `iOS 4.4–4.5` and `Android 4.1–4.4` also turn the container but may lay it out a bit differently. Older SDKs keep the phone layout, so the screen still works everywhere\n• Works with the gap distribution only: ticking the box switches the container to gap\n• Not available on Free containers\n• Set it on the element itself: a state (selected, custom) can’t turn it on or off\n\n_For agents_: it’s `layout.adaptive` in the flow config, so the CLI and MCP already write it. The `flow-generator` and `flow-audit` skills know it, and the docs cover it.",
+          "date": "2026-12-04T13:07:50.153Z",
+          "images": []
+        },
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi guys",
+          "date": "2026-12-04T13:09:20.732Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "great job Andrii!!\n\ncan you share more examples pls? to get the power of it better ",
+          "date": "2026-12-04T13:11:38.669Z",
+          "images": []
+        },
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "Just look at these paywalls :raised_hands:\nOf course, there are a great many possibilities and variations in terms of what you can do",
+          "date": "2026-12-04T14:13:58.812Z",
+          "images": []
+        },
+        {
+          "userId": "U06K36L6CTB",
+          "userName": "Victoria Kharlan",
+          "text": "Any links to the docs? :point_right::point_left:",
+          "date": "2026-12-04T15:06:08.471Z",
+          "images": []
+        },
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "sure :raised_hands:\n<https://adapty.io/docs/ru/manage-paywall-ui-elements#adaptive-direction|adapty.io/docs/ru/manage-paywall-ui-elements#…>",
+          "date": "2026-12-04T15:10:17.970Z",
+          "images": []
+        },
+        {
+          "userId": "U09QBBKPGMC",
+          "userName": "Elena Robakidze",
+          "text": "Hi <@U0903TFULQ3> thanks for sharing! Our DevRel in China asks why there is an empty part here, should it be like that?",
+          "date": "2026-12-04T16:19:56.384Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CQEKB7AHE/image_20261204171134_447_1153.jpg"
+          ]
+        },
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "Hi <@U09QBBKPGMC> it’s safe area on iPhone Duo\nYou can turn off it if you wanna",
+          "date": "2026-12-04T16:27:20.371Z",
+          "images": []
+        }
+      ],
+      "content": "[Andrii Hermanov]: *_A_daptive layout for iPad, iPhone Duo, tablets etc.* :boom:\n\nUntil now a paywall on an iPad was the phone layout stretched wide: plan cards in one tall column, lots of empty space. Now a container can turn from a column into a row on wide screens and stay a column on phones.\n\n_How it works:_\n• Select a Vertical or Horizontal container and tick _Adaptive direction_ in its Layout section\n• From 600 pt wide the container takes the other direction: a column becomes a row, a row becomes a column. One fixed breakpoint, nothing to tune\n• Phones keep exactly the layout you designed. iPads, Android tablets, unfolded foldables and turned phones get the wide one\n• Pick an iPad or a tablet in the preview device menu to see it before publishing\n\n_Good to know:_\n• SDK: lays out as designed on `iOS 4.6.0+` and `Android 4.5.0+`. `iOS 4.4–4.5` and `Android 4.1–4.4` also turn the container but may lay it out a bit differently. Older SDKs keep the phone layout, so the screen still works everywhere\n• Works with the gap distribution only: ticking the box switches the container to gap\n• Not available on Free containers\n• Set it on the element itself: a state (selected, custom) can’t turn it on or off\n\n_For agents_: it’s `layout.adaptive` in the flow config, so the CLI and MCP already write it. The `flow-generator` and `flow-audit` skills know it, and the docs cover it.\n\n[Andrii Hermanov]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi guys\n\n[Maxim Borisik]: great job Andrii!!\n\ncan you share more examples pls? to get the power of it better \n\n[Andrii Hermanov]: Just look at these paywalls :raised_hands:\nOf course, there are a great many possibilities and variations in terms of what you can do\n\n[Victoria Kharlan]: Any links to the docs? :point_right::point_left:\n\n[Andrii Hermanov]: sure :raised_hands:\n<https://adapty.io/docs/ru/manage-paywall-ui-elements#adaptive-direction|adapty.io/docs/ru/manage-paywall-ui-elements#…>\n\n[Elena Robakidze]: Hi <@U0903TFULQ3> thanks for sharing! Our DevRel in China asks why there is an empty part here, should it be like that?\n\n[Andrii Hermanov]: Hi <@U09QBBKPGMC> it’s safe area on iPhone Duo\nYou can turn off it if you wanna",
+      "matchingReplies": [
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "great job Andrii!!\n\ncan you share more examples pls? to get the power of it better ",
+          "date": "2026-12-04T13:11:38.669Z",
+          "images": []
+        }
+      ],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CQEKB7AHE/image_20261204171134_447_1153.jpg"
+      ]
+    },
     {
       "id": "1796145229.982459",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796145229982459",
@@ -1158,118 +1239,6 @@
       "hasTeamMention": true,
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CGM4M39C2/image.png"
-      ]
-    },
-    {
-      "id": "1794251556.337579",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1794251556337579",
-      "name": "iPhone Duo support in the Flow Builder :iphone:",
-      "message": "iPhone Duo support in the Flow Builder :iphone:\n\n• iPhone Duo is in the device list, with a closed / open switch next to the orientation toggle - the video shows how it works\n• the preview matches the device: on a closed Duo the system band runs down the right edge, on an open one along the top, and screen content keeps clear of it\n• elements with Ignore safe area go under the band the same way they go under the status bar - covers and backgrounds reach the edge\n• time and Wi-Fi are drawn in the band like on the device, on a frosted capsule over images\n• also the iPhone 17 / 18 presets now use the real sizes\n\nhuge thanks to <@U08JY3U9S7P> for the testing and for working so closely together on this :raised_hands::skin-tone-3:",
-      "releaseDate": "2026-11-09",
-      "thread": [
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "iPhone Duo support in the Flow Builder :iphone:\n\n• iPhone Duo is in the device list, with a closed / open switch next to the orientation toggle - the video shows how it works\n• the preview matches the device: on a closed Duo the system band runs down the right edge, on an open one along the top, and screen content keeps clear of it\n• elements with Ignore safe area go under the band the same way they go under the status bar - covers and backgrounds reach the edge\n• time and Wi-Fi are drawn in the band like on the device, on a frosted capsule over images\n• also the iPhone 17 / 18 presets now use the real sizes\n\nhuge thanks to <@U08JY3U9S7P> for the testing and for working so closely together on this :raised_hands::skin-tone-3:",
-          "date": "2026-11-09T19:12:36.337Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CH1FECM16/image.png"
-          ]
-        },
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "coming tomorrow morning: segments :dart:\n\nDevice filter for iOS apps will list the new models right away - iPhone Duo, iPhone 18 Pro / Pro Max, the iPhone 17 line and the 2025+ iPads\n\nso you’ll be able to target Duo users from day one, without waiting for the first of them to show up",
-          "date": "2026-11-09T19:15:11.908Z",
-          "images": []
-        },
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "<!subteam^S03KM96DV0U> <@U03Q2R7AGLA>\n<@U08QUJMN0UV> <@U0A3NG4G5E3> fyi",
-          "date": "2026-11-09T19:15:51.231Z",
-          "images": []
-        },
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "segments in production:saluting_face:",
-          "date": "2026-11-10T10:22:53.297Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "Can you remind pls, how to turn on the safe area for DUO?",
-          "date": "2026-11-10T14:05:57.791Z",
-          "images": []
-        },
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "<https://adapty.io/docs/iphone-duo-support|adapty.io/docs/iphone-duo-support>",
-          "date": "2026-11-10T14:06:25.289Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "both RC  &amp; SW were hustling that their agent can make a paywall “duo compatible” in one prompt. our skill does the same?",
-          "date": "2026-11-10T14:07:51.950Z",
-          "images": []
-        },
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "yes!",
-          "date": "2026-11-10T14:08:24.369Z",
-          "images": []
-        },
-        {
-          "userId": "U0ASWP97F61",
-          "userName": "Stella Zhao",
-          "text": "Hi, I was trying to help one of my clients create a paywall for iPhone Duo today, but I got this message when I used the CLI. Could you help me take a look at why this is happening?",
-          "date": "2026-11-11T06:53:51.553Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CGNFFLP8W/image.png"
-          ]
-        },
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "Hi! Probably the plugin is not updated — please update it and ask Claude to enable auto-updates",
-          "date": "2026-11-11T07:01:07.053Z",
-          "images": []
-        },
-        {
-          "userId": "U0ASWP97F61",
-          "userName": "Stella Zhao",
-          "text": "Oh! Gotcha, thank you!:heart_on_fire:",
-          "date": "2026-11-11T07:01:57.237Z",
-          "images": []
-        }
-      ],
-      "content": "[Andrii Hermanov]: iPhone Duo support in the Flow Builder :iphone:\n\n• iPhone Duo is in the device list, with a closed / open switch next to the orientation toggle - the video shows how it works\n• the preview matches the device: on a closed Duo the system band runs down the right edge, on an open one along the top, and screen content keeps clear of it\n• elements with Ignore safe area go under the band the same way they go under the status bar - covers and backgrounds reach the edge\n• time and Wi-Fi are drawn in the band like on the device, on a frosted capsule over images\n• also the iPhone 17 / 18 presets now use the real sizes\n\nhuge thanks to <@U08JY3U9S7P> for the testing and for working so closely together on this :raised_hands::skin-tone-3:\n\n[Andrii Hermanov]: coming tomorrow morning: segments :dart:\n\nDevice filter for iOS apps will list the new models right away - iPhone Duo, iPhone 18 Pro / Pro Max, the iPhone 17 line and the 2025+ iPads\n\nso you’ll be able to target Duo users from day one, without waiting for the first of them to show up\n\n[Andrii Hermanov]: <!subteam^S03KM96DV0U> <@U03Q2R7AGLA>\n<@U08QUJMN0UV> <@U0A3NG4G5E3> fyi\n\n[Andrii Hermanov]: segments in production:saluting_face:\n\n[Maxim Borisik]: Can you remind pls, how to turn on the safe area for DUO?\n\n[Elina Andreeva]: <https://adapty.io/docs/iphone-duo-support|adapty.io/docs/iphone-duo-support>\n\n[Maxim Borisik]: both RC  &amp; SW were hustling that their agent can make a paywall “duo compatible” in one prompt. our skill does the same?\n\n[Elina Andreeva]: yes!\n\n[Stella Zhao]: Hi, I was trying to help one of my clients create a paywall for iPhone Duo today, but I got this message when I used the CLI. Could you help me take a look at why this is happening?\n\n[Elina Andreeva]: Hi! Probably the plugin is not updated — please update it and ask Claude to enable auto-updates\n\n[Stella Zhao]: Oh! Gotcha, thank you!:heart_on_fire:",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "Can you remind pls, how to turn on the safe area for DUO?",
-          "date": "2026-11-10T14:05:57.791Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "both RC  &amp; SW were hustling that their agent can make a paywall “duo compatible” in one prompt. our skill does the same?",
-          "date": "2026-11-10T14:07:51.950Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CH1FECM16/image.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CGNFFLP8W/image.png"
       ]
     }
   ]
