@@ -1,7 +1,87 @@
 {
-  "syncedAt": "2026-12-08T00:25:33.288Z",
+  "syncedAt": "2026-12-09T00:26:10.170Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1796768501.363139",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796768501363139",
+      "name": ":electric_plug: _flow builder: values from your app in flow variables_",
+      "message": ":electric_plug: _flow builder: values from your app in flow variables_\n\n_how it works_\n_mark a String, Number or Boolean variable “Set by the app”_ and give it an Initial value. the app sends values with:\n```sendAppMessage({ type: \"set_variables\", values: { registration_status: \"created\" } })```\nthe value works at once in text, element visibility, conditions and the new _On app value_ trigger. it works the other way too: _custom actions now send arguments to the app_.\n_what’s new in builder_\n• _Set by the app_ checkbox in the Variables panel, with the ready message for your developer\n• _On app value_ trigger: when a value arrives, run a _Conditional Action_ with one rule per value, for example _Navigate to Screen_\n• _Add argument_ on custom actions: a variable, an input or a constant goes to the app with the action ID\n:book: docs: <https://adapty.io/docs/flow-app-values|adapty.io/docs/flow-app-values>\n\n:test_tube: _recipes_\n_1. registration that routes itself_\n_the user types an email and taps Continue → the app registers them → the flow opens the right screen by itself._\n_step 1, variable:_ Variables → `+` → `registration_status`, String, Initial value `pending`, _Set by the app_ :white_check_mark:\n_step 2, Continue button:_ Tap → _Custom Action_ `register` → _Add argument_ `email` = the email input’s variable → _Navigate to Screen_ to the loader\n_step 3, loader:_ _On app value_ on `registration_status` → one _Conditional Action_:\n• `created` → next onboarding screen\n• `exists` → “Account exists, sign in”\n• `error` → error screen with _Retry_, which sends `register` again and goes back to the loader\n_step 4, safety net:_ on the loader, _On Screen Appear_ → _Navigate to Screen_ to the error screen with a _Delay_ (up to 5 s). it is cancelled if the app answers first. need longer? use a loader with _On Load Complete_.\nOn app value and arguments need SDK 4.4+: on older SDKs branch the flow by SDK version `4.4` and keep your old registration path for older builds.\n_2. promo code without an app release_ :admission_tickets:\n“Get discount” → _Custom Action_ `apply_promo` with the argument `promo_code = \"WINTER24\"` (a String constant). the app applies it on its backend. next month: change it to `SPRING25` in Builder, publish, done.\n_3. skip the push screen if push is already on_ :bell:\nBoolean `push_granted`, _Set by the app_, Initial value `false`. the app sends `true` (a real boolean: `\"yes\"` or `1` is ignored). on the Continue button of the screen before the permission screen, add a _Conditional Action_: if `push_granted = true`, go past the permission screen. the value is read at the tap, so it can arrive any time before\n_4. info block that matches the user’s goal_ :dart:\nthe app sends `user_goal` (e.g. `can_we_talk`). put each goal’s block in a container that is visible only for its value, plus a _fallback container_ for no match or an older SDK. one screen, the right message for each goal.\n_5. “building your plan” screen that waits for the app_ :sparkles:\nthe quiz collects answers → the app builds a personal plan → the flow shows the result.\n_step 1, variables:_ Boolean `plan_ready`, Initial value `false`, and String `plan_title`, Initial value `your personal plan`, both _Set by the app_ :white_check_mark:\n_step 2, last quiz button:_ _Custom Action_ `build_plan` with arguments `goal`, `level`, `schedule` = the quiz variables (String, Number or Boolean only) → _Navigate to Screen_ to the “building your plan…” loader\n_step 3, loader:_ _On app value_ on `plan_ready` → _Conditional Action_: `true` → result screen. send `plan_title` in the same message as `plan_ready`.\n_step 4, result screen:_ the text uses `plan_title`, so the user sees e.g. “8-week 10K plan”\n_step 5, safety net:_ _On Screen Appear_ → _Navigate to Screen_ to the result screen with a _Delay_ (up to 5 s). if the app answers later, `plan_title` still updates there.\n\nnote: needs Adapty SDK 4.4+. on older SDKs variables keep their Initial values, On app value never runs and custom actions arrive without arguments.",
+      "releaseDate": "2026-12-08",
+      "thread": [
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": ":electric_plug: _flow builder: values from your app in flow variables_\n\n_how it works_\n_mark a String, Number or Boolean variable “Set by the app”_ and give it an Initial value. the app sends values with:\n```sendAppMessage({ type: \"set_variables\", values: { registration_status: \"created\" } })```\nthe value works at once in text, element visibility, conditions and the new _On app value_ trigger. it works the other way too: _custom actions now send arguments to the app_.\n_what’s new in builder_\n• _Set by the app_ checkbox in the Variables panel, with the ready message for your developer\n• _On app value_ trigger: when a value arrives, run a _Conditional Action_ with one rule per value, for example _Navigate to Screen_\n• _Add argument_ on custom actions: a variable, an input or a constant goes to the app with the action ID\n:book: docs: <https://adapty.io/docs/flow-app-values|adapty.io/docs/flow-app-values>\n\n:test_tube: _recipes_\n_1. registration that routes itself_\n_the user types an email and taps Continue → the app registers them → the flow opens the right screen by itself._\n_step 1, variable:_ Variables → `+` → `registration_status`, String, Initial value `pending`, _Set by the app_ :white_check_mark:\n_step 2, Continue button:_ Tap → _Custom Action_ `register` → _Add argument_ `email` = the email input’s variable → _Navigate to Screen_ to the loader\n_step 3, loader:_ _On app value_ on `registration_status` → one _Conditional Action_:\n• `created` → next onboarding screen\n• `exists` → “Account exists, sign in”\n• `error` → error screen with _Retry_, which sends `register` again and goes back to the loader\n_step 4, safety net:_ on the loader, _On Screen Appear_ → _Navigate to Screen_ to the error screen with a _Delay_ (up to 5 s). it is cancelled if the app answers first. need longer? use a loader with _On Load Complete_.\nOn app value and arguments need SDK 4.4+: on older SDKs branch the flow by SDK version `4.4` and keep your old registration path for older builds.\n_2. promo code without an app release_ :admission_tickets:\n“Get discount” → _Custom Action_ `apply_promo` with the argument `promo_code = \"WINTER24\"` (a String constant). the app applies it on its backend. next month: change it to `SPRING25` in Builder, publish, done.\n_3. skip the push screen if push is already on_ :bell:\nBoolean `push_granted`, _Set by the app_, Initial value `false`. the app sends `true` (a real boolean: `\"yes\"` or `1` is ignored). on the Continue button of the screen before the permission screen, add a _Conditional Action_: if `push_granted = true`, go past the permission screen. the value is read at the tap, so it can arrive any time before\n_4. info block that matches the user’s goal_ :dart:\nthe app sends `user_goal` (e.g. `can_we_talk`). put each goal’s block in a container that is visible only for its value, plus a _fallback container_ for no match or an older SDK. one screen, the right message for each goal.\n_5. “building your plan” screen that waits for the app_ :sparkles:\nthe quiz collects answers → the app builds a personal plan → the flow shows the result.\n_step 1, variables:_ Boolean `plan_ready`, Initial value `false`, and String `plan_title`, Initial value `your personal plan`, both _Set by the app_ :white_check_mark:\n_step 2, last quiz button:_ _Custom Action_ `build_plan` with arguments `goal`, `level`, `schedule` = the quiz variables (String, Number or Boolean only) → _Navigate to Screen_ to the “building your plan…” loader\n_step 3, loader:_ _On app value_ on `plan_ready` → _Conditional Action_: `true` → result screen. send `plan_title` in the same message as `plan_ready`.\n_step 4, result screen:_ the text uses `plan_title`, so the user sees e.g. “8-week 10K plan”\n_step 5, safety net:_ _On Screen Appear_ → _Navigate to Screen_ to the result screen with a _Delay_ (up to 5 s). if the app answers later, `plan_title` still updates there.\n\nnote: needs Adapty SDK 4.4+. on older SDKs variables keep their Initial values, On app value never runs and custom actions arrive without arguments.",
+          "date": "2026-12-08T22:21:41.363Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CQ9AZLWB1/monosnap_adapty_2026-12-08_23-10-32.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CRK3L1X0Q/fb178-3-canvas-args.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CQSJYBQLR/fb178-2-canvas-trigger.png"
+          ]
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi guys",
+          "date": "2026-12-08T22:23:05.496Z",
+          "images": []
+        }
+      ],
+      "content": "[Ekaterina Surmilo]: :electric_plug: _flow builder: values from your app in flow variables_\n\n_how it works_\n_mark a String, Number or Boolean variable “Set by the app”_ and give it an Initial value. the app sends values with:\n```sendAppMessage({ type: \"set_variables\", values: { registration_status: \"created\" } })```\nthe value works at once in text, element visibility, conditions and the new _On app value_ trigger. it works the other way too: _custom actions now send arguments to the app_.\n_what’s new in builder_\n• _Set by the app_ checkbox in the Variables panel, with the ready message for your developer\n• _On app value_ trigger: when a value arrives, run a _Conditional Action_ with one rule per value, for example _Navigate to Screen_\n• _Add argument_ on custom actions: a variable, an input or a constant goes to the app with the action ID\n:book: docs: <https://adapty.io/docs/flow-app-values|adapty.io/docs/flow-app-values>\n\n:test_tube: _recipes_\n_1. registration that routes itself_\n_the user types an email and taps Continue → the app registers them → the flow opens the right screen by itself._\n_step 1, variable:_ Variables → `+` → `registration_status`, String, Initial value `pending`, _Set by the app_ :white_check_mark:\n_step 2, Continue button:_ Tap → _Custom Action_ `register` → _Add argument_ `email` = the email input’s variable → _Navigate to Screen_ to the loader\n_step 3, loader:_ _On app value_ on `registration_status` → one _Conditional Action_:\n• `created` → next onboarding screen\n• `exists` → “Account exists, sign in”\n• `error` → error screen with _Retry_, which sends `register` again and goes back to the loader\n_step 4, safety net:_ on the loader, _On Screen Appear_ → _Navigate to Screen_ to the error screen with a _Delay_ (up to 5 s). it is cancelled if the app answers first. need longer? use a loader with _On Load Complete_.\nOn app value and arguments need SDK 4.4+: on older SDKs branch the flow by SDK version `4.4` and keep your old registration path for older builds.\n_2. promo code without an app release_ :admission_tickets:\n“Get discount” → _Custom Action_ `apply_promo` with the argument `promo_code = \"WINTER24\"` (a String constant). the app applies it on its backend. next month: change it to `SPRING25` in Builder, publish, done.\n_3. skip the push screen if push is already on_ :bell:\nBoolean `push_granted`, _Set by the app_, Initial value `false`. the app sends `true` (a real boolean: `\"yes\"` or `1` is ignored). on the Continue button of the screen before the permission screen, add a _Conditional Action_: if `push_granted = true`, go past the permission screen. the value is read at the tap, so it can arrive any time before\n_4. info block that matches the user’s goal_ :dart:\nthe app sends `user_goal` (e.g. `can_we_talk`). put each goal’s block in a container that is visible only for its value, plus a _fallback container_ for no match or an older SDK. one screen, the right message for each goal.\n_5. “building your plan” screen that waits for the app_ :sparkles:\nthe quiz collects answers → the app builds a personal plan → the flow shows the result.\n_step 1, variables:_ Boolean `plan_ready`, Initial value `false`, and String `plan_title`, Initial value `your personal plan`, both _Set by the app_ :white_check_mark:\n_step 2, last quiz button:_ _Custom Action_ `build_plan` with arguments `goal`, `level`, `schedule` = the quiz variables (String, Number or Boolean only) → _Navigate to Screen_ to the “building your plan…” loader\n_step 3, loader:_ _On app value_ on `plan_ready` → _Conditional Action_: `true` → result screen. send `plan_title` in the same message as `plan_ready`.\n_step 4, result screen:_ the text uses `plan_title`, so the user sees e.g. “8-week 10K plan”\n_step 5, safety net:_ _On Screen Appear_ → _Navigate to Screen_ to the result screen with a _Delay_ (up to 5 s). if the app answers later, `plan_title` still updates there.\n\nnote: needs Adapty SDK 4.4+. on older SDKs variables keep their Initial values, On app value never runs and custom actions arrive without arguments.\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi guys",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CQ9AZLWB1/monosnap_adapty_2026-12-08_23-10-32.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CRK3L1X0Q/fb178-3-canvas-args.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CQSJYBQLR/fb178-2-canvas-trigger.png"
+      ]
+    },
+    {
+      "id": "1796749417.984629",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796749417984629",
+      "name": "*Store offers straight from the CLI and AI agents* :label:",
+      "message": "*Store offers straight from the CLI and AI agents* :label:\n\nBefore, a client had to create an offer by hand in App Store Connect or Google Play Console, then come back and add it to Adapty. Now they ask their AI agent, or run one CLI command, and the offer is created in their store and in Adapty in one step.\n\nWhat clients can create:\n• App Store: free trials, intro discounts, promotional and win-back offers\n• Google Play: free trial and discount offers\n\nGood to know:\n• The client always sees the prices per country first, and nothing changes until they confirm\n• Works through the `Adapty MCP`, the `Adapty skills` and `CLI 0.41.0+`\n\nDocs: <https://adapty.io/docs/developer-cli-products%7Cadapty.io/docs/developer-cli-products|https://adapty.io/docs/developer-cli-products|adapty.io/docs/developer-cli-products>",
+      "releaseDate": "2026-12-08",
+      "thread": [
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "*Store offers straight from the CLI and AI agents* :label:\n\nBefore, a client had to create an offer by hand in App Store Connect or Google Play Console, then come back and add it to Adapty. Now they ask their AI agent, or run one CLI command, and the offer is created in their store and in Adapty in one step.\n\nWhat clients can create:\n• App Store: free trials, intro discounts, promotional and win-back offers\n• Google Play: free trial and discount offers\n\nGood to know:\n• The client always sees the prices per country first, and nothing changes until they confirm\n• Works through the `Adapty MCP`, the `Adapty skills` and `CLI 0.41.0+`\n\nDocs: <https://adapty.io/docs/developer-cli-products%7Cadapty.io/docs/developer-cli-products|https://adapty.io/docs/developer-cli-products|adapty.io/docs/developer-cli-products>",
+          "date": "2026-12-08T17:03:37.984Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CQ63YFE4F/image.png"
+          ]
+        },
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi, it’s huge update :face_exhaling:",
+          "date": "2026-12-08T17:04:28.625Z",
+          "images": []
+        },
+        {
+          "userId": "U080G9FHV50",
+          "userName": "Mirazim Tolipov",
+          "text": "yo you are balling, <@U0903TFULQ3> :chefs-kiss:",
+          "date": "2026-12-08T17:57:51.054Z",
+          "images": []
+        },
+        {
+          "userId": "U090T4UNBUK",
+          "userName": "Stanislav Mayorov",
+          "text": "<@U0903TFULQ3> the doc link is broken",
+          "date": "2026-12-08T19:56:23.132Z",
+          "images": []
+        }
+      ],
+      "content": "[Andrii Hermanov]: *Store offers straight from the CLI and AI agents* :label:\n\nBefore, a client had to create an offer by hand in App Store Connect or Google Play Console, then come back and add it to Adapty. Now they ask their AI agent, or run one CLI command, and the offer is created in their store and in Adapty in one step.\n\nWhat clients can create:\n• App Store: free trials, intro discounts, promotional and win-back offers\n• Google Play: free trial and discount offers\n\nGood to know:\n• The client always sees the prices per country first, and nothing changes until they confirm\n• Works through the `Adapty MCP`, the `Adapty skills` and `CLI 0.41.0+`\n\nDocs: <https://adapty.io/docs/developer-cli-products%7Cadapty.io/docs/developer-cli-products|https://adapty.io/docs/developer-cli-products|adapty.io/docs/developer-cli-products>\n\n[Andrii Hermanov]: <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi, it’s huge update :face_exhaling:\n\n[Mirazim Tolipov]: yo you are balling, <@U0903TFULQ3> :chefs-kiss:\n\n[Stanislav Mayorov]: <@U0903TFULQ3> the doc link is broken",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CQ63YFE4F/image.png"
+      ]
+    },
     {
       "id": "1796389670.153159",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796389670153159",
@@ -1156,90 +1236,6 @@
       ],
       "hasTeamMention": true,
       "images": []
-    },
-    {
-      "id": "1794685109.950029",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1794685109950029",
-      "name": "*flow version history* — now in *cli &amp; mcp*",
-      "message": "*flow version history* — now in *cli &amp; mcp*",
-      "releaseDate": "2026-11-14",
-      "thread": [
-        {
-          "userId": "U0ALSG3VA30",
-          "userName": "Sergey Bliznetsov",
-          "text": "*flow version history* — now in *cli &amp; mcp*",
-          "date": "2026-11-14T19:38:29.950Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CHT00GTFU/flow-versions-list.png"
-          ]
-        },
-        {
-          "userId": "U9HDNS9S4",
-          "userName": "Kirill Potekhin",
-          "text": "can you see metrics and details for every version?",
-          "date": "2026-11-14T20:14:41.378Z",
-          "images": []
-        },
-        {
-          "userId": "U0ALSG3VA30",
-          "userName": "Sergey Bliznetsov",
-          "text": "yes",
-          "date": "2026-11-14T20:35:11.635Z",
-          "images": []
-        }
-      ],
-      "content": "[Sergey Bliznetsov]: *flow version history* — now in *cli &amp; mcp*\n\n[Kirill Potekhin]: can you see metrics and details for every version?\n\n[Sergey Bliznetsov]: yes",
-      "matchingReplies": [
-        {
-          "userId": "U9HDNS9S4",
-          "userName": "Kirill Potekhin",
-          "text": "can you see metrics and details for every version?",
-          "date": "2026-11-14T20:14:41.378Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": false,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CHT00GTFU/flow-versions-list.png"
-      ]
-    },
-    {
-      "id": "1794350266.932769",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1794350266932769",
-      "name": "hey team!",
-      "message": "hey team!\n\n*Apple Retention Messaging: bullet points with icons + header position are live* :green_apple:\n\nYour Apple cancel-screen messages in Adapty can now include more:\n• *Bullet points.* Up to 5 per message, each with its own icon (PNG 1024×1024, no transparency). You can translate the text per locale manually or with AI Translate. Icons are the same in every locale.\n• *Header position.* The header can now go above the image instead of above the body text.\n\nThis works for text and text + image messages. Apple doesn’t allow bullets in promo-offer or switch-plan messages. Icons go through Apple review together with the message.\n\nHuge kudos to <@U0ACSQAKJA1> & <@U0AKC1Y09R8> for making it live before RC & SW :rocket:",
-      "releaseDate": "2026-11-10",
-      "thread": [
-        {
-          "userId": "U07J9LKBQ5U",
-          "userName": "Yurii Kleimenov",
-          "text": "hey team!\n\n*Apple Retention Messaging: bullet points with icons + header position are live* :green_apple:\n\nYour Apple cancel-screen messages in Adapty can now include more:\n• *Bullet points.* Up to 5 per message, each with its own icon (PNG 1024×1024, no transparency). You can translate the text per locale manually or with AI Translate. Icons are the same in every locale.\n• *Header position.* The header can now go above the image instead of above the body text.\n\nThis works for text and text + image messages. Apple doesn’t allow bullets in promo-offer or switch-plan messages. Icons go through Apple review together with the message.\n\nHuge kudos to <@U0ACSQAKJA1> & <@U0AKC1Y09R8> for making it live before RC & SW :rocket:",
-          "date": "2026-11-10T22:37:46.932Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CGM4M39C2/image.png"
-          ]
-        },
-        {
-          "userId": "U07J9LKBQ5U",
-          "userName": "Yurii Kleimenov",
-          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi, I know some clients were asking both",
-          "date": "2026-11-10T22:38:29.639Z",
-          "images": []
-        },
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "The docs section in case you want to share it with clients: <https://adapty.io/docs/retention-messaging-create#content|adapty.io/docs/retention-messaging-create#…>",
-          "date": "2026-11-11T07:12:16.010Z",
-          "images": []
-        }
-      ],
-      "content": "[Yurii Kleimenov]: hey team!\n\n*Apple Retention Messaging: bullet points with icons + header position are live* :green_apple:\n\nYour Apple cancel-screen messages in Adapty can now include more:\n• *Bullet points.* Up to 5 per message, each with its own icon (PNG 1024×1024, no transparency). You can translate the text per locale manually or with AI Translate. Icons are the same in every locale.\n• *Header position.* The header can now go above the image instead of above the body text.\n\nThis works for text and text + image messages. Apple doesn’t allow bullets in promo-offer or switch-plan messages. Icons go through Apple review together with the message.\n\nHuge kudos to <@U0ACSQAKJA1> & <@U0AKC1Y09R8> for making it live before RC & SW :rocket:\n\n[Yurii Kleimenov]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi, I know some clients were asking both\n\n[Elina Andreeva]: The docs section in case you want to share it with clients: <https://adapty.io/docs/retention-messaging-create#content|adapty.io/docs/retention-messaging-create#…>",
-      "matchingReplies": [],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CGM4M39C2/image.png"
-      ]
     }
   ]
 }
