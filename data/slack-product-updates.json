@@ -1,7 +1,182 @@
 {
-  "syncedAt": "2026-12-10T00:28:39.920Z",
+  "syncedAt": "2026-12-11T00:29:24.573Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1796914817.183999",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796914817183999",
+      "name": "Store offers from the CLI",
+      "message": "<https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796749417984629|Store offers from the CLI>, part 2: the right prices :moneybag:\n\nFollowing up on store offers from the CLI and AI agents: App Store offers only take Apple’s fixed price points, and agents used to guess them. Now they read them first.\n\n• Ask for “50% off everywhere” and get the nearest Apple price in every country\n• Or set a price and see the next price up for each country\n• Read only, App Store only, `CLI 0.43.0+`, `Adapty MCP` and `Adapty skills`\n\nDocs: <https://adapty.io/docs/developer-cli-products#adapty-product-offers-price-points>",
+      "releaseDate": "2026-12-10",
+      "thread": [
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "<https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796749417984629|Store offers from the CLI>, part 2: the right prices :moneybag:\n\nFollowing up on store offers from the CLI and AI agents: App Store offers only take Apple’s fixed price points, and agents used to guess them. Now they read them first.\n\n• Ask for “50% off everywhere” and get the nearest Apple price in every country\n• Or set a price and see the next price up for each country\n• Read only, App Store only, `CLI 0.43.0+`, `Adapty MCP` and `Adapty skills`\n\nDocs: <https://adapty.io/docs/developer-cli-products#adapty-product-offers-price-points>",
+          "date": "2026-12-10T15:00:17.183Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CR74HRG21/image.png"
+          ]
+        },
+        {
+          "userId": "U0903TFULQ3",
+          "userName": "Andrii Hermanov",
+          "text": "<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi\n\nLimits:\n• App Store only: Google Play has no fixed price points\n• Up to 200 regions in one request; a read stops after 25 seconds\n• Price points are cached for 30 minutes, so repeated reads don’t use up Apple’s rate limit",
+          "date": "2026-12-10T15:04:05.748Z",
+          "images": []
+        }
+      ],
+      "content": "[Andrii Hermanov]: <https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796749417984629|Store offers from the CLI>, part 2: the right prices :moneybag:\n\nFollowing up on store offers from the CLI and AI agents: App Store offers only take Apple’s fixed price points, and agents used to guess them. Now they read them first.\n\n• Ask for “50% off everywhere” and get the nearest Apple price in every country\n• Or set a price and see the next price up for each country\n• Read only, App Store only, `CLI 0.43.0+`, `Adapty MCP` and `Adapty skills`\n\nDocs: <https://adapty.io/docs/developer-cli-products#adapty-product-offers-price-points>\n\n[Andrii Hermanov]: <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi\n\nLimits:\n• App Store only: Google Play has no fixed price points\n• Up to 200 regions in one request; a read stops after 25 seconds\n• Price points are cached for 30 minutes, so repeated reads don’t use up Apple’s rate limit",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CR74HRG21/image.png"
+      ]
+    },
+    {
+      "id": "1796913970.488279",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796913970488279",
+      "name": "hey guys! it is a layout day in builder finally!",
+      "message": "hey guys! it is a layout day in builder finally!\nnow you can have different layouts for every screen size, or maybe a platform!\nso no need to multiply flows with segments, everything in one flow from now on\nyou can have different products, different UI and action dependent on breakpoints or platform\navailable in CLI soon!\n\nnote:\nbreakpoints capped at 10 per flow right now, if we see the demand, we will increase it\nalso, this version of layouts has some limitations - every layout have same number of screens, so delete one screen in layout for android, it will be removed from every layout as well\nand there is no analytics yet per layout, so for that you still need segments\nbut I will continue to work on that, so I hope that in Q1 I will give you even greater layouts without this limitations",
+      "releaseDate": "2026-12-10",
+      "thread": [
+        {
+          "userId": "U0A4F2RSMQQ",
+          "userName": "Denis Dolbilin",
+          "text": "hey guys! it is a layout day in builder finally!\nnow you can have different layouts for every screen size, or maybe a platform!\nso no need to multiply flows with segments, everything in one flow from now on\nyou can have different products, different UI and action dependent on breakpoints or platform\navailable in CLI soon!\n\nnote:\nbreakpoints capped at 10 per flow right now, if we see the demand, we will increase it\nalso, this version of layouts has some limitations - every layout have same number of screens, so delete one screen in layout for android, it will be removed from every layout as well\nand there is no analytics yet per layout, so for that you still need segments\nbut I will continue to work on that, so I hope that in Q1 I will give you even greater layouts without this limitations",
+          "date": "2026-12-10T14:46:10.488Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CRC249BV0/device-layouts.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CRE46R0E5/builder-switcher.png"
+          ]
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "hellll yeah!!!! \none of the best updates so far ",
+          "date": "2026-12-10T14:57:29.525Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "<!subteam^S07BZPQDBUJ> finally = no more “please do a separate flow for IPAD or for Iphone DUO”. just one flow with flexibility inside\n\ni think everyone will love it",
+          "date": "2026-12-10T15:00:48.481Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "probably the ugliest ipad paywall nominee haha",
+          "date": "2026-12-10T16:00:08.580Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CRGV8G3L4/image.png"
+          ]
+        },
+        {
+          "userId": "U0A4F2RSMQQ",
+          "userName": "Denis Dolbilin",
+          "text": "design was not the point! :grin:",
+          "date": "2026-12-10T16:01:08.741Z",
+          "images": []
+        }
+      ],
+      "content": "[Denis Dolbilin]: hey guys! it is a layout day in builder finally!\nnow you can have different layouts for every screen size, or maybe a platform!\nso no need to multiply flows with segments, everything in one flow from now on\nyou can have different products, different UI and action dependent on breakpoints or platform\navailable in CLI soon!\n\nnote:\nbreakpoints capped at 10 per flow right now, if we see the demand, we will increase it\nalso, this version of layouts has some limitations - every layout have same number of screens, so delete one screen in layout for android, it will be removed from every layout as well\nand there is no analytics yet per layout, so for that you still need segments\nbut I will continue to work on that, so I hope that in Q1 I will give you even greater layouts without this limitations\n\n[Maxim Borisik]: hellll yeah!!!! \none of the best updates so far \n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> finally = no more “please do a separate flow for IPAD or for Iphone DUO”. just one flow with flexibility inside\n\ni think everyone will love it\n\n[Maxim Borisik]: probably the ugliest ipad paywall nominee haha\n\n[Denis Dolbilin]: design was not the point! :grin:",
+      "matchingReplies": [
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "<!subteam^S07BZPQDBUJ> finally = no more “please do a separate flow for IPAD or for Iphone DUO”. just one flow with flexibility inside\n\ni think everyone will love it",
+          "date": "2026-12-10T15:00:48.481Z",
+          "images": []
+        }
+      ],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CRC249BV0/device-layouts.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CRE46R0E5/builder-switcher.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CRGV8G3L4/image.png"
+      ]
+    },
+    {
+      "id": "1796896816.549339",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796896816549339",
+      "name": ":sunrise: _*Flow Builder: screen background by condition*_",
+      "message": ":sunrise: _*Flow Builder: screen background by condition*_\n\nA screen used to have one background. To change it when a user picks a plan or answers a quiz, you had to copy the screen and route between the copies. Now one screen switches its background by condition, with a smooth fade.\n\nHow it works: select a screen, open _Fill_ and switch _Static → Conditional_. Add a rule: a condition (a selected tab, a quiz answer, a variable, the platform and the rest of the condition editor) and the fill to show. The first true rule wins; when no rule is true, the _Otherwise_ fill shows. _Transition_: None or Fade (300 ms, ease out by default).\n• A rule takes any fill: a color, a gradient, an image or a video, also a stack of layers\n• The canvas shows the fill that matches the preview values\n• No SDK update needed: iOS and Android draw it from the flow config. On iOS SDK older than 4.3.0 the first frame can show the Otherwise fill before the rule applies\n• For agents: it’s `fillRules` and `fillTransition` in the flow config, and the flow-generator skill builds conditional backgrounds:book: docs: <https://adapty.io/docs/paywall-head-picture#change-the-background-based-on-a-condition|adapty.io/docs/paywall-head-picture#…>\n",
+      "releaseDate": "2026-12-10",
+      "thread": [
+        {
+          "userId": "U08JY3U9S7P",
+          "userName": "Lera Eroshevich",
+          "text": ":sunrise: _*Flow Builder: screen background by condition*_\n\nA screen used to have one background. To change it when a user picks a plan or answers a quiz, you had to copy the screen and route between the copies. Now one screen switches its background by condition, with a smooth fade.\n\nHow it works: select a screen, open _Fill_ and switch _Static → Conditional_. Add a rule: a condition (a selected tab, a quiz answer, a variable, the platform and the rest of the condition editor) and the fill to show. The first true rule wins; when no rule is true, the _Otherwise_ fill shows. _Transition_: None or Fade (300 ms, ease out by default).\n• A rule takes any fill: a color, a gradient, an image or a video, also a stack of layers\n• The canvas shows the fill that matches the preview values\n• No SDK update needed: iOS and Android draw it from the flow config. On iOS SDK older than 4.3.0 the first frame can show the Otherwise fill before the rule applies\n• For agents: it’s `fillRules` and `fillTransition` in the flow config, and the flow-generator skill builds conditional backgrounds:book: docs: <https://adapty.io/docs/paywall-head-picture#change-the-background-based-on-a-condition|adapty.io/docs/paywall-head-picture#…>\n",
+          "date": "2026-12-10T10:00:16.549Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CRDAJSGCC/fb404-conditional-background-rules.png"
+          ]
+        },
+        {
+          "userId": "U08JY3U9S7P",
+          "userName": "Lera Eroshevich",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+          "date": "2026-12-10T10:01:39.897Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<@U0A266T9SJE> While moving HubX’s Nova paywall to Flow Builder, you asked about this functionality. It’s now available",
+          "date": "2026-12-10T10:21:20.758Z",
+          "images": []
+        }
+      ],
+      "content": "[Lera Eroshevich]: :sunrise: _*Flow Builder: screen background by condition*_\n\nA screen used to have one background. To change it when a user picks a plan or answers a quiz, you had to copy the screen and route between the copies. Now one screen switches its background by condition, with a smooth fade.\n\nHow it works: select a screen, open _Fill_ and switch _Static → Conditional_. Add a rule: a condition (a selected tab, a quiz answer, a variable, the platform and the rest of the condition editor) and the fill to show. The first true rule wins; when no rule is true, the _Otherwise_ fill shows. _Transition_: None or Fade (300 ms, ease out by default).\n• A rule takes any fill: a color, a gradient, an image or a video, also a stack of layers\n• The canvas shows the fill that matches the preview values\n• No SDK update needed: iOS and Android draw it from the flow config. On iOS SDK older than 4.3.0 the first frame can show the Otherwise fill before the rule applies\n• For agents: it’s `fillRules` and `fillTransition` in the flow config, and the flow-generator skill builds conditional backgrounds:book: docs: <https://adapty.io/docs/paywall-head-picture#change-the-background-based-on-a-condition|adapty.io/docs/paywall-head-picture#…>\n\n\n[Lera Eroshevich]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>\n\n[Ekaterina Surmilo]: <@U0A266T9SJE> While moving HubX’s Nova paywall to Flow Builder, you asked about this functionality. It’s now available",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CRDAJSGCC/fb404-conditional-background-rules.png"
+      ]
+    },
+    {
+      "id": "1796896429.128509",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796896429128509",
+      "name": "*Audiences in Retention Messaging*: show different cancel-screen messages to different subscribers :apple::dart:",
+      "message": "*Audiences in Retention Messaging*: show different cancel-screen messages to different subscribers :apple::dart:\n\nHey team! As promised last week, RM now supports segmentation via audiences!\n• *New page with audiences*: an ordered list of rules that decide which subscriber sees which message. Apple’s request goes down the list till it finds a matching audience or uses a product’s default if there is one.\n• *Who*: an audience matches everyone, or anyone in one or more of its segments. A new message picks its audience right away.\n• *One message per audience*, and a message can sit in several audiences.\n• *Several promos per product*: a product is no longer limited to one promo message; audiences decide who gets which. Defaults stay one per product.\n• *New message type, realtime text*: a title and a body, no offer, shown only through an audience, so it no longer has to be a product’s default.\nComing soon: A/B tests on top of audiences, and CLI/MCP support.",
+      "releaseDate": "2026-12-10",
+      "thread": [
+        {
+          "userId": "U0ACSQAKJA1",
+          "userName": "Nikolai Proskurin",
+          "text": "*Audiences in Retention Messaging*: show different cancel-screen messages to different subscribers :apple::dart:\n\nHey team! As promised last week, RM now supports segmentation via audiences!\n• *New page with audiences*: an ordered list of rules that decide which subscriber sees which message. Apple’s request goes down the list till it finds a matching audience or uses a product’s default if there is one.\n• *Who*: an audience matches everyone, or anyone in one or more of its segments. A new message picks its audience right away.\n• *One message per audience*, and a message can sit in several audiences.\n• *Several promos per product*: a product is no longer limited to one promo message; audiences decide who gets which. Defaults stay one per product.\n• *New message type, realtime text*: a title and a body, no offer, shown only through an audience, so it no longer has to be a product’s default.\nComing soon: A/B tests on top of audiences, and CLI/MCP support.",
+          "date": "2026-12-10T09:53:49.128Z",
+          "images": []
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "<!subteam^S07BZPQDBUJ> <!subteam^S03KC9S1QMC> This is a highly requested feature, and its conditions and settings are better than those offered by RC and SW :money-smell:",
+          "date": "2026-12-10T10:02:08.549Z",
+          "images": []
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "A/B testing coming next",
+          "date": "2026-12-10T10:02:20.813Z",
+          "images": []
+        },
+        {
+          "userId": "U0A266T9SJE",
+          "userName": "Melike Sezer",
+          "text": "yes! I was just preparing a presentation on this to one of my clients :adapty-gold:",
+          "date": "2026-12-10T10:19:17.989Z",
+          "images": []
+        }
+      ],
+      "content": "[Nikolai Proskurin]: *Audiences in Retention Messaging*: show different cancel-screen messages to different subscribers :apple::dart:\n\nHey team! As promised last week, RM now supports segmentation via audiences!\n• *New page with audiences*: an ordered list of rules that decide which subscriber sees which message. Apple’s request goes down the list till it finds a matching audience or uses a product’s default if there is one.\n• *Who*: an audience matches everyone, or anyone in one or more of its segments. A new message picks its audience right away.\n• *One message per audience*, and a message can sit in several audiences.\n• *Several promos per product*: a product is no longer limited to one promo message; audiences decide who gets which. Defaults stay one per product.\n• *New message type, realtime text*: a title and a body, no offer, shown only through an audience, so it no longer has to be a product’s default.\nComing soon: A/B tests on top of audiences, and CLI/MCP support.\n\n[Yurii Kleimenov]: <!subteam^S07BZPQDBUJ> <!subteam^S03KC9S1QMC> This is a highly requested feature, and its conditions and settings are better than those offered by RC and SW :money-smell:\n\n[Yurii Kleimenov]: A/B testing coming next\n\n[Melike Sezer]: yes! I was just preparing a presentation on this to one of my clients :adapty-gold:",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": []
+    },
     {
       "id": "1796768501.363139",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796768501363139",
@@ -75,10 +250,39 @@
           "text": "_“Building your plan” screen that waits for the app_\n_the quiz collects answers → the app builds a plan → the flow shows the result_\n_1. Variables_ (both _Set by the app_ :white_check_mark:)\n• `plan_ready`: Boolean, Initial value `false`\n• `plan_title`: String, Initial value `your personal plan`\n_2. Last quiz button_\n_Custom Action_ `build_plan`\n• arguments `goal`, `level`, `schedule` = the quiz variables (String, Number or Boolean only)\n• then _Navigate to Screen_ → “building your plan…” loader\n_3. Loader_\n_On app value_ on `plan_ready` → _Conditional Action_: `true` → result screen\n:bulb: send `plan_title` in the same message as `plan_ready`\n_4. Result screen_\nthe text uses `plan_title`, so the user sees e.g. “8-week 10K plan”\n_5. Safety net_\n_On Screen Appear_ → _Navigate to Screen_ → result screen, _Delay_ up to 5 s\n• if the app answers later, `plan_title` still updates there\n",
           "date": "2026-12-09T13:47:28.536Z",
           "images": []
+        },
+        {
+          "userId": "U06JP8BJFEV",
+          "userName": "Viktoriya Kirsanova",
+          "text": "<@U09UZ0GJYKE> hi! A client question that fits this feature.\n One iOS paywall flow has a Tabs element (Premium / ProDrive). They want to open it on a different tab depending on where the user came from, with no flash of the default tab.\n Tabs only have a static “Selected by default”, and there’s no action to select a tab. My idea: a String variable `start_tab` (Set by the app), two copies of the Tabs element with different defaults, and visibility by condition on `start_tab`. The app sends the value via `sendAppMessage` after `getFlowConfiguration`, before the flow appears.\n1. Will this work, and will the first frame show the right tab on iOS?\n2. Is there a cleaner way, e.g. binding the Tabs selection to a variable? Is that planned?\n",
+          "date": "2026-12-10T11:05:33.485Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<@U06JP8BJFEV> Yes, this works on iOS, and the first frame shows the right tab.\nA few things to keep in mind:\n• Each Tabs copy needs its own selectable group. If you create the second copy with Duplicate or copy/paste, it stays in the same group as the original. Then it opens on the wrong panel with no tab highlighted. Add the second Tabs from the elements menu, or move its tabs to a new group.\n• Send the value before the screen with the tabs appears. If the tabs are on the first screen, send it after getFlowConfiguration and before you present the flow. If they’re on a later screen, sending after the flow is shown also works, as long as the value arrives before the user reaches that screen. If it arrives while the tabs are already on screen, users will see the default tab first and then a switch..\nThere’s currently no way to select a tab by an action or by a condition. We’ve filed a feature request to open the flow on the right tab based on a condition or a value from your app, so you won’t need two copies. We’ll let you know when it’s available.",
+          "date": "2026-12-10T12:53:38.652Z",
+          "images": []
+        },
+        {
+          "userId": "U06JP8BJFEV",
+          "userName": "Viktoriya Kirsanova",
+          "text": "Thanks a lot!",
+          "date": "2026-12-10T12:59:15.396Z",
+          "images": []
         }
       ],
-      "content": "[Ekaterina Surmilo]: :electric_plug: _flow builder: values from your app in flow variables_\n\n_how it works_\n_mark a String, Number or Boolean variable “Set by the app”_ and give it an Initial value. the app sends values with:\n```sendAppMessage({ type: \"set_variables\", values: { registration_status: \"created\" } })```\nthe value works at once in text, element visibility, conditions and the new _On app value_ trigger. it works the other way too: _custom actions now send arguments to the app_.\n_what’s new in builder_\n• _Set by the app_ checkbox in the Variables panel, with the ready message for your developer\n• _On app value_ trigger: when a value arrives, run a _Conditional Action_ with one rule per value, for example _Navigate to Screen_\n• _Add argument_ on custom actions: a variable, an input or a constant goes to the app with the action ID\n:book: docs: <https://adapty.io/docs/flow-app-values|adapty.io/docs/flow-app-values>\n\nwhat clients can build (a few examples):\n• _registration that routes itself:_ the app answers `created`, `exists` or `error`, and the flow opens the matching screen\n• _promo code without an app release:_ a button sends a code set in Builder, and marketing changes it whenever they want\n• _skip the push screen:_ if push is already allowed, the flow goes past it\n• _info block for the user’s goal:_ each user sees the block that matches their goal\n• _“building your plan” screen:_ the flow waits on a loader until the app’s plan is ready, then shows it\nStep-by-step setup for each one is in the thread :point_down:\n\nNote: needs Adapty SDK 4.4+. on older SDKs variables keep their Initial values, On app value never runs and custom actions arrive without arguments.\n\nSkills: ask the agent to build a flow that waits for your app’s answer; the flow-generator skill now uses app-set variables, On app value and custom action arguments\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi guys\n\n[Mike Gorokhov]: <@U09UZ0GJYKE> cool, I believe this is something that one of my prospects needed.\nDo you know if a Claude skill is already aware of how to work with variables from the app?\n\n[Ekaterina Surmilo]: <@U03DFSCP8CW> Yes, it does! The flow-generator skill now knows how to work with variables from your app. It can use variables your app sets, react to On app value, and pass custom action arguments\n\n[Ekaterina Surmilo]: _Registration that routes itself_\n_the user types an email → the app registers them → the flow opens the right screen by itself_\n_1. Variable_\nVariables → `+` → `registration_status`\n• type String, Initial value `pending`\n• _Set by the app_ :white_check_mark:\n_2. Continue button_\nTap → _Custom Action_ `register`\n• _Add argument_ `email` = the email input’s variable\n• then _Navigate to Screen_ → loader\n_3. Loader_\n_On app value_ on `registration_status` → one _Conditional Action_:\n• `created` → next onboarding screen\n• `exists` → “Account exists, sign in”\n• `error` → error screen with _Retry_ (sends `register` again, back to the loader)\n\n\n[Ekaterina Surmilo]: _Promo code without an app release_\n_marketing changes the code in Builder, the app applies it_\n_1. Button “Get discount”_\nTap → _Custom Action_ `apply_promo`\n• _Add argument_ `promo_code` = `\"WINTER24\"` (String constant)\n_2. App_\napplies the code on its backend\n_3. Next campaign_\nchange it to `SPRING25` in Builder → publish. no app release.\n\n[Ekaterina Surmilo]: _Skip the push screen if push is already on_\n_users who already allowed push never see the permission screen_\n_1. Variable_\n`push_granted`\n• type Boolean, Initial value `false`\n• _Set by the app_ :white_check_mark:\n_2. App_\nsends `true` (a real boolean: `\"yes\"` or `1` is ignored)\n_3. Continue button on the screen before the permission screen_\n_Conditional Action_: if `push_granted = true` → go past the permission screen\n:bulb: the value is read at the tap, so the app can send it any time before.\n\n[Ekaterina Surmilo]: _Info block that matches the user’s goal_\n_one screen, the right message for each goal_\n_1. App_\nsends `user_goal`, e.g. `can_we_talk`\n_2. Screen_\n• each goal’s block goes in its own container, visible only for its value\n• plus a _fallback container_ for no match or an older SDK\n\n\n[Ekaterina Surmilo]: _“Building your plan” screen that waits for the app_\n_the quiz collects answers → the app builds a plan → the flow shows the result_\n_1. Variables_ (both _Set by the app_ :white_check_mark:)\n• `plan_ready`: Boolean, Initial value `false`\n• `plan_title`: String, Initial value `your personal plan`\n_2. Last quiz button_\n_Custom Action_ `build_plan`\n• arguments `goal`, `level`, `schedule` = the quiz variables (String, Number or Boolean only)\n• then _Navigate to Screen_ → “building your plan…” loader\n_3. Loader_\n_On app value_ on `plan_ready` → _Conditional Action_: `true` → result screen\n:bulb: send `plan_title` in the same message as `plan_ready`\n_4. Result screen_\nthe text uses `plan_title`, so the user sees e.g. “8-week 10K plan”\n_5. Safety net_\n_On Screen Appear_ → _Navigate to Screen_ → result screen, _Delay_ up to 5 s\n• if the app answers later, `plan_title` still updates there\n",
-      "matchingReplies": [],
+      "content": "[Ekaterina Surmilo]: :electric_plug: _flow builder: values from your app in flow variables_\n\n_how it works_\n_mark a String, Number or Boolean variable “Set by the app”_ and give it an Initial value. the app sends values with:\n```sendAppMessage({ type: \"set_variables\", values: { registration_status: \"created\" } })```\nthe value works at once in text, element visibility, conditions and the new _On app value_ trigger. it works the other way too: _custom actions now send arguments to the app_.\n_what’s new in builder_\n• _Set by the app_ checkbox in the Variables panel, with the ready message for your developer\n• _On app value_ trigger: when a value arrives, run a _Conditional Action_ with one rule per value, for example _Navigate to Screen_\n• _Add argument_ on custom actions: a variable, an input or a constant goes to the app with the action ID\n:book: docs: <https://adapty.io/docs/flow-app-values|adapty.io/docs/flow-app-values>\n\nwhat clients can build (a few examples):\n• _registration that routes itself:_ the app answers `created`, `exists` or `error`, and the flow opens the matching screen\n• _promo code without an app release:_ a button sends a code set in Builder, and marketing changes it whenever they want\n• _skip the push screen:_ if push is already allowed, the flow goes past it\n• _info block for the user’s goal:_ each user sees the block that matches their goal\n• _“building your plan” screen:_ the flow waits on a loader until the app’s plan is ready, then shows it\nStep-by-step setup for each one is in the thread :point_down:\n\nNote: needs Adapty SDK 4.4+. on older SDKs variables keep their Initial values, On app value never runs and custom actions arrive without arguments.\n\nSkills: ask the agent to build a flow that waits for your app’s answer; the flow-generator skill now uses app-set variables, On app value and custom action arguments\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> fyi guys\n\n[Mike Gorokhov]: <@U09UZ0GJYKE> cool, I believe this is something that one of my prospects needed.\nDo you know if a Claude skill is already aware of how to work with variables from the app?\n\n[Ekaterina Surmilo]: <@U03DFSCP8CW> Yes, it does! The flow-generator skill now knows how to work with variables from your app. It can use variables your app sets, react to On app value, and pass custom action arguments\n\n[Ekaterina Surmilo]: _Registration that routes itself_\n_the user types an email → the app registers them → the flow opens the right screen by itself_\n_1. Variable_\nVariables → `+` → `registration_status`\n• type String, Initial value `pending`\n• _Set by the app_ :white_check_mark:\n_2. Continue button_\nTap → _Custom Action_ `register`\n• _Add argument_ `email` = the email input’s variable\n• then _Navigate to Screen_ → loader\n_3. Loader_\n_On app value_ on `registration_status` → one _Conditional Action_:\n• `created` → next onboarding screen\n• `exists` → “Account exists, sign in”\n• `error` → error screen with _Retry_ (sends `register` again, back to the loader)\n\n\n[Ekaterina Surmilo]: _Promo code without an app release_\n_marketing changes the code in Builder, the app applies it_\n_1. Button “Get discount”_\nTap → _Custom Action_ `apply_promo`\n• _Add argument_ `promo_code` = `\"WINTER24\"` (String constant)\n_2. App_\napplies the code on its backend\n_3. Next campaign_\nchange it to `SPRING25` in Builder → publish. no app release.\n\n[Ekaterina Surmilo]: _Skip the push screen if push is already on_\n_users who already allowed push never see the permission screen_\n_1. Variable_\n`push_granted`\n• type Boolean, Initial value `false`\n• _Set by the app_ :white_check_mark:\n_2. App_\nsends `true` (a real boolean: `\"yes\"` or `1` is ignored)\n_3. Continue button on the screen before the permission screen_\n_Conditional Action_: if `push_granted = true` → go past the permission screen\n:bulb: the value is read at the tap, so the app can send it any time before.\n\n[Ekaterina Surmilo]: _Info block that matches the user’s goal_\n_one screen, the right message for each goal_\n_1. App_\nsends `user_goal`, e.g. `can_we_talk`\n_2. Screen_\n• each goal’s block goes in its own container, visible only for its value\n• plus a _fallback container_ for no match or an older SDK\n\n\n[Ekaterina Surmilo]: _“Building your plan” screen that waits for the app_\n_the quiz collects answers → the app builds a plan → the flow shows the result_\n_1. Variables_ (both _Set by the app_ :white_check_mark:)\n• `plan_ready`: Boolean, Initial value `false`\n• `plan_title`: String, Initial value `your personal plan`\n_2. Last quiz button_\n_Custom Action_ `build_plan`\n• arguments `goal`, `level`, `schedule` = the quiz variables (String, Number or Boolean only)\n• then _Navigate to Screen_ → “building your plan…” loader\n_3. Loader_\n_On app value_ on `plan_ready` → _Conditional Action_: `true` → result screen\n:bulb: send `plan_title` in the same message as `plan_ready`\n_4. Result screen_\nthe text uses `plan_title`, so the user sees e.g. “8-week 10K plan”\n_5. Safety net_\n_On Screen Appear_ → _Navigate to Screen_ → result screen, _Delay_ up to 5 s\n• if the app answers later, `plan_title` still updates there\n\n\n[Viktoriya Kirsanova]: <@U09UZ0GJYKE> hi! A client question that fits this feature.\n One iOS paywall flow has a Tabs element (Premium / ProDrive). They want to open it on a different tab depending on where the user came from, with no flash of the default tab.\n Tabs only have a static “Selected by default”, and there’s no action to select a tab. My idea: a String variable `start_tab` (Set by the app), two copies of the Tabs element with different defaults, and visibility by condition on `start_tab`. The app sends the value via `sendAppMessage` after `getFlowConfiguration`, before the flow appears.\n1. Will this work, and will the first frame show the right tab on iOS?\n2. Is there a cleaner way, e.g. binding the Tabs selection to a variable? Is that planned?\n\n\n[Ekaterina Surmilo]: <@U06JP8BJFEV> Yes, this works on iOS, and the first frame shows the right tab.\nA few things to keep in mind:\n• Each Tabs copy needs its own selectable group. If you create the second copy with Duplicate or copy/paste, it stays in the same group as the original. Then it opens on the wrong panel with no tab highlighted. Add the second Tabs from the elements menu, or move its tabs to a new group.\n• Send the value before the screen with the tabs appears. If the tabs are on the first screen, send it after getFlowConfiguration and before you present the flow. If they’re on a later screen, sending after the flow is shown also works, as long as the value arrives before the user reaches that screen. If it arrives while the tabs are already on screen, users will see the default tab first and then a switch..\nThere’s currently no way to select a tab by an action or by a condition. We’ve filed a feature request to open the flow on the right tab based on a condition or a value from your app, so you won’t need two copies. We’ll let you know when it’s available.\n\n[Viktoriya Kirsanova]: Thanks a lot!",
+      "matchingReplies": [
+        {
+          "userId": "U06JP8BJFEV",
+          "userName": "Viktoriya Kirsanova",
+          "text": "<@U09UZ0GJYKE> hi! A client question that fits this feature.\n One iOS paywall flow has a Tabs element (Premium / ProDrive). They want to open it on a different tab depending on where the user came from, with no flash of the default tab.\n Tabs only have a static “Selected by default”, and there’s no action to select a tab. My idea: a String variable `start_tab` (Set by the app), two copies of the Tabs element with different defaults, and visibility by condition on `start_tab`. The app sends the value via `sendAppMessage` after `getFlowConfiguration`, before the flow appears.\n1. Will this work, and will the first frame show the right tab on iOS?\n2. Is there a cleaner way, e.g. binding the Tabs selection to a variable? Is that planned?\n",
+          "date": "2026-12-10T11:05:33.485Z",
+          "images": []
+        }
+      ],
       "hasTeamMention": true,
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CQ9AZLWB1/monosnap_adapty_2026-12-08_23-10-32.png",
@@ -1047,244 +1251,6 @@
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CL3U1MG6L/monosnap_adapty_2026-11-19_15-38-30.png",
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CNTR765K2/cleanshot_2026-11-30_at_11.50.38_2x.png"
       ]
-    },
-    {
-      "id": "1795005592.987729",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795005592987729",
-      "name": "Platform conditions are live in Flow Builder!",
-      "message": "Platform conditions are live in Flow Builder!\n\nOne Flow can now behave differently on iOS and Android\nNo more duplicate Flows just because one screen is iOS-only, like an ATT explainer\nEvery condition now has a System tab with system.platform = iOS / Android\n\nHow to use it:\n• show or hide an element: Visibility → Conditional → Edit conditions → System → system.platform\n• skip a screen on one platform: add a Conditional Action to the button before it, e.g. iOS → ATT screen, otherwise → next screen. Android users never see that screen, Back included\n• check both branches in the builder: switch the preview device from iPhone to Pixel\n\nGood to know:\n• works with the current iOS and Android SDKs (4.0+): the SDK reports the platform itself, no app update needed. Just republish the Flow\n• Huawei devices count as Android\n• platform can be combined with any other condition (variables, products, element states)\n• conditions by screen size (small iPhones, foldables) aren’t supported yet, that’s a separate feature\n\nDocs: <https://adapty.io/docs/onboarding-actions#show-a-screen-on-one-platform-only|adapty.io/docs/onboarding-actions#…>\n<https://adapty.io/docs/onboarding-element-visibility#show-an-element-on-one-platform-only|adapty.io/docs/onboarding-element-visibility#…>",
-      "releaseDate": "2026-11-18",
-      "thread": [
-        {
-          "userId": "U0BB5T65SF6",
-          "userName": "Kamil Lotfullin",
-          "text": "Platform conditions are live in Flow Builder!\n\nOne Flow can now behave differently on iOS and Android\nNo more duplicate Flows just because one screen is iOS-only, like an ATT explainer\nEvery condition now has a System tab with system.platform = iOS / Android\n\nHow to use it:\n• show or hide an element: Visibility → Conditional → Edit conditions → System → system.platform\n• skip a screen on one platform: add a Conditional Action to the button before it, e.g. iOS → ATT screen, otherwise → next screen. Android users never see that screen, Back included\n• check both branches in the builder: switch the preview device from iPhone to Pixel\n\nGood to know:\n• works with the current iOS and Android SDKs (4.0+): the SDK reports the platform itself, no app update needed. Just republish the Flow\n• Huawei devices count as Android\n• platform can be combined with any other condition (variables, products, element states)\n• conditions by screen size (small iPhones, foldables) aren’t supported yet, that’s a separate feature\n\nDocs: <https://adapty.io/docs/onboarding-actions#show-a-screen-on-one-platform-only|adapty.io/docs/onboarding-actions#…>\n<https://adapty.io/docs/onboarding-element-visibility#show-an-element-on-one-platform-only|adapty.io/docs/onboarding-element-visibility#…>",
-          "date": "2026-11-18T12:39:52.987Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CJULWNWN6/image.png"
-          ]
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "fire!\nwdyt - what do we need to do to make such routing by country or other parameter? like showing miles or kilometers on screen X based on a country",
-          "date": "2026-11-18T12:56:40.585Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "maybe this\n&gt; Ветвление по выбору (kg / lbs) — сейчас нужны две формулы и Conditional text.\n",
-          "date": "2026-11-19T10:47:21.660Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "and custom elements v2",
-          "date": "2026-11-19T10:47:28.517Z",
-          "images": []
-        }
-      ],
-      "content": "[Kamil Lotfullin]: Platform conditions are live in Flow Builder!\n\nOne Flow can now behave differently on iOS and Android\nNo more duplicate Flows just because one screen is iOS-only, like an ATT explainer\nEvery condition now has a System tab with system.platform = iOS / Android\n\nHow to use it:\n• show or hide an element: Visibility → Conditional → Edit conditions → System → system.platform\n• skip a screen on one platform: add a Conditional Action to the button before it, e.g. iOS → ATT screen, otherwise → next screen. Android users never see that screen, Back included\n• check both branches in the builder: switch the preview device from iPhone to Pixel\n\nGood to know:\n• works with the current iOS and Android SDKs (4.0+): the SDK reports the platform itself, no app update needed. Just republish the Flow\n• Huawei devices count as Android\n• platform can be combined with any other condition (variables, products, element states)\n• conditions by screen size (small iPhones, foldables) aren’t supported yet, that’s a separate feature\n\nDocs: <https://adapty.io/docs/onboarding-actions#show-a-screen-on-one-platform-only|adapty.io/docs/onboarding-actions#…>\n<https://adapty.io/docs/onboarding-element-visibility#show-an-element-on-one-platform-only|adapty.io/docs/onboarding-element-visibility#…>\n\n[Maxim Borisik]: fire!\nwdyt - what do we need to do to make such routing by country or other parameter? like showing miles or kilometers on screen X based on a country\n\n[Maxim Borisik]: maybe this\n&gt; Ветвление по выбору (kg / lbs) — сейчас нужны две формулы и Conditional text.\n\n\n[Maxim Borisik]: and custom elements v2",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "fire!\nwdyt - what do we need to do to make such routing by country or other parameter? like showing miles or kilometers on screen X based on a country",
-          "date": "2026-11-18T12:56:40.585Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "maybe this\n&gt; Ветвление по выбору (kg / lbs) — сейчас нужны две формулы и Conditional text.\n",
-          "date": "2026-11-19T10:47:21.660Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": false,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CJULWNWN6/image.png"
-      ]
-    },
-    {
-      "id": "1794854353.190329",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1794854353190329",
-      "name": "*Flow Builder: conditions can now check other elements’ states*",
-      "message": "*Flow Builder: conditions can now check other elements’ states*\n\nConditions in a flow can now check the state of another element on the screen, not just variables. For example: “show a hint while the Continue button is Disabled”.\n\n*Where it works:* element visibility, another element’s state condition, conditional actions, and conditional text.\n\n*How to use it:* the condition picker has a new *States* tab. It lists the elements on the current screen that have states of their own: Disabled, Selected, Active, Invalid or custom. Pick an element, choose = or ≠, then pick the state. Preview follows the state switcher; on device, the element’s real state applies.\n\n*Use cases:*\n• Explain a disabled button, e.g. “Accept the terms to continue”, without repeating the button’s condition.\n• Keep elements in sync: a second button turns off together with the first, or a text changes with an element’s state.\n• Branch a tap by another element’s state.\n*Limitations:*\n• Only elements on the same screen, or in the same component, can be referenced.\n• Circular references are blocked in the picker. If one gets into a config anyway, publishing stops with a clear error.\n• A reference to a deleted element or state is highlighted in the builder and evaluates to false on device.\n• An element has one active state at a time. For example, Selected is false while the element is Disabled. To check whether an option is selected in a group, use the group variable.\nWorks on iOS and Android with no SDK update needed. Republish the flow for the changes to reach users.",
-      "releaseDate": "2026-11-16",
-      "thread": [
-        {
-          "userId": "U08JY3U9S7P",
-          "userName": "Lera Eroshevich",
-          "text": "*Flow Builder: conditions can now check other elements’ states*\n\nConditions in a flow can now check the state of another element on the screen, not just variables. For example: “show a hint while the Continue button is Disabled”.\n\n*Where it works:* element visibility, another element’s state condition, conditional actions, and conditional text.\n\n*How to use it:* the condition picker has a new *States* tab. It lists the elements on the current screen that have states of their own: Disabled, Selected, Active, Invalid or custom. Pick an element, choose = or ≠, then pick the state. Preview follows the state switcher; on device, the element’s real state applies.\n\n*Use cases:*\n• Explain a disabled button, e.g. “Accept the terms to continue”, without repeating the button’s condition.\n• Keep elements in sync: a second button turns off together with the first, or a text changes with an element’s state.\n• Branch a tap by another element’s state.\n*Limitations:*\n• Only elements on the same screen, or in the same component, can be referenced.\n• Circular references are blocked in the picker. If one gets into a config anyway, publishing stops with a clear error.\n• A reference to a deleted element or state is highlighted in the builder and evaluates to false on device.\n• An element has one active state at a time. For example, Selected is false while the element is Disabled. To check whether an option is selected in a group, use the group variable.\nWorks on iOS and Android with no SDK update needed. Republish the flow for the changes to reach users.",
-          "date": "2026-11-16T18:39:13.190Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CJ10ZEUTV/image.png"
-          ]
-        },
-        {
-          "userId": "U08JY3U9S7P",
-          "userName": "Lera Eroshevich",
-          "text": "<@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
-          "date": "2026-11-16T18:41:01.934Z",
-          "images": []
-        },
-        {
-          "userId": "U08JY3U9S7P",
-          "userName": "Lera Eroshevich",
-          "text": "*Update:* deleting an element, state or variable that conditions use now asks first and lists those conditions. A flow with a broken reference can’t be published until it’s fixed (*Can’t publish yet* → *Broken references*). Live flows aren’t affected.",
-          "date": "2026-11-19T17:18:38.506Z",
-          "images": []
-        }
-      ],
-      "content": "[Lera Eroshevich]: *Flow Builder: conditions can now check other elements’ states*\n\nConditions in a flow can now check the state of another element on the screen, not just variables. For example: “show a hint while the Continue button is Disabled”.\n\n*Where it works:* element visibility, another element’s state condition, conditional actions, and conditional text.\n\n*How to use it:* the condition picker has a new *States* tab. It lists the elements on the current screen that have states of their own: Disabled, Selected, Active, Invalid or custom. Pick an element, choose = or ≠, then pick the state. Preview follows the state switcher; on device, the element’s real state applies.\n\n*Use cases:*\n• Explain a disabled button, e.g. “Accept the terms to continue”, without repeating the button’s condition.\n• Keep elements in sync: a second button turns off together with the first, or a text changes with an element’s state.\n• Branch a tap by another element’s state.\n*Limitations:*\n• Only elements on the same screen, or in the same component, can be referenced.\n• Circular references are blocked in the picker. If one gets into a config anyway, publishing stops with a clear error.\n• A reference to a deleted element or state is highlighted in the builder and evaluates to false on device.\n• An element has one active state at a time. For example, Selected is false while the element is Disabled. To check whether an option is selected in a group, use the group variable.\nWorks on iOS and Android with no SDK update needed. Republish the flow for the changes to reach users.\n\n[Lera Eroshevich]: <@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi\n\n[Lera Eroshevich]: *Update:* deleting an element, state or variable that conditions use now asks first and lists those conditions. A flow with a broken reference can’t be published until it’s fixed (*Can’t publish yet* → *Broken references*). Live flows aren’t affected.",
-      "matchingReplies": [],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CJ10ZEUTV/image.png"
-      ]
-    },
-    {
-      "id": "1794836972.713309",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1794836972713309",
-      "name": "Custom elements are live in Flow Builder! :fire:",
-      "message": "Custom elements are live in Flow Builder! :fire:\n\nA custom element is a new block: Add element → Media → Custom element\nThe client’s app fills it with its own native view: a Lottie or Rive animation, a chart, a map, a picker, anything their devs can build in SwiftUI or UIKit\nWhatever you put inside the block in the builder is the fallback. Users see it when the app has no view for it, so nothing breaks\n\nHow to use it:\n• add the block, set its Type and ID, put the fallback inside\n• the client’s devs register a view for that Type in the app with iOS SDK 4.4.0 or later\n• publish the Flow. It’s safe to publish before the app update: until then users see the fallback\nGood to know:\n• native views (inside custom elements) work on iOS SDK 4.4.0+. Android and cross-platform SDKs show the fallback for now, Android is next\n• v1 is one-way: the view can’t trigger flow actions, and its value doesn’t go back into flow variables yet. That’s will come in v2\n• a new native view (inside custom elements) needs an app release, everything else is just a republish\nDocs: <https://adapty.io/docs/flow-custom-elements|adapty.io/docs/flow-custom-elements>",
-      "releaseDate": "2026-11-16",
-      "thread": [
-        {
-          "userId": "U0BB5T65SF6",
-          "userName": "Kamil Lotfullin",
-          "text": "Custom elements are live in Flow Builder! :fire:\n\nA custom element is a new block: Add element → Media → Custom element\nThe client’s app fills it with its own native view: a Lottie or Rive animation, a chart, a map, a picker, anything their devs can build in SwiftUI or UIKit\nWhatever you put inside the block in the builder is the fallback. Users see it when the app has no view for it, so nothing breaks\n\nHow to use it:\n• add the block, set its Type and ID, put the fallback inside\n• the client’s devs register a view for that Type in the app with iOS SDK 4.4.0 or later\n• publish the Flow. It’s safe to publish before the app update: until then users see the fallback\nGood to know:\n• native views (inside custom elements) work on iOS SDK 4.4.0+. Android and cross-platform SDKs show the fallback for now, Android is next\n• v1 is one-way: the view can’t trigger flow actions, and its value doesn’t go back into flow variables yet. That’s will come in v2\n• a new native view (inside custom elements) needs an app release, everything else is just a republish\nDocs: <https://adapty.io/docs/flow-custom-elements|adapty.io/docs/flow-custom-elements>",
-          "date": "2026-11-16T13:49:32.713Z",
-          "images": []
-        },
-        {
-          "userId": "U0BB5T65SF6",
-          "userName": "Kamil Lotfullin",
-          "text": "this video shows how flow with custom elements previews in adapty app  (fallback elements are presented since adapty app does not know what native views to display)",
-          "date": "2026-11-16T13:50:24.898Z",
-          "images": []
-        },
-        {
-          "userId": "U07J9LKBQ5U",
-          "userName": "Yurii Kleimenov",
-          "text": "Finally! <@U08QUJMN0UV>, what do you think about combining this with custom actions and our virtual currency to build use cases for AI-token apps, short-drama apps, etc.? If you need more context, we can discuss it in more detail.",
-          "date": "2026-11-16T13:54:06.201Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "Guys, this is huge! I think it’s the main release of the quarter\n\nnow it’s hard to say that our builder CAN’T do something.\n\nusers can finally do LOTTIE / RIVE animations (and way more things). let’s make all the clients/prospects happy. now it’s IOS only, awaiting other platforms asap. i’ll ping you\n\nour skill knows about it as well\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KC9S1QMC> <!subteam^S03KM96DV0U>",
-          "date": "2026-11-16T14:15:57.635Z",
-          "images": []
-        },
-        {
-          "userId": "U0A266T9SJE",
-          "userName": "Melike Sezer",
-          "text": "yeyyy!",
-          "date": "2026-11-16T14:20:03.558Z",
-          "images": []
-        },
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "v2 is where the real fun will start!",
-          "date": "2026-11-16T15:05:34.432Z",
-          "images": []
-        },
-        {
-          "userId": "U03DFSCP8CW",
-          "userName": "Mike Gorokhov",
-          "text": "<@U0A4F2RSMQQ> any spoilers?",
-          "date": "2026-11-16T15:44:16.760Z",
-          "images": []
-        },
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "actually Kamil spoiled it already a little bit \n\nclient code would interact with our flow, so limitless possibilities to build really complex and ternary flows! ",
-          "date": "2026-11-17T06:54:09.211Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "good news - RN &amp; Flutter sdk is live! \n",
-          "date": "2026-11-24T19:43:28.941Z",
-          "images": []
-        }
-      ],
-      "content": "[Kamil Lotfullin]: Custom elements are live in Flow Builder! :fire:\n\nA custom element is a new block: Add element → Media → Custom element\nThe client’s app fills it with its own native view: a Lottie or Rive animation, a chart, a map, a picker, anything their devs can build in SwiftUI or UIKit\nWhatever you put inside the block in the builder is the fallback. Users see it when the app has no view for it, so nothing breaks\n\nHow to use it:\n• add the block, set its Type and ID, put the fallback inside\n• the client’s devs register a view for that Type in the app with iOS SDK 4.4.0 or later\n• publish the Flow. It’s safe to publish before the app update: until then users see the fallback\nGood to know:\n• native views (inside custom elements) work on iOS SDK 4.4.0+. Android and cross-platform SDKs show the fallback for now, Android is next\n• v1 is one-way: the view can’t trigger flow actions, and its value doesn’t go back into flow variables yet. That’s will come in v2\n• a new native view (inside custom elements) needs an app release, everything else is just a republish\nDocs: <https://adapty.io/docs/flow-custom-elements|adapty.io/docs/flow-custom-elements>\n\n[Kamil Lotfullin]: this video shows how flow with custom elements previews in adapty app  (fallback elements are presented since adapty app does not know what native views to display)\n\n[Yurii Kleimenov]: Finally! <@U08QUJMN0UV>, what do you think about combining this with custom actions and our virtual currency to build use cases for AI-token apps, short-drama apps, etc.? If you need more context, we can discuss it in more detail.\n\n[Maxim Borisik]: Guys, this is huge! I think it’s the main release of the quarter\n\nnow it’s hard to say that our builder CAN’T do something.\n\nusers can finally do LOTTIE / RIVE animations (and way more things). let’s make all the clients/prospects happy. now it’s IOS only, awaiting other platforms asap. i’ll ping you\n\nour skill knows about it as well\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KC9S1QMC> <!subteam^S03KM96DV0U>\n\n[Melike Sezer]: yeyyy!\n\n[Denis Dolbilin]: v2 is where the real fun will start!\n\n[Mike Gorokhov]: <@U0A4F2RSMQQ> any spoilers?\n\n[Denis Dolbilin]: actually Kamil spoiled it already a little bit \n\nclient code would interact with our flow, so limitless possibilities to build really complex and ternary flows! \n\n[Maxim Borisik]: good news - RN &amp; Flutter sdk is live! \n",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "Guys, this is huge! I think it’s the main release of the quarter\n\nnow it’s hard to say that our builder CAN’T do something.\n\nusers can finally do LOTTIE / RIVE animations (and way more things). let’s make all the clients/prospects happy. now it’s IOS only, awaiting other platforms asap. i’ll ping you\n\nour skill knows about it as well\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KC9S1QMC> <!subteam^S03KM96DV0U>",
-          "date": "2026-11-16T14:15:57.635Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": []
-    },
-    {
-      "id": "1794833520.478279",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1794833520478279",
-      "name": "Hey team! Two more animation features in Flow Builder :sparkles:",
-      "message": "Hey team! Two more animation features in Flow Builder :sparkles:\n\n_Auto-advance to the next screen_\n• add On Screen Appear → Navigate to Screen and set a Delay - the screen moves on by itself after N seconds\n• for splash screens, “analyzing your answers” loaders and similar steps\n• if the user leaves the screen earlier or opens a sheet or alert, the auto-advance is cancelled\n\n_Show / Hide animations and delayed reveal_\n• Show element and Hide element now have an animation: Fade in, Rise, Pop or None\n• each one has duration, delay and easing; Rise also has distance, Pop has start scale\n• Hide plays the same effect in reverse, and the element keeps its place until it’s fully hidden\n• “show the close button after 3 s” is now just On Screen Appear → Show with Fade in and Delay 3000\n• a button can’t be tapped until its reveal finishes\n• close buttons with a show delay from the old Paywall Builder keep the delay and fade in after migration",
-      "releaseDate": "2026-11-16",
-      "thread": [
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "Hey team! Two more animation features in Flow Builder :sparkles:\n\n_Auto-advance to the next screen_\n• add On Screen Appear → Navigate to Screen and set a Delay - the screen moves on by itself after N seconds\n• for splash screens, “analyzing your answers” loaders and similar steps\n• if the user leaves the screen earlier or opens a sheet or alert, the auto-advance is cancelled\n\n_Show / Hide animations and delayed reveal_\n• Show element and Hide element now have an animation: Fade in, Rise, Pop or None\n• each one has duration, delay and easing; Rise also has distance, Pop has start scale\n• Hide plays the same effect in reverse, and the element keeps its place until it’s fully hidden\n• “show the close button after 3 s” is now just On Screen Appear → Show with Fade in and Delay 3000\n• a button can’t be tapped until its reveal finishes\n• close buttons with a show delay from the old Paywall Builder keep the delay and fade in after migration",
-          "date": "2026-11-16T12:52:00.478Z",
-          "images": []
-        },
-        {
-          "userId": "U0903TFULQ3",
-          "userName": "Andrii Hermanov",
-          "text": "<@U08QUJMN0UV> <@U0A3NG4G5E3> <@U03Q2R7AGLA> fyi",
-          "date": "2026-11-16T12:53:38.868Z",
-          "images": []
-        },
-        {
-          "userId": "U0A3NG4G5E3",
-          "userName": "Gene Titerman",
-          "text": "<https://adapty.io/docs/flow-show-hide-animations|adapty.io/docs/flow-show-hide-animations>\n<https://adapty.io/docs/flow-screen-transitions|adapty.io/docs/flow-screen-transitions>",
-          "date": "2026-11-16T12:56:57.610Z",
-          "images": []
-        },
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "also supported in flow-generator",
-          "date": "2026-11-16T12:57:29.737Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> many clients wanted it. now they can build even sexier screens",
-          "date": "2026-11-16T13:14:00.339Z",
-          "images": []
-        }
-      ],
-      "content": "[Andrii Hermanov]: Hey team! Two more animation features in Flow Builder :sparkles:\n\n_Auto-advance to the next screen_\n• add On Screen Appear → Navigate to Screen and set a Delay - the screen moves on by itself after N seconds\n• for splash screens, “analyzing your answers” loaders and similar steps\n• if the user leaves the screen earlier or opens a sheet or alert, the auto-advance is cancelled\n\n_Show / Hide animations and delayed reveal_\n• Show element and Hide element now have an animation: Fade in, Rise, Pop or None\n• each one has duration, delay and easing; Rise also has distance, Pop has start scale\n• Hide plays the same effect in reverse, and the element keeps its place until it’s fully hidden\n• “show the close button after 3 s” is now just On Screen Appear → Show with Fade in and Delay 3000\n• a button can’t be tapped until its reveal finishes\n• close buttons with a show delay from the old Paywall Builder keep the delay and fade in after migration\n\n[Andrii Hermanov]: <@U08QUJMN0UV> <@U0A3NG4G5E3> <@U03Q2R7AGLA> fyi\n\n[Gene Titerman]: <https://adapty.io/docs/flow-show-hide-animations|adapty.io/docs/flow-show-hide-animations>\n<https://adapty.io/docs/flow-screen-transitions|adapty.io/docs/flow-screen-transitions>\n\n[Elina Andreeva]: also supported in flow-generator\n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> many clients wanted it. now they can build even sexier screens",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> many clients wanted it. now they can build even sexier screens",
-          "date": "2026-11-16T13:14:00.339Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": []
     }
   ]
 }
