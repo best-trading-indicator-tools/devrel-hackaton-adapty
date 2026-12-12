@@ -1,7 +1,45 @@
 {
-  "syncedAt": "2026-12-11T00:29:24.573Z",
+  "syncedAt": "2026-12-12T00:29:24.184Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1796977493.001869",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796977493001869",
+      "name": "*flow builder: data for custom elements*",
+      "message": "*flow builder: data for custom elements*\n\na custom element now gets data from the flow and gives values back. the native view reads fixed values and flow variables, and sends its own values to flow variables with the element message. the flow reacts at once: texts, conditions and transitions, with no user tap.\n\n• builder: select a custom element and open the new _Data_ section. _Payload_: fields with a value type (Text, Number, Boolean or Image); turn on “Include in Localizations” to translate a Text or an Image per language. _Variables_: tie a view field to a flow variable, one way (the view reads it or writes it) or both ways\n• docs: <https://adapty.io/docs/flow-custom-elements|adapty.io/docs/flow-custom-elements>\nwhat clients can build:\n1. a native age or weight picker that writes the answer to a flow variable, and the next screen says “you are 27\"\n2. a native map or chart that starts with a zoom level from the flow and sends the new zoom back\n3. a native card with a localized title and image from the flow, translated in the Localizations panel\nnote: needs Adapty SDK 4.4+ with a registered native view; older SDKs and apps with no view show the fallback of the element\nskills: ask an agent with the adapty skills for a native element with flow data, and get a ready flow config",
+      "releaseDate": "2026-12-11",
+      "thread": [
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "*flow builder: data for custom elements*\n\na custom element now gets data from the flow and gives values back. the native view reads fixed values and flow variables, and sends its own values to flow variables with the element message. the flow reacts at once: texts, conditions and transitions, with no user tap.\n\n• builder: select a custom element and open the new _Data_ section. _Payload_: fields with a value type (Text, Number, Boolean or Image); turn on “Include in Localizations” to translate a Text or an Image per language. _Variables_: tie a view field to a flow variable, one way (the view reads it or writes it) or both ways\n• docs: <https://adapty.io/docs/flow-custom-elements|adapty.io/docs/flow-custom-elements>\nwhat clients can build:\n1. a native age or weight picker that writes the answer to a flow variable, and the next screen says “you are 27\"\n2. a native map or chart that starts with a zoom level from the flow and sends the new zoom back\n3. a native card with a localized title and image from the flow, translated in the Localizations panel\nnote: needs Adapty SDK 4.4+ with a registered native view; older SDKs and apps with no view show the fallback of the element\nskills: ask an agent with the adapty skills for a native element with flow data, and get a ready flow config",
+          "date": "2026-12-11T08:24:53.001Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CRKP38MQW/custom-element-data.png"
+          ]
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+          "date": "2026-12-11T08:26:53.847Z",
+          "images": []
+        },
+        {
+          "userId": "U0BB5T65SF6",
+          "userName": "Kamil Lotfullin",
+          "text": "now Custom Elements are truly UNSTOPPABLE!\nany interaction you can imagine - now is possible, with this update!",
+          "date": "2026-12-11T08:32:41.099Z",
+          "images": []
+        }
+      ],
+      "content": "[Ekaterina Surmilo]: *flow builder: data for custom elements*\n\na custom element now gets data from the flow and gives values back. the native view reads fixed values and flow variables, and sends its own values to flow variables with the element message. the flow reacts at once: texts, conditions and transitions, with no user tap.\n\n• builder: select a custom element and open the new _Data_ section. _Payload_: fields with a value type (Text, Number, Boolean or Image); turn on “Include in Localizations” to translate a Text or an Image per language. _Variables_: tie a view field to a flow variable, one way (the view reads it or writes it) or both ways\n• docs: <https://adapty.io/docs/flow-custom-elements|adapty.io/docs/flow-custom-elements>\nwhat clients can build:\n1. a native age or weight picker that writes the answer to a flow variable, and the next screen says “you are 27\"\n2. a native map or chart that starts with a zoom level from the flow and sends the new zoom back\n3. a native card with a localized title and image from the flow, translated in the Localizations panel\nnote: needs Adapty SDK 4.4+ with a registered native view; older SDKs and apps with no view show the fallback of the element\nskills: ask an agent with the adapty skills for a native element with flow data, and get a ready flow config\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>\n\n[Kamil Lotfullin]: now Custom Elements are truly UNSTOPPABLE!\nany interaction you can imagine - now is possible, with this update!",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CRKP38MQW/custom-element-data.png"
+      ]
+    },
     {
       "id": "1796914817.183999",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796914817183999",
@@ -79,9 +117,16 @@
           "text": "design was not the point! :grin:",
           "date": "2026-12-10T16:01:08.741Z",
           "images": []
+        },
+        {
+          "userId": "U0BB5T65SF6",
+          "userName": "Kamil Lotfullin",
+          "text": "LFG, amazing job <@U0A4F2RSMQQ>!",
+          "date": "2026-12-11T07:09:18.833Z",
+          "images": []
         }
       ],
-      "content": "[Denis Dolbilin]: hey guys! it is a layout day in builder finally!\nnow you can have different layouts for every screen size, or maybe a platform!\nso no need to multiply flows with segments, everything in one flow from now on\nyou can have different products, different UI and action dependent on breakpoints or platform\navailable in CLI soon!\n\nnote:\nbreakpoints capped at 10 per flow right now, if we see the demand, we will increase it\nalso, this version of layouts has some limitations - every layout have same number of screens, so delete one screen in layout for android, it will be removed from every layout as well\nand there is no analytics yet per layout, so for that you still need segments\nbut I will continue to work on that, so I hope that in Q1 I will give you even greater layouts without this limitations\n\n[Maxim Borisik]: hellll yeah!!!! \none of the best updates so far \n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> finally = no more “please do a separate flow for IPAD or for Iphone DUO”. just one flow with flexibility inside\n\ni think everyone will love it\n\n[Maxim Borisik]: probably the ugliest ipad paywall nominee haha\n\n[Denis Dolbilin]: design was not the point! :grin:",
+      "content": "[Denis Dolbilin]: hey guys! it is a layout day in builder finally!\nnow you can have different layouts for every screen size, or maybe a platform!\nso no need to multiply flows with segments, everything in one flow from now on\nyou can have different products, different UI and action dependent on breakpoints or platform\navailable in CLI soon!\n\nnote:\nbreakpoints capped at 10 per flow right now, if we see the demand, we will increase it\nalso, this version of layouts has some limitations - every layout have same number of screens, so delete one screen in layout for android, it will be removed from every layout as well\nand there is no analytics yet per layout, so for that you still need segments\nbut I will continue to work on that, so I hope that in Q1 I will give you even greater layouts without this limitations\n\n[Maxim Borisik]: hellll yeah!!!! \none of the best updates so far \n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> finally = no more “please do a separate flow for IPAD or for Iphone DUO”. just one flow with flexibility inside\n\ni think everyone will love it\n\n[Maxim Borisik]: probably the ugliest ipad paywall nominee haha\n\n[Denis Dolbilin]: design was not the point! :grin:\n\n[Kamil Lotfullin]: LFG, amazing job <@U0A4F2RSMQQ>!",
       "matchingReplies": [
         {
           "userId": "U08EVBTE69E",
@@ -1201,56 +1246,6 @@
       ],
       "hasTeamMention": true,
       "images": []
-    },
-    {
-      "id": "1795099194.151379",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795099194151379",
-      "name": "*Flow Builder: two new countdown timer modes* :timer_clock:",
-      "message": "*Flow Builder: two new countdown timer modes* :timer_clock: \n\nThe Countdown timer in the Flow Builder has two new options in *Behavior*:\n\n• *Until date.* The timer counts down to a fixed date and time that you set in the builder, for example the end of a Black Friday sale. Pick a time zone so that the sale ends at the same moment for every user. Or select *User’s local time* so that it ends at the same clock time in each user’s own time zone. If a user opens the screen after the end, the timer shows zero.\n• *Developer defined.* Your app sets the end date for each user through a *Timer ID*. Use it for personal offers or trials that end at a different time for each user. Enter the Timer ID in the builder, and your developer passes the end date for that ID through the SDK timer resolver. If the app gives no date, the timer counts down one hour.\nBoth modes also work with these features:\n\n• *On timer end* runs once each time the user opens the screen, also when the end date is already past.\n• Timers with the same Timer ID on different screens share one countdown.\n• The builder doesn’t publish a flow until each timer has a valid end date or Timer ID.\n• *Recreate as flow* keeps the Developer defined timers of legacy paywalls.\n",
-      "releaseDate": "2026-11-19",
-      "thread": [
-        {
-          "userId": "U09UZ0GJYKE",
-          "userName": "Ekaterina Surmilo",
-          "text": "*Flow Builder: two new countdown timer modes* :timer_clock: \n\nThe Countdown timer in the Flow Builder has two new options in *Behavior*:\n\n• *Until date.* The timer counts down to a fixed date and time that you set in the builder, for example the end of a Black Friday sale. Pick a time zone so that the sale ends at the same moment for every user. Or select *User’s local time* so that it ends at the same clock time in each user’s own time zone. If a user opens the screen after the end, the timer shows zero.\n• *Developer defined.* Your app sets the end date for each user through a *Timer ID*. Use it for personal offers or trials that end at a different time for each user. Enter the Timer ID in the builder, and your developer passes the end date for that ID through the SDK timer resolver. If the app gives no date, the timer counts down one hour.\nBoth modes also work with these features:\n\n• *On timer end* runs once each time the user opens the screen, also when the end date is already past.\n• Timers with the same Timer ID on different screens share one countdown.\n• The builder doesn’t publish a flow until each timer has a valid end date or Timer ID.\n• *Recreate as flow* keeps the Developer defined timers of legacy paywalls.\n",
-          "date": "2026-11-19T14:39:54.151Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CK7J10C0N/monosnap_adapty_2026-11-19_15-38-48.png",
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL3U1MG6L/monosnap_adapty_2026-11-19_15-38-30.png"
-          ]
-        },
-        {
-          "userId": "U09UZ0GJYKE",
-          "userName": "Ekaterina Surmilo",
-          "text": "<@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
-          "date": "2026-11-19T14:40:28.231Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "perfect upd just before the black friday",
-          "date": "2026-11-19T14:40:57.354Z",
-          "images": []
-        },
-        {
-          "userId": "U07F3ULE4MA",
-          "userName": "Darina Kobzar",
-          "text": "huge thanks from Philips! they have been waiting for this for a while",
-          "date": "2026-11-30T10:51:53.901Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CNTR765K2/cleanshot_2026-11-30_at_11.50.38_2x.png"
-          ]
-        }
-      ],
-      "content": "[Ekaterina Surmilo]: *Flow Builder: two new countdown timer modes* :timer_clock: \n\nThe Countdown timer in the Flow Builder has two new options in *Behavior*:\n\n• *Until date.* The timer counts down to a fixed date and time that you set in the builder, for example the end of a Black Friday sale. Pick a time zone so that the sale ends at the same moment for every user. Or select *User’s local time* so that it ends at the same clock time in each user’s own time zone. If a user opens the screen after the end, the timer shows zero.\n• *Developer defined.* Your app sets the end date for each user through a *Timer ID*. Use it for personal offers or trials that end at a different time for each user. Enter the Timer ID in the builder, and your developer passes the end date for that ID through the SDK timer resolver. If the app gives no date, the timer counts down one hour.\nBoth modes also work with these features:\n\n• *On timer end* runs once each time the user opens the screen, also when the end date is already past.\n• Timers with the same Timer ID on different screens share one countdown.\n• The builder doesn’t publish a flow until each timer has a valid end date or Timer ID.\n• *Recreate as flow* keeps the Developer defined timers of legacy paywalls.\n\n\n[Ekaterina Surmilo]: <@U08QUJMN0UV> <@U0A3NG4G5E3> <!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi\n\n[Maxim Borisik]: perfect upd just before the black friday\n\n[Darina Kobzar]: huge thanks from Philips! they have been waiting for this for a while",
-      "matchingReplies": [],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CK7J10C0N/monosnap_adapty_2026-11-19_15-38-48.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL3U1MG6L/monosnap_adapty_2026-11-19_15-38-30.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CNTR765K2/cleanshot_2026-11-30_at_11.50.38_2x.png"
-      ]
     }
   ]
 }
