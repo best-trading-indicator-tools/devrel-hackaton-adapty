@@ -1,7 +1,47 @@
 {
-  "syncedAt": "2026-12-21T00:28:39.150Z",
+  "syncedAt": "2026-12-22T00:23:30.174Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1797896459.802309",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1797896459802309",
+      "name": "*Open a flow on any screen*",
+      "message": "*Open a flow on any screen*\nFlows no longer have to start from the first screen. Your app can now choose which screen to open: just pass the screen name, and the flow opens there.\n\n*When it’s useful*\n:dart: *Go straight to the right screen.* A user taps an upgrade banner and lands on your plans screen, skipping the intro.\n:leftwards_arrow_with_hook: *Continue onboarding.* A user left halfway through? Bring them back to the screen where they stopped.\n\n*Good to know*\n• *Answers aren’t restored.* The flow opens on the screen you choose, but quiz answers and variables start from their initial values.\n• *SDK version.* You need 4.8.0 or later. Older versions always open the first screen.\n• *Unknown screen name.* If the name isn’t found, the flow opens on the first screen.\n• *Analytics.* A flow view is counted only on the first screen. If a flow often opens on a later one, its conversion may look higher than it really is. We’ll change this logic in one of the upcoming releases.\n:book: Docs: <https://adapty.io/docs/flow-start-screen|adapty.io/docs/flow-start-screen>",
+      "releaseDate": "2026-12-21",
+      "thread": [
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "*Open a flow on any screen*\nFlows no longer have to start from the first screen. Your app can now choose which screen to open: just pass the screen name, and the flow opens there.\n\n*When it’s useful*\n:dart: *Go straight to the right screen.* A user taps an upgrade banner and lands on your plans screen, skipping the intro.\n:leftwards_arrow_with_hook: *Continue onboarding.* A user left halfway through? Bring them back to the screen where they stopped.\n\n*Good to know*\n• *Answers aren’t restored.* The flow opens on the screen you choose, but quiz answers and variables start from their initial values.\n• *SDK version.* You need 4.8.0 or later. Older versions always open the first screen.\n• *Unknown screen name.* If the name isn’t found, the flow opens on the first screen.\n• *Analytics.* A flow view is counted only on the first screen. If a flow often opens on a later one, its conversion may look higher than it really is. We’ll change this logic in one of the upcoming releases.\n:book: Docs: <https://adapty.io/docs/flow-start-screen|adapty.io/docs/flow-start-screen>",
+          "date": "2026-12-21T23:40:59.802Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CUNQWCZUJ/builder-screen-shown.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0D03BS8WJU/builder-copy-name.png"
+          ]
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "*How to set it up*\n1. In Flow Builder, hover over a screen in the *Screens* panel, open the *⋮* menu and choose *Copy name*.\n2. In your app, pass that name as `screen_name` in `startPayload` when you call `getFlowConfiguration`.\nTo continue onboarding, your app also needs to know where the user stopped. Turn on *Flow settings → Send screen shown events*, and the app will get an `adapty_screen_shown` action with the screen name each time a screen shows. Save the latest name and pass it the next time you load the flow.",
+          "date": "2026-12-21T23:41:39.670Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+          "date": "2026-12-21T23:42:38.369Z",
+          "images": []
+        }
+      ],
+      "content": "[Ekaterina Surmilo]: *Open a flow on any screen*\nFlows no longer have to start from the first screen. Your app can now choose which screen to open: just pass the screen name, and the flow opens there.\n\n*When it’s useful*\n:dart: *Go straight to the right screen.* A user taps an upgrade banner and lands on your plans screen, skipping the intro.\n:leftwards_arrow_with_hook: *Continue onboarding.* A user left halfway through? Bring them back to the screen where they stopped.\n\n*Good to know*\n• *Answers aren’t restored.* The flow opens on the screen you choose, but quiz answers and variables start from their initial values.\n• *SDK version.* You need 4.8.0 or later. Older versions always open the first screen.\n• *Unknown screen name.* If the name isn’t found, the flow opens on the first screen.\n• *Analytics.* A flow view is counted only on the first screen. If a flow often opens on a later one, its conversion may look higher than it really is. We’ll change this logic in one of the upcoming releases.\n:book: Docs: <https://adapty.io/docs/flow-start-screen|adapty.io/docs/flow-start-screen>\n\n[Ekaterina Surmilo]: *How to set it up*\n1. In Flow Builder, hover over a screen in the *Screens* panel, open the *⋮* menu and choose *Copy name*.\n2. In your app, pass that name as `screen_name` in `startPayload` when you call `getFlowConfiguration`.\nTo continue onboarding, your app also needs to know where the user stopped. Turn on *Flow settings → Send screen shown events*, and the app will get an `adapty_screen_shown` action with the screen name each time a screen shows. Save the latest name and pass it the next time you load the flow.\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CUNQWCZUJ/builder-screen-shown.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0D03BS8WJU/builder-copy-name.png"
+      ]
+    },
     {
       "id": "1796977493.001869",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1796977493001869",
@@ -1211,41 +1251,6 @@
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDQMLUE4/02-restore-outcomes.png",
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDQN5UJC/03-navigate-before-result-warning.png"
       ]
-    },
-    {
-      "id": "1795104618.501609",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795104618501609",
-      "name": "*Flow Builder: Number picker is live* :ferris_wheel:",
-      "message": "*Flow Builder: Number picker is live* :ferris_wheel:\n\nA new element, *Number picker*, puts a number wheel right on the screen: weight, height, age, anything a quiz or an h&amp;f onboarding asks for.\n• Set *min*, *max*, *step*, a *unit label* (kg, cm, years) and a *default value*.\n• The chosen number goes into a flow variable, so you can show it in text, use it in conditions and branch screens on it. The app also gets it with the other user inputs.\n• Style the rows with the usual text settings: font, size, color.\nGood to know:\n• Works with the current iOS and Android SDKs (4.0+), no app update needed. Just add it and publish the Flow.\n• iOS shows the native system wheel, Android a matching custom wheel, so they look slightly different.\n• Steps and bounds go in quarters (1, 0.5, 0.25).",
-      "releaseDate": "2026-11-19",
-      "thread": [
-        {
-          "userId": "U0CEASS8Z9D",
-          "userName": "Aleksandr Sakhatskii",
-          "text": "*Flow Builder: Number picker is live* :ferris_wheel:\n\nA new element, *Number picker*, puts a number wheel right on the screen: weight, height, age, anything a quiz or an h&amp;f onboarding asks for.\n• Set *min*, *max*, *step*, a *unit label* (kg, cm, years) and a *default value*.\n• The chosen number goes into a flow variable, so you can show it in text, use it in conditions and branch screens on it. The app also gets it with the other user inputs.\n• Style the rows with the usual text settings: font, size, color.\nGood to know:\n• Works with the current iOS and Android SDKs (4.0+), no app update needed. Just add it and publish the Flow.\n• iOS shows the native system wheel, Android a matching custom wheel, so they look slightly different.\n• Steps and bounds go in quarters (1, 0.5, 0.25).",
-          "date": "2026-11-19T16:10:18.501Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<@U0A266T9SJE> you’d and all H&amp;F apps would be happy! (and formulas are also coming :money-smell:)\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
-          "date": "2026-11-19T16:14:37.828Z",
-          "images": []
-        }
-      ],
-      "content": "[Aleksandr Sakhatskii]: *Flow Builder: Number picker is live* :ferris_wheel:\n\nA new element, *Number picker*, puts a number wheel right on the screen: weight, height, age, anything a quiz or an h&amp;f onboarding asks for.\n• Set *min*, *max*, *step*, a *unit label* (kg, cm, years) and a *default value*.\n• The chosen number goes into a flow variable, so you can show it in text, use it in conditions and branch screens on it. The app also gets it with the other user inputs.\n• Style the rows with the usual text settings: font, size, color.\nGood to know:\n• Works with the current iOS and Android SDKs (4.0+), no app update needed. Just add it and publish the Flow.\n• iOS shows the native system wheel, Android a matching custom wheel, so they look slightly different.\n• Steps and bounds go in quarters (1, 0.5, 0.25).\n\n[Maxim Borisik]: <@U0A266T9SJE> you’d and all H&amp;F apps would be happy! (and formulas are also coming :money-smell:)\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<@U0A266T9SJE> you’d and all H&amp;F apps would be happy! (and formulas are also coming :money-smell:)\n\n<!subteam^S07BZPQDBUJ> <!subteam^S03KM96DV0U> fyi",
-          "date": "2026-11-19T16:14:37.828Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": []
     }
   ]
 }
