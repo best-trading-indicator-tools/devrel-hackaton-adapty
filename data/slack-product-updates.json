@@ -1,7 +1,67 @@
 {
-  "syncedAt": "2026-12-22T00:23:30.174Z",
+  "syncedAt": "2026-12-23T00:23:18.953Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1797948953.606609",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1797948953606609",
+      "name": "*A/B tests in Retention Messaging* :apple::test_tube:",
+      "message": "*A/B tests in Retention Messaging* :apple::test_tube:\n\nHey team! Long awaited A/B tests in Retention Messaging are now live! Clients can now test which cancel-screen message saves more subscribers: which format performs better, which text resonates better with users, or which offer optimises the saved revenue.\n\nSome details:\n• To start a test, pick an audience, add 2 to 4 messages as variants, and set how subscribers split between them\n• A variant can also be “no message”, to see what the audience adds at all; if a user gets it, they will be moved to the next audience instead\n• Results show saved users, save rate and saved revenue for each variant, with the chance that it’s the best, so clients know when to stop the test and keep the winner\n",
+      "releaseDate": "2026-12-22",
+      "thread": [
+        {
+          "userId": "U0ACSQAKJA1",
+          "userName": "Nikolai Proskurin",
+          "text": "*A/B tests in Retention Messaging* :apple::test_tube:\n\nHey team! Long awaited A/B tests in Retention Messaging are now live! Clients can now test which cancel-screen message saves more subscribers: which format performs better, which text resonates better with users, or which offer optimises the saved revenue.\n\nSome details:\n• To start a test, pick an audience, add 2 to 4 messages as variants, and set how subscribers split between them\n• A variant can also be “no message”, to see what the audience adds at all; if a user gets it, they will be moved to the next audience instead\n• Results show saved users, save rate and saved revenue for each variant, with the chance that it’s the best, so clients know when to stop the test and keep the winner\n",
+          "date": "2026-12-22T14:15:53.606Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CUYN3391S/image.png"
+          ]
+        },
+        {
+          "userId": "U03DFSCP8CW",
+          "userName": "Mike Gorokhov",
+          "text": "<@U034A27SVHC> <@U07J9LKBQ5U> you know where we should have it :wink:",
+          "date": "2026-12-22T14:25:06.777Z",
+          "images": []
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "Congrats!!! This one is HUUUGE <!subteam^S03KC9S1QMC> <!subteam^S07BZPQDBUJ> <@U0ASX4X3CKZ> <@U05QELDHUUX>",
+          "date": "2026-12-22T14:25:26.961Z",
+          "images": []
+        },
+        {
+          "userId": "U07FKBD6QDS",
+          "userName": "Daniel Ridny",
+          "text": "Damn cool, thanks guys for this one delivered! :hands:\nSpreading the word and getting more clients onboarded!",
+          "date": "2026-12-22T14:29:40.245Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "great stuff!! now we can really make full-full funnel personalisation &amp; ab testing of it",
+          "date": "2026-12-22T14:41:13.045Z",
+          "images": []
+        }
+      ],
+      "content": "[Nikolai Proskurin]: *A/B tests in Retention Messaging* :apple::test_tube:\n\nHey team! Long awaited A/B tests in Retention Messaging are now live! Clients can now test which cancel-screen message saves more subscribers: which format performs better, which text resonates better with users, or which offer optimises the saved revenue.\n\nSome details:\n• To start a test, pick an audience, add 2 to 4 messages as variants, and set how subscribers split between them\n• A variant can also be “no message”, to see what the audience adds at all; if a user gets it, they will be moved to the next audience instead\n• Results show saved users, save rate and saved revenue for each variant, with the chance that it’s the best, so clients know when to stop the test and keep the winner\n\n\n[Mike Gorokhov]: <@U034A27SVHC> <@U07J9LKBQ5U> you know where we should have it :wink:\n\n[Yurii Kleimenov]: Congrats!!! This one is HUUUGE <!subteam^S03KC9S1QMC> <!subteam^S07BZPQDBUJ> <@U0ASX4X3CKZ> <@U05QELDHUUX>\n\n[Daniel Ridny]: Damn cool, thanks guys for this one delivered! :hands:\nSpreading the word and getting more clients onboarded!\n\n[Maxim Borisik]: great stuff!! now we can really make full-full funnel personalisation &amp; ab testing of it",
+      "matchingReplies": [
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "great stuff!! now we can really make full-full funnel personalisation &amp; ab testing of it",
+          "date": "2026-12-22T14:41:13.045Z",
+          "images": []
+        }
+      ],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CUYN3391S/image.png"
+      ]
+    },
     {
       "id": "1797896459.802309",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1797896459802309",
@@ -32,9 +92,44 @@
           "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
           "date": "2026-12-21T23:42:38.369Z",
           "images": []
+        },
+        {
+          "userId": "U0BB5T65SF6",
+          "userName": "Kamil Lotfullin",
+          "text": "brilliant!",
+          "date": "2026-12-22T08:23:03.178Z",
+          "images": []
+        },
+        {
+          "userId": "U090T4UNBUK",
+          "userName": "Stanislav Mayorov",
+          "text": "Hi! <@U08QUJMN0UV> does this need CLI/skill update to use?\n&gt; 1. In Flow Builder, hover over a screen in the *Screens* panel, open the *⋮* menu and choose *Copy name*.\n&gt; 2. In your app, pass that name as `screen_name` in `startPayload` when you call `getFlowConfiguration`.\n",
+          "date": "2026-12-22T08:42:58.762Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<@U090T4UNBUK> The skill MR is awaiting approval. I think we’ll merge it today.",
+          "date": "2026-12-22T08:45:53.959Z",
+          "images": []
+        },
+        {
+          "userId": "U08QUJMN0UV",
+          "userName": "Elina Andreeva",
+          "text": "yep, working on it right now",
+          "date": "2026-12-22T08:46:13.660Z",
+          "images": []
+        },
+        {
+          "userId": "U090T4UNBUK",
+          "userName": "Stanislav Mayorov",
+          "text": "thank you",
+          "date": "2026-12-22T08:48:19.737Z",
+          "images": []
         }
       ],
-      "content": "[Ekaterina Surmilo]: *Open a flow on any screen*\nFlows no longer have to start from the first screen. Your app can now choose which screen to open: just pass the screen name, and the flow opens there.\n\n*When it’s useful*\n:dart: *Go straight to the right screen.* A user taps an upgrade banner and lands on your plans screen, skipping the intro.\n:leftwards_arrow_with_hook: *Continue onboarding.* A user left halfway through? Bring them back to the screen where they stopped.\n\n*Good to know*\n• *Answers aren’t restored.* The flow opens on the screen you choose, but quiz answers and variables start from their initial values.\n• *SDK version.* You need 4.8.0 or later. Older versions always open the first screen.\n• *Unknown screen name.* If the name isn’t found, the flow opens on the first screen.\n• *Analytics.* A flow view is counted only on the first screen. If a flow often opens on a later one, its conversion may look higher than it really is. We’ll change this logic in one of the upcoming releases.\n:book: Docs: <https://adapty.io/docs/flow-start-screen|adapty.io/docs/flow-start-screen>\n\n[Ekaterina Surmilo]: *How to set it up*\n1. In Flow Builder, hover over a screen in the *Screens* panel, open the *⋮* menu and choose *Copy name*.\n2. In your app, pass that name as `screen_name` in `startPayload` when you call `getFlowConfiguration`.\nTo continue onboarding, your app also needs to know where the user stopped. Turn on *Flow settings → Send screen shown events*, and the app will get an `adapty_screen_shown` action with the screen name each time a screen shows. Save the latest name and pass it the next time you load the flow.\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+      "content": "[Ekaterina Surmilo]: *Open a flow on any screen*\nFlows no longer have to start from the first screen. Your app can now choose which screen to open: just pass the screen name, and the flow opens there.\n\n*When it’s useful*\n:dart: *Go straight to the right screen.* A user taps an upgrade banner and lands on your plans screen, skipping the intro.\n:leftwards_arrow_with_hook: *Continue onboarding.* A user left halfway through? Bring them back to the screen where they stopped.\n\n*Good to know*\n• *Answers aren’t restored.* The flow opens on the screen you choose, but quiz answers and variables start from their initial values.\n• *SDK version.* You need 4.8.0 or later. Older versions always open the first screen.\n• *Unknown screen name.* If the name isn’t found, the flow opens on the first screen.\n• *Analytics.* A flow view is counted only on the first screen. If a flow often opens on a later one, its conversion may look higher than it really is. We’ll change this logic in one of the upcoming releases.\n:book: Docs: <https://adapty.io/docs/flow-start-screen|adapty.io/docs/flow-start-screen>\n\n[Ekaterina Surmilo]: *How to set it up*\n1. In Flow Builder, hover over a screen in the *Screens* panel, open the *⋮* menu and choose *Copy name*.\n2. In your app, pass that name as `screen_name` in `startPayload` when you call `getFlowConfiguration`.\nTo continue onboarding, your app also needs to know where the user stopped. Turn on *Flow settings → Send screen shown events*, and the app will get an `adapty_screen_shown` action with the screen name each time a screen shows. Save the latest name and pass it the next time you load the flow.\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>\n\n[Kamil Lotfullin]: brilliant!\n\n[Stanislav Mayorov]: Hi! <@U08QUJMN0UV> does this need CLI/skill update to use?\n&gt; 1. In Flow Builder, hover over a screen in the *Screens* panel, open the *⋮* menu and choose *Copy name*.\n&gt; 2. In your app, pass that name as `screen_name` in `startPayload` when you call `getFlowConfiguration`.\n\n\n[Ekaterina Surmilo]: <@U090T4UNBUK> The skill MR is awaiting approval. I think we’ll merge it today.\n\n[Elina Andreeva]: yep, working on it right now\n\n[Stanislav Mayorov]: thank you",
       "matchingReplies": [],
       "hasTeamMention": true,
       "images": [
@@ -1207,49 +1302,6 @@
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CL297DF99/cleanshot_2026-11-23_at_17.11.58_2x.png",
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2CL2TPV/image.png"
-      ]
-    },
-    {
-      "id": "1795169364.768979",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795169364768979",
-      "name": "*Flows can now react to purchase and restore results.* Purchase and Restore Purchases actions have outcome sections: _Wh",
-      "message": "*Flows can now react to purchase and restore results.* Purchase and Restore Purchases actions have outcome sections: _When succeeded_, _When failed_, _When cancelled by user_, _When pending_, _When restore completed_ and _When restore failed_. Use them to open a thank-you screen, show an alert or close the flow based on what actually happened.\nLimitations: Web Payment purchases have no outcomes, and in observer mode the SDK reports Pending on iOS and Succeeded on Android whatever the real result.",
-      "releaseDate": "2026-11-20",
-      "thread": [
-        {
-          "userId": "U033TEH5HSA",
-          "userName": "Dmitry Bastrikin",
-          "text": "*Flows can now react to purchase and restore results.* Purchase and Restore Purchases actions have outcome sections: _When succeeded_, _When failed_, _When cancelled by user_, _When pending_, _When restore completed_ and _When restore failed_. Use them to open a thank-you screen, show an alert or close the flow based on what actually happened.\nLimitations: Web Payment purchases have no outcomes, and in observer mode the SDK reports Pending on iOS and Succeeded on Android whatever the real result.",
-          "date": "2026-11-20T10:09:24.768Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CKHEMBE78/01-purchase-outcomes.png",
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDQMLUE4/02-restore-outcomes.png",
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDQN5UJC/03-navigate-before-result-warning.png"
-          ]
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> hey team!\nImpala for sure wanted it, but i do remember others as well\n\nsimply speaking - now we can easily put the paywall inside of the onboarding and it won’t “break” and stop",
-          "date": "2026-11-20T14:29:34.033Z",
-          "images": []
-        }
-      ],
-      "content": "[Dmitry Bastrikin]: *Flows can now react to purchase and restore results.* Purchase and Restore Purchases actions have outcome sections: _When succeeded_, _When failed_, _When cancelled by user_, _When pending_, _When restore completed_ and _When restore failed_. Use them to open a thank-you screen, show an alert or close the flow based on what actually happened.\nLimitations: Web Payment purchases have no outcomes, and in observer mode the SDK reports Pending on iOS and Succeeded on Android whatever the real result.\n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> hey team!\nImpala for sure wanted it, but i do remember others as well\n\nsimply speaking - now we can easily put the paywall inside of the onboarding and it won’t “break” and stop",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> hey team!\nImpala for sure wanted it, but i do remember others as well\n\nsimply speaking - now we can easily put the paywall inside of the onboarding and it won’t “break” and stop",
-          "date": "2026-11-20T14:29:34.033Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CKHEMBE78/01-purchase-outcomes.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDQMLUE4/02-restore-outcomes.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDQN5UJC/03-navigate-before-result-warning.png"
       ]
     }
   ]
