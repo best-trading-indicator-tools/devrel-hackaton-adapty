@@ -1,7 +1,103 @@
 {
-  "syncedAt": "2026-12-23T00:23:18.953Z",
+  "syncedAt": "2026-12-24T00:26:35.166Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1798049875.714339",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1798049875714339",
+      "name": "_Flow Builder: screen names in screen view events_ _(small improvement)_",
+      "message": "_Flow Builder: screen names in screen view events_ _(small improvement)_\n\nWhen clients send flow events to Amplitude or Mixpanel, screens showed up only as codes like `scr_oAPBHPa7`, so they had to keep a code-to-name table by hand to read the funnel. A client asked us about it. Now clients see screens by the names they gave them in the builder.\n\nHow it works: every `flow_screen_showed` event now carries `screen_name` (the screen name from the Screens panel) next to `instanceId`. No SDK update is needed: the flow only has to be published again, because older published versions send the event without `screen_name`. The name comes whether “Send screen shown events” is on or off.\n:book: Docs: <https://adapty.io/docs/flow-analytics-ids#read-screen-names%7Cadapty.io/docs/flow-analytics-ids|https://adapty.io/docs/flow-analytics-ids#read-screen-names|adapty.io/docs/flow-analytics-ids>",
+      "releaseDate": "2026-12-23",
+      "thread": [
+        {
+          "userId": "U08JY3U9S7P",
+          "userName": "Lera Eroshevich",
+          "text": "_Flow Builder: screen names in screen view events_ _(small improvement)_\n\nWhen clients send flow events to Amplitude or Mixpanel, screens showed up only as codes like `scr_oAPBHPa7`, so they had to keep a code-to-name table by hand to read the funnel. A client asked us about it. Now clients see screens by the names they gave them in the builder.\n\nHow it works: every `flow_screen_showed` event now carries `screen_name` (the screen name from the Screens panel) next to `instanceId`. No SDK update is needed: the flow only has to be published again, because older published versions send the event without `screen_name`. The name comes whether “Send screen shown events” is on or off.\n:book: Docs: <https://adapty.io/docs/flow-analytics-ids#read-screen-names%7Cadapty.io/docs/flow-analytics-ids|https://adapty.io/docs/flow-analytics-ids#read-screen-names|adapty.io/docs/flow-analytics-ids>",
+          "date": "2026-12-23T18:17:55.714Z",
+          "images": []
+        },
+        {
+          "userId": "U08JY3U9S7P",
+          "userName": "Lera Eroshevich",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+          "date": "2026-12-23T18:20:05.489Z",
+          "images": []
+        }
+      ],
+      "content": "[Lera Eroshevich]: _Flow Builder: screen names in screen view events_ _(small improvement)_\n\nWhen clients send flow events to Amplitude or Mixpanel, screens showed up only as codes like `scr_oAPBHPa7`, so they had to keep a code-to-name table by hand to read the funnel. A client asked us about it. Now clients see screens by the names they gave them in the builder.\n\nHow it works: every `flow_screen_showed` event now carries `screen_name` (the screen name from the Screens panel) next to `instanceId`. No SDK update is needed: the flow only has to be published again, because older published versions send the event without `screen_name`. The name comes whether “Send screen shown events” is on or off.\n:book: Docs: <https://adapty.io/docs/flow-analytics-ids#read-screen-names%7Cadapty.io/docs/flow-analytics-ids|https://adapty.io/docs/flow-analytics-ids#read-screen-names|adapty.io/docs/flow-analytics-ids>\n\n[Lera Eroshevich]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ>",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": []
+    },
+    {
+      "id": "1798036488.652139",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1798036488652139",
+      "name": "*Open a flow with your app’s values already in place*",
+      "message": "*Open a flow with your app’s values already in place*\n\nYour app can now pass values to a flow when it opens it. The opening screen shows them right away, with no flash of the initial value.\n\n*When it’s useful*\n• *Personalize the opening screen.* Greet users by name or show their goal as soon as the flow opens.\n• *Open any screen with its values.* Pass a screen name together with the values, and the flow opens on that screen with the right content. \n•  *React to what your app already knows.* Pass a value such as registration status, and the opening screen’s *On app value* triggers run once after the screen appears.\n*Good to know*\n• *Flow version.* If you published your flow before this release, publish it again to use start values. Otherwise, it opens with the initial values.\n• *SDK version.* You need Adapty SDK 4.8.0 or later \n• *Older SDKs.* The flow opens with the initial values. Messages your app sends to an open flow work as before.\n:book: Docs: <https://adapty.io/docs/flow-app-values#pass-values-when-the-flow-opens|adapty.io/docs/flow-app-values#…>",
+      "releaseDate": "2026-12-23",
+      "thread": [
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "*Open a flow with your app’s values already in place*\n\nYour app can now pass values to a flow when it opens it. The opening screen shows them right away, with no flash of the initial value.\n\n*When it’s useful*\n• *Personalize the opening screen.* Greet users by name or show their goal as soon as the flow opens.\n• *Open any screen with its values.* Pass a screen name together with the values, and the flow opens on that screen with the right content. \n•  *React to what your app already knows.* Pass a value such as registration status, and the opening screen’s *On app value* triggers run once after the screen appears.\n*Good to know*\n• *Flow version.* If you published your flow before this release, publish it again to use start values. Otherwise, it opens with the initial values.\n• *SDK version.* You need Adapty SDK 4.8.0 or later \n• *Older SDKs.* The flow opens with the initial values. Messages your app sends to an open flow work as before.\n:book: Docs: <https://adapty.io/docs/flow-app-values#pass-values-when-the-flow-opens|adapty.io/docs/flow-app-values#…>",
+          "date": "2026-12-23T14:34:48.652Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "*How to set it up*\n1. In Flow Builder, create a variable, select *Set by the app* and publish the flow.\n2. In your app, pass the value under `variables` in `startPayload` when you load the flow. Use the variable’s full name. To open a specific screen, add `screen_name` next to `variables`:\n```startPayload: {\n  screen_name: \"Plans\",\n  variables: { user_name: \"Anna\" }\n}```\nThe syntax depends on your platform, see the docs.",
+          "date": "2026-12-23T14:35:05.498Z",
+          "images": []
+        },
+        {
+          "userId": "U08EVBTE69E",
+          "userName": "Maxim Borisik",
+          "text": "a visual pls! !!",
+          "date": "2026-12-23T14:35:29.897Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "Nothing visual to show on this one, sadly , there are no new settings in the builder. What’s new is on the app side: the client’s app can now pass values when the flow starts, so the first screen shows them right away.",
+          "date": "2026-12-23T14:38:58.117Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> \n",
+          "date": "2026-12-23T14:47:03.897Z",
+          "images": []
+        },
+        {
+          "userId": "U02GSCVUPHU",
+          "userName": "Murat Menzilci",
+          "text": "Team, unrelated to this update, but is it possible to enable RTL support for just one locale in a flow?",
+          "date": "2026-12-23T19:27:08.717Z",
+          "images": []
+        },
+        {
+          "userId": "U09UZ0GJYKE",
+          "userName": "Ekaterina Surmilo",
+          "text": "<@U02GSCVUPHU> You can't turn RTL on or off for a specific locale by hand right now: the input format has no such flag, If there's a request for this, we can create a task and implement it",
+          "date": "2026-12-23T19:36:33.014Z",
+          "images": []
+        },
+        {
+          "userId": "U02GSCVUPHU",
+          "userName": "Murat Menzilci",
+          "text": "I was trying it for my personal project and it could be a good feature. Thank you!",
+          "date": "2026-12-23T20:12:52.546Z",
+          "images": []
+        }
+      ],
+      "content": "[Ekaterina Surmilo]: *Open a flow with your app’s values already in place*\n\nYour app can now pass values to a flow when it opens it. The opening screen shows them right away, with no flash of the initial value.\n\n*When it’s useful*\n• *Personalize the opening screen.* Greet users by name or show their goal as soon as the flow opens.\n• *Open any screen with its values.* Pass a screen name together with the values, and the flow opens on that screen with the right content. \n•  *React to what your app already knows.* Pass a value such as registration status, and the opening screen’s *On app value* triggers run once after the screen appears.\n*Good to know*\n• *Flow version.* If you published your flow before this release, publish it again to use start values. Otherwise, it opens with the initial values.\n• *SDK version.* You need Adapty SDK 4.8.0 or later \n• *Older SDKs.* The flow opens with the initial values. Messages your app sends to an open flow work as before.\n:book: Docs: <https://adapty.io/docs/flow-app-values#pass-values-when-the-flow-opens|adapty.io/docs/flow-app-values#…>\n\n[Ekaterina Surmilo]: *How to set it up*\n1. In Flow Builder, create a variable, select *Set by the app* and publish the flow.\n2. In your app, pass the value under `variables` in `startPayload` when you load the flow. Use the variable’s full name. To open a specific screen, add `screen_name` next to `variables`:\n```startPayload: {\n  screen_name: \"Plans\",\n  variables: { user_name: \"Anna\" }\n}```\nThe syntax depends on your platform, see the docs.\n\n[Maxim Borisik]: a visual pls! !!\n\n[Ekaterina Surmilo]: Nothing visual to show on this one, sadly , there are no new settings in the builder. What’s new is on the app side: the client’s app can now pass values when the flow starts, so the first screen shows them right away.\n\n[Ekaterina Surmilo]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> \n\n\n[Murat Menzilci]: Team, unrelated to this update, but is it possible to enable RTL support for just one locale in a flow?\n\n[Ekaterina Surmilo]: <@U02GSCVUPHU> You can't turn RTL on or off for a specific locale by hand right now: the input format has no such flag, If there's a request for this, we can create a task and implement it\n\n[Murat Menzilci]: I was trying it for my personal project and it could be a good feature. Thank you!",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": []
+    },
     {
       "id": "1797948953.606609",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1797948953606609",
@@ -45,9 +141,36 @@
           "text": "great stuff!! now we can really make full-full funnel personalisation &amp; ab testing of it",
           "date": "2026-12-22T14:41:13.045Z",
           "images": []
+        },
+        {
+          "userId": "U0A266T9SJE",
+          "userName": "Melike Sezer",
+          "text": "Hey team, sharing some nice feedback from HubX on A/B tests in Retention Messaging. I announced the feature in their channel today:\n“Melike, great work to you all! I’ll try a test as soon as possible :heart_hands:”\n\nIn Turkish, Helin wrote “ellerinize sağlık” which literally means “health to your hands that prepared this”. We say it to thank people for something they made with care, so this one is for everyone who worked on the feature. Thank you!",
+          "date": "2026-12-23T12:00:22.045Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0D0JRWQCUQ/screenshot_2026-12-23_at_14.58.14.png"
+          ]
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "",
+          "date": "2026-12-23T12:02:24.404Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CV2GPV5RC/img_1199.png"
+          ]
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "",
+          "date": "2026-12-23T12:02:56.549Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0CUY95KLJF/img_1200.png"
+          ]
         }
       ],
-      "content": "[Nikolai Proskurin]: *A/B tests in Retention Messaging* :apple::test_tube:\n\nHey team! Long awaited A/B tests in Retention Messaging are now live! Clients can now test which cancel-screen message saves more subscribers: which format performs better, which text resonates better with users, or which offer optimises the saved revenue.\n\nSome details:\n• To start a test, pick an audience, add 2 to 4 messages as variants, and set how subscribers split between them\n• A variant can also be “no message”, to see what the audience adds at all; if a user gets it, they will be moved to the next audience instead\n• Results show saved users, save rate and saved revenue for each variant, with the chance that it’s the best, so clients know when to stop the test and keep the winner\n\n\n[Mike Gorokhov]: <@U034A27SVHC> <@U07J9LKBQ5U> you know where we should have it :wink:\n\n[Yurii Kleimenov]: Congrats!!! This one is HUUUGE <!subteam^S03KC9S1QMC> <!subteam^S07BZPQDBUJ> <@U0ASX4X3CKZ> <@U05QELDHUUX>\n\n[Daniel Ridny]: Damn cool, thanks guys for this one delivered! :hands:\nSpreading the word and getting more clients onboarded!\n\n[Maxim Borisik]: great stuff!! now we can really make full-full funnel personalisation &amp; ab testing of it",
+      "content": "[Nikolai Proskurin]: *A/B tests in Retention Messaging* :apple::test_tube:\n\nHey team! Long awaited A/B tests in Retention Messaging are now live! Clients can now test which cancel-screen message saves more subscribers: which format performs better, which text resonates better with users, or which offer optimises the saved revenue.\n\nSome details:\n• To start a test, pick an audience, add 2 to 4 messages as variants, and set how subscribers split between them\n• A variant can also be “no message”, to see what the audience adds at all; if a user gets it, they will be moved to the next audience instead\n• Results show saved users, save rate and saved revenue for each variant, with the chance that it’s the best, so clients know when to stop the test and keep the winner\n\n\n[Mike Gorokhov]: <@U034A27SVHC> <@U07J9LKBQ5U> you know where we should have it :wink:\n\n[Yurii Kleimenov]: Congrats!!! This one is HUUUGE <!subteam^S03KC9S1QMC> <!subteam^S07BZPQDBUJ> <@U0ASX4X3CKZ> <@U05QELDHUUX>\n\n[Daniel Ridny]: Damn cool, thanks guys for this one delivered! :hands:\nSpreading the word and getting more clients onboarded!\n\n[Maxim Borisik]: great stuff!! now we can really make full-full funnel personalisation &amp; ab testing of it\n\n[Melike Sezer]: Hey team, sharing some nice feedback from HubX on A/B tests in Retention Messaging. I announced the feature in their channel today:\n“Melike, great work to you all! I’ll try a test as soon as possible :heart_hands:”\n\nIn Turkish, Helin wrote “ellerinize sağlık” which literally means “health to your hands that prepared this”. We say it to thank people for something they made with care, so this one is for everyone who worked on the feature. Thank you!\n\n[Yurii Kleimenov]: \n\n[Yurii Kleimenov]: ",
       "matchingReplies": [
         {
           "userId": "U08EVBTE69E",
@@ -59,7 +182,10 @@
       ],
       "hasTeamMention": true,
       "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CUYN3391S/image.png"
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CUYN3391S/image.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0D0JRWQCUQ/screenshot_2026-12-23_at_14.58.14.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CV2GPV5RC/img_1199.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0CUY95KLJF/img_1200.png"
       ]
     },
     {
@@ -1051,257 +1177,6 @@
       "hasTeamMention": true,
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2LDNMN3/canvas-loader.png"
-      ]
-    },
-    {
-      "id": "1795458067.205269",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795458067205269",
-      "name": "Hey team!",
-      "message": "Hey team!\n\n:sparkles: _The new Adapty dashboard is live_\n\nWe’ve rebuilt the dashboard from scratch on our design system and rolled it out to all users, in both US and EU. It works with the same apps, data and settings as the current one, so nothing needs to move. Open it at <http://new-app.adapty.io|new-app.adapty.io>.\n\n_It’s not the 100% final version yet_, but it’s already better than what we had: technically, in languages (the interface is now available in English, Russian, Chinese, Spanish and Turkish) and in design. Some sections still need polishing, and we’ll keep improving them. Feedback is very welcome :pray:\n\n_How it works now:_\n• Users of the current dashboard see a one-time window inviting them to the new one, and the “Try new interface” strip on Overview stays as a permanent way in.\n• The current dashboard (<http://app.adapty.io|app.adapty.io>) is still the default. Nobody is switched over.\n• Anyone can go back to the current dashboard at any time.\n\n_Good to know:_\n• Still in the current dashboard for now: onboardings, Finance (the Finance link in the new dashboard opens it in a new tab) and promo sign-up pages.\n• We’ll switch everyone to the new dashboard by default once the look & feel is fully polished.\n\n_Please use it for your daily work_ and send anything that looks off: the page link, what you did and a screenshot.\n\nHuge thanks to <@U09AH7D2A4X> <@U09GNBR5ZNW> <@U0AKC1Y09R8> <@U08QUJMN0UV> <@U0A4F2RSMQQ> <@U9HDNS9S4> :purple_heart::adapty-diamonds:",
-      "releaseDate": "2026-11-23",
-      "thread": [
-        {
-          "userId": "U07PR2368G5",
-          "userName": "Alina Ermolaeva",
-          "text": "Hey team!\n\n:sparkles: _The new Adapty dashboard is live_\n\nWe’ve rebuilt the dashboard from scratch on our design system and rolled it out to all users, in both US and EU. It works with the same apps, data and settings as the current one, so nothing needs to move. Open it at <http://new-app.adapty.io|new-app.adapty.io>.\n\n_It’s not the 100% final version yet_, but it’s already better than what we had: technically, in languages (the interface is now available in English, Russian, Chinese, Spanish and Turkish) and in design. Some sections still need polishing, and we’ll keep improving them. Feedback is very welcome :pray:\n\n_How it works now:_\n• Users of the current dashboard see a one-time window inviting them to the new one, and the “Try new interface” strip on Overview stays as a permanent way in.\n• The current dashboard (<http://app.adapty.io|app.adapty.io>) is still the default. Nobody is switched over.\n• Anyone can go back to the current dashboard at any time.\n\n_Good to know:_\n• Still in the current dashboard for now: onboardings, Finance (the Finance link in the new dashboard opens it in a new tab) and promo sign-up pages.\n• We’ll switch everyone to the new dashboard by default once the look & feel is fully polished.\n\n_Please use it for your daily work_ and send anything that looks off: the page link, what you did and a screenshot.\n\nHuge thanks to <@U09AH7D2A4X> <@U09GNBR5ZNW> <@U0AKC1Y09R8> <@U08QUJMN0UV> <@U0A4F2RSMQQ> <@U9HDNS9S4> :purple_heart::adapty-diamonds:",
-          "date": "2026-11-23T18:21:07.205Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL7V0BEG6/image.png"
-          ]
-        },
-        {
-          "userId": "U03J8UXUDPF",
-          "userName": "Mykola Martynovets",
-          "text": "Great work, team!\n<@U07PR2368G5> I recommend reusing the compare menu from <https://app.adapty.io/asa/campaigns|Ads>, worth to check it",
-          "date": "2026-11-23T18:24:22.487Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL9NWJQ5Q/screenshot_2026-11-23_at_20.23.11.png",
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL9NZPNAW/screenshot_2026-11-23_at_20.23.33.png"
-          ]
-        },
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "such a colossal work from you! congrats! ",
-          "date": "2026-11-23T18:25:46.732Z",
-          "images": []
-        },
-        {
-          "userId": "U07PR2368G5",
-          "userName": "Alina Ermolaeva",
-          "text": "Thanks a lot!",
-          "date": "2026-11-23T18:26:37.935Z",
-          "images": []
-        },
-        {
-          "userId": "U9JU5J5RC",
-          "userName": "Vitaly Davydov",
-          "text": "is it a bug?",
-          "date": "2026-11-23T18:43:39.358Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDRH2M8C/image.png"
-          ]
-        },
-        {
-          "userId": "U07PR2368G5",
-          "userName": "Alina Ermolaeva",
-          "text": "Yes, I’ll fix it!",
-          "date": "2026-11-23T18:45:47.169Z",
-          "images": []
-        },
-        {
-          "userId": "U0AKC1Y09R8",
-          "userName": "Leonid Koliazin",
-          "text": "Great job Alina! :clap::skin-tone-3: ",
-          "date": "2026-11-23T18:46:43.261Z",
-          "images": []
-        },
-        {
-          "userId": "U03J8UXUDPF",
-          "userName": "Mykola Martynovets",
-          "text": "<@U07PR2368G5> I’ve looked everywhere but can’t find a dark theme :sweat_smile:",
-          "date": "2026-11-23T18:47:37.296Z",
-          "images": []
-        },
-        {
-          "userId": "U080G9FHV50",
-          "userName": "Mirazim Tolipov",
-          "text": "<@U03J8UXUDPF> I really needed an excuse to post this picture, thanks.",
-          "date": "2026-11-23T18:48:16.191Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDSU40UU/firefox_2026-11-23_23.36.49.png"
-          ]
-        },
-        {
-          "userId": "U03J8UXUDPF",
-          "userName": "Mykola Martynovets",
-          "text": "I want to post meme in subhub, help me",
-          "date": "2026-11-23T18:48:20.882Z",
-          "images": []
-        },
-        {
-          "userId": "U07PR2368G5",
-          "userName": "Alina Ermolaeva",
-          "text": "<@U03J8UXUDPF> It will be later:)",
-          "date": "2026-11-23T18:48:26.876Z",
-          "images": []
-        },
-        {
-          "userId": "U07FKBD6QDS",
-          "userName": "Daniel Ridny",
-          "text": "<@U07PR2368G5> kudos on the massive work you’ve put into this!\nSince we will inevitably get some of clients’ feedback on the new design, including both relevant suggestions and less realistic ideas, where would you prefer us to collect it so you can review and analyze everything?",
-          "date": "2026-11-24T09:05:15.703Z",
-          "images": []
-        },
-        {
-          "userId": "U07PR2368G5",
-          "userName": "Alina Ermolaeva",
-          "text": "We’ve opened <#C0CMBJR7ARW> for bugs and inconveniences in the new dashboard (<http://new-app.adapty.io|new-app.adapty.io>).\n\nIf something is broken, confusing or just annoying, post it there with a page link and a screenshot. Small things count too. We read everything and mark each post with :eyes: when we’re on it and :white_check_mark: when the fix is live.",
-          "date": "2026-11-24T10:32:32.177Z",
-          "images": []
-        },
-        {
-          "userId": "U07FKBD6QDS",
-          "userName": "Daniel Ridny",
-          "text": "<!subteam^S07BZPQDBUJ> fyi",
-          "date": "2026-11-24T10:37:40.003Z",
-          "images": []
-        },
-        {
-          "userId": "U0ACSQAKJA1",
-          "userName": "Nikolai Proskurin",
-          "text": "huge kudos to everyone involved! as a developer with little to no experience with frontend, it’s insane how easy it is now to create a stunning looking prototype after essentially a couple of prompts and an hour of agent’s time",
-          "date": "2026-11-26T10:16:44.832Z",
-          "images": []
-        }
-      ],
-      "content": "[Alina Ermolaeva]: Hey team!\n\n:sparkles: _The new Adapty dashboard is live_\n\nWe’ve rebuilt the dashboard from scratch on our design system and rolled it out to all users, in both US and EU. It works with the same apps, data and settings as the current one, so nothing needs to move. Open it at <http://new-app.adapty.io|new-app.adapty.io>.\n\n_It’s not the 100% final version yet_, but it’s already better than what we had: technically, in languages (the interface is now available in English, Russian, Chinese, Spanish and Turkish) and in design. Some sections still need polishing, and we’ll keep improving them. Feedback is very welcome :pray:\n\n_How it works now:_\n• Users of the current dashboard see a one-time window inviting them to the new one, and the “Try new interface” strip on Overview stays as a permanent way in.\n• The current dashboard (<http://app.adapty.io|app.adapty.io>) is still the default. Nobody is switched over.\n• Anyone can go back to the current dashboard at any time.\n\n_Good to know:_\n• Still in the current dashboard for now: onboardings, Finance (the Finance link in the new dashboard opens it in a new tab) and promo sign-up pages.\n• We’ll switch everyone to the new dashboard by default once the look & feel is fully polished.\n\n_Please use it for your daily work_ and send anything that looks off: the page link, what you did and a screenshot.\n\nHuge thanks to <@U09AH7D2A4X> <@U09GNBR5ZNW> <@U0AKC1Y09R8> <@U08QUJMN0UV> <@U0A4F2RSMQQ> <@U9HDNS9S4> :purple_heart::adapty-diamonds:\n\n[Mykola Martynovets]: Great work, team!\n<@U07PR2368G5> I recommend reusing the compare menu from <https://app.adapty.io/asa/campaigns|Ads>, worth to check it\n\n[Denis Dolbilin]: such a colossal work from you! congrats! \n\n[Alina Ermolaeva]: Thanks a lot!\n\n[Vitaly Davydov]: is it a bug?\n\n[Alina Ermolaeva]: Yes, I’ll fix it!\n\n[Leonid Koliazin]: Great job Alina! :clap::skin-tone-3: \n\n[Mykola Martynovets]: <@U07PR2368G5> I’ve looked everywhere but can’t find a dark theme :sweat_smile:\n\n[Mirazim Tolipov]: <@U03J8UXUDPF> I really needed an excuse to post this picture, thanks.\n\n[Mykola Martynovets]: I want to post meme in subhub, help me\n\n[Alina Ermolaeva]: <@U03J8UXUDPF> It will be later:)\n\n[Daniel Ridny]: <@U07PR2368G5> kudos on the massive work you’ve put into this!\nSince we will inevitably get some of clients’ feedback on the new design, including both relevant suggestions and less realistic ideas, where would you prefer us to collect it so you can review and analyze everything?\n\n[Alina Ermolaeva]: We’ve opened <#C0CMBJR7ARW> for bugs and inconveniences in the new dashboard (<http://new-app.adapty.io|new-app.adapty.io>).\n\nIf something is broken, confusing or just annoying, post it there with a page link and a screenshot. Small things count too. We read everything and mark each post with :eyes: when we’re on it and :white_check_mark: when the fix is live.\n\n[Daniel Ridny]: <!subteam^S07BZPQDBUJ> fyi\n\n[Nikolai Proskurin]: huge kudos to everyone involved! as a developer with little to no experience with frontend, it’s insane how easy it is now to create a stunning looking prototype after essentially a couple of prompts and an hour of agent’s time",
-      "matchingReplies": [
-        {
-          "userId": "U03J8UXUDPF",
-          "userName": "Mykola Martynovets",
-          "text": "Great work, team!\n<@U07PR2368G5> I recommend reusing the compare menu from <https://app.adapty.io/asa/campaigns|Ads>, worth to check it",
-          "date": "2026-11-23T18:24:22.487Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL9NWJQ5Q/screenshot_2026-11-23_at_20.23.11.png",
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL9NZPNAW/screenshot_2026-11-23_at_20.23.33.png"
-          ]
-        },
-        {
-          "userId": "U03J8UXUDPF",
-          "userName": "Mykola Martynovets",
-          "text": "<@U07PR2368G5> I’ve looked everywhere but can’t find a dark theme :sweat_smile:",
-          "date": "2026-11-23T18:47:37.296Z",
-          "images": []
-        }
-      ],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL7V0BEG6/image.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL9NWJQ5Q/screenshot_2026-11-23_at_20.23.11.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL9NZPNAW/screenshot_2026-11-23_at_20.23.33.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDRH2M8C/image.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CLDSU40UU/firefox_2026-11-23_23.36.49.png"
-      ]
-    },
-    {
-      "id": "1795435543.045109",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795435543045109",
-      "name": "Two cool updates I forgot to share last week:",
-      "message": "Two cool updates I forgot to share last week:\n• *You can now get the paywall type via CLI/MCP.* Say a client has moved one of their 100 apps to flows. They can now compare its performance against their legacy builder or custom paywalls, and decide with real data whether to move the other 99. Huge thanks to <@U07H1ESAH6K> for the idea!\n• *The growth-advisor skill now offers to set up scheduled health checks and live A/B test reviews*, with solid templates for both. It also offers to send the reports through any connector your agent has. Setup takes one word: when the agent offers a daily app health report in Slack, you say “yes” and it handles the rest. Superwall offers something similar in their UI, but it sits apart from your own agent setup ",
-      "releaseDate": "2026-11-23",
-      "thread": [
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "Two cool updates I forgot to share last week:\n• *You can now get the paywall type via CLI/MCP.* Say a client has moved one of their 100 apps to flows. They can now compare its performance against their legacy builder or custom paywalls, and decide with real data whether to move the other 99. Huge thanks to <@U07H1ESAH6K> for the idea!\n• *The growth-advisor skill now offers to set up scheduled health checks and live A/B test reviews*, with solid templates for both. It also offers to send the reports through any connector your agent has. Setup takes one word: when the agent offers a daily app health report in Slack, you say “yes” and it handles the rest. Superwall offers something similar in their UI, but it sits apart from your own agent setup ",
-          "date": "2026-11-23T12:05:43.045Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "i think 2nd update is way cooler than you described it!\nmaybe you have some visualisation of this beauity?",
-          "date": "2026-11-23T12:10:32.007Z",
-          "images": []
-        },
-        {
-          "userId": "U08QUJMN0UV",
-          "userName": "Elina Andreeva",
-          "text": "",
-          "date": "2026-11-23T12:30:53.491Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<@U07H1ESAH6K> i think smak wanted exactly this (check the video)",
-          "date": "2026-11-23T12:32:48.042Z",
-          "images": []
-        },
-        {
-          "userId": "U07H1ESAH6K",
-          "userName": "Sofia Pikuleva",
-          "text": "<!subteam^S07BZPQDBUJ> health checks are now available in our growth advisor skill <https://adapty.io/docs/export-analytics-with-ai#health-check>\n\nclients can schedule recurring checks <https://adapty.io/docs/growth-advisor-recurring-checks>",
-          "date": "2026-11-23T12:38:35.251Z",
-          "images": []
-        },
-        {
-          "userId": "U05QELDHUUX",
-          "userName": "Sergey Muratov",
-          "text": "Hey <@U08EVBTE69E> <@U08QUJMN0UV>!\n\nSo I’ve been collecting stuff on growth-advisor, trying to understand the current state — as I’m going to be reworking this <https://adapty.io/autopilot/|adapty.io/autopilot>\n\nAs I understand it, the loop is now closed (<https://adapty.io/blog/ai-agent-mobile-app-monetization/|adapty.io/blog/ai-agent-mobile-app-monetization>):\n• the agent knows your data inside-out\n• can suggest A/B tests\n• can create flows/paywalls\n• can create pricing if needed\n• can launch them and watch them\nI’m not missing anything, right?",
-          "date": "2026-11-23T16:11:38.072Z",
-          "images": []
-        },
-        {
-          "userId": "U05QELDHUUX",
-          "userName": "Sergey Muratov",
-          "text": "If I’m not, then I guess we can update the “how it works” panel in Adapty’s product too — now it says that the agent can’t touch pricing.\n\nThanks for all the releases!",
-          "date": "2026-11-23T16:12:33.957Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL297DF99/cleanshot_2026-11-23_at_17.11.58_2x.png"
-          ]
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "thanks for your words! and yes, pricing can be managed as well!\n\ncouple of thoughts\n1. we injected lots of great logic in the growth-advisor skill - geo-pricing via pricing index, latest benchmarks, many concepts from our PS team, best practices and wins. so it really is a smart thing  \n2. the article from me above is my “answer” to SW keynote/manifest = <https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization|superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization>\n3. human in the loop part is something very new to the market (see screen)\n    a. so everything you digged with our agent = can be added to the backlog of yours, meaning the ideas can be saved/shared between members. it’s something i want to tell the market better \n4. i think the whole growth advisor thing/idea = is the future of adapty. \n    a. because our tools; our expertise and AI-readiness = brings us (and apps) to the best future. i do pitch it on all events and will continue doing so. because i do believe that’s where the market goes \n    b. what i mean = maybe we even should push it to the main asap\n5. guy from tradingview said that he liked our AI advisor idea a lot = meaning he found current autopilot landing and liked it. and yes, he said that he wants to use adapty just for it and our data (we refused ofc)",
-          "date": "2026-11-23T16:27:33.511Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2CL2TPV/image.png"
-          ]
-        }
-      ],
-      "content": "[Elina Andreeva]: Two cool updates I forgot to share last week:\n• *You can now get the paywall type via CLI/MCP.* Say a client has moved one of their 100 apps to flows. They can now compare its performance against their legacy builder or custom paywalls, and decide with real data whether to move the other 99. Huge thanks to <@U07H1ESAH6K> for the idea!\n• *The growth-advisor skill now offers to set up scheduled health checks and live A/B test reviews*, with solid templates for both. It also offers to send the reports through any connector your agent has. Setup takes one word: when the agent offers a daily app health report in Slack, you say “yes” and it handles the rest. Superwall offers something similar in their UI, but it sits apart from your own agent setup \n\n[Maxim Borisik]: i think 2nd update is way cooler than you described it!\nmaybe you have some visualisation of this beauity?\n\n[Elina Andreeva]: \n\n[Maxim Borisik]: <@U07H1ESAH6K> i think smak wanted exactly this (check the video)\n\n[Sofia Pikuleva]: <!subteam^S07BZPQDBUJ> health checks are now available in our growth advisor skill <https://adapty.io/docs/export-analytics-with-ai#health-check>\n\nclients can schedule recurring checks <https://adapty.io/docs/growth-advisor-recurring-checks>\n\n[Sergey Muratov]: Hey <@U08EVBTE69E> <@U08QUJMN0UV>!\n\nSo I’ve been collecting stuff on growth-advisor, trying to understand the current state — as I’m going to be reworking this <https://adapty.io/autopilot/|adapty.io/autopilot>\n\nAs I understand it, the loop is now closed (<https://adapty.io/blog/ai-agent-mobile-app-monetization/|adapty.io/blog/ai-agent-mobile-app-monetization>):\n• the agent knows your data inside-out\n• can suggest A/B tests\n• can create flows/paywalls\n• can create pricing if needed\n• can launch them and watch them\nI’m not missing anything, right?\n\n[Sergey Muratov]: If I’m not, then I guess we can update the “how it works” panel in Adapty’s product too — now it says that the agent can’t touch pricing.\n\nThanks for all the releases!\n\n[Maxim Borisik]: thanks for your words! and yes, pricing can be managed as well!\n\ncouple of thoughts\n1. we injected lots of great logic in the growth-advisor skill - geo-pricing via pricing index, latest benchmarks, many concepts from our PS team, best practices and wins. so it really is a smart thing  \n2. the article from me above is my “answer” to SW keynote/manifest = <https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization|superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization>\n3. human in the loop part is something very new to the market (see screen)\n    a. so everything you digged with our agent = can be added to the backlog of yours, meaning the ideas can be saved/shared between members. it’s something i want to tell the market better \n4. i think the whole growth advisor thing/idea = is the future of adapty. \n    a. because our tools; our expertise and AI-readiness = brings us (and apps) to the best future. i do pitch it on all events and will continue doing so. because i do believe that’s where the market goes \n    b. what i mean = maybe we even should push it to the main asap\n5. guy from tradingview said that he liked our AI advisor idea a lot = meaning he found current autopilot landing and liked it. and yes, he said that he wants to use adapty just for it and our data (we refused ofc)",
-      "matchingReplies": [
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "i think 2nd update is way cooler than you described it!\nmaybe you have some visualisation of this beauity?",
-          "date": "2026-11-23T12:10:32.007Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<@U07H1ESAH6K> i think smak wanted exactly this (check the video)",
-          "date": "2026-11-23T12:32:48.042Z",
-          "images": []
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "thanks for your words! and yes, pricing can be managed as well!\n\ncouple of thoughts\n1. we injected lots of great logic in the growth-advisor skill - geo-pricing via pricing index, latest benchmarks, many concepts from our PS team, best practices and wins. so it really is a smart thing  \n2. the article from me above is my “answer” to SW keynote/manifest = <https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization|superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization>\n3. human in the loop part is something very new to the market (see screen)\n    a. so everything you digged with our agent = can be added to the backlog of yours, meaning the ideas can be saved/shared between members. it’s something i want to tell the market better \n4. i think the whole growth advisor thing/idea = is the future of adapty. \n    a. because our tools; our expertise and AI-readiness = brings us (and apps) to the best future. i do pitch it on all events and will continue doing so. because i do believe that’s where the market goes \n    b. what i mean = maybe we even should push it to the main asap\n5. guy from tradingview said that he liked our AI advisor idea a lot = meaning he found current autopilot landing and liked it. and yes, he said that he wants to use adapty just for it and our data (we refused ofc)",
-          "date": "2026-11-23T16:27:33.511Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2CL2TPV/image.png"
-          ]
-        }
-      ],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL297DF99/cleanshot_2026-11-23_at_17.11.58_2x.png",
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2CL2TPV/image.png"
       ]
     }
   ]
