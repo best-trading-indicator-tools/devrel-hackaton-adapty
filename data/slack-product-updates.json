@@ -1,7 +1,40 @@
 {
-  "syncedAt": "2026-12-30T00:23:48.649Z",
+  "syncedAt": "2026-12-31T00:23:35.035Z",
   "channel": "#product-release",
   "entries": [
+    {
+      "id": "1798540760.458019",
+      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1798540760458019",
+      "name": "*Retention Messaging in the CLI and MCP: message report, audiences and A/B tests* :apple::bar_chart:",
+      "message": "*Retention Messaging in the CLI and MCP: message report, audiences and A/B tests* :apple::bar_chart:\n\nHey team! One last RM update for this year, this time for the CLI and MCP.\n\n:test_tube: *Audiences and A/B tests*: now supported the same as in the dashboard\n:new: *Detailed reports*: shown, saved users, save rate and saved revenue of the messages for a period, split by message, product, country and day, as a table or CSV for a spreadsheet\n\n:warning: *Known limitations:* the start of a report period must be no older than 6 months (will be improved). One app per report. Rate limits apply, check the docs.\n\nAvailable in Adapty CLI 0.58.0 and Adapty MCP, for every app with Retention Messaging set up.\nDocs: <https://adapty.io/docs/developer-cli-retention-messaging>",
+      "releaseDate": "2026-12-29",
+      "thread": [
+        {
+          "userId": "U0ACSQAKJA1",
+          "userName": "Nikolai Proskurin",
+          "text": "*Retention Messaging in the CLI and MCP: message report, audiences and A/B tests* :apple::bar_chart:\n\nHey team! One last RM update for this year, this time for the CLI and MCP.\n\n:test_tube: *Audiences and A/B tests*: now supported the same as in the dashboard\n:new: *Detailed reports*: shown, saved users, save rate and saved revenue of the messages for a period, split by message, product, country and day, as a table or CSV for a spreadsheet\n\n:warning: *Known limitations:* the start of a report period must be no older than 6 months (will be improved). One app per report. Rate limits apply, check the docs.\n\nAvailable in Adapty CLI 0.58.0 and Adapty MCP, for every app with Retention Messaging set up.\nDocs: <https://adapty.io/docs/developer-cli-retention-messaging>",
+          "date": "2026-12-29T10:39:20.458Z",
+          "images": [
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0D0N8N976X/image.png",
+            "https://files.slack.com/files-pri/T9HDDB78Q-F0D0N8NCLPM/image.png"
+          ]
+        },
+        {
+          "userId": "U07J9LKBQ5U",
+          "userName": "Yurii Kleimenov",
+          "text": "<!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> This can replace the Adapty Health report you’re currently sending to some of our clients in Slack. Please encourage them to use MCP/CLI for their analytics exports.",
+          "date": "2026-12-30T10:59:11.727Z",
+          "images": []
+        }
+      ],
+      "content": "[Nikolai Proskurin]: *Retention Messaging in the CLI and MCP: message report, audiences and A/B tests* :apple::bar_chart:\n\nHey team! One last RM update for this year, this time for the CLI and MCP.\n\n:test_tube: *Audiences and A/B tests*: now supported the same as in the dashboard\n:new: *Detailed reports*: shown, saved users, save rate and saved revenue of the messages for a period, split by message, product, country and day, as a table or CSV for a spreadsheet\n\n:warning: *Known limitations:* the start of a report period must be no older than 6 months (will be improved). One app per report. Rate limits apply, check the docs.\n\nAvailable in Adapty CLI 0.58.0 and Adapty MCP, for every app with Retention Messaging set up.\nDocs: <https://adapty.io/docs/developer-cli-retention-messaging>\n\n[Yurii Kleimenov]: <!subteam^S03KM96DV0U> <!subteam^S07BZPQDBUJ> This can replace the Adapty Health report you’re currently sending to some of our clients in Slack. Please encourage them to use MCP/CLI for their analytics exports.",
+      "matchingReplies": [],
+      "hasTeamMention": true,
+      "images": [
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0D0N8N976X/image.png",
+        "https://files.slack.com/files-pri/T9HDDB78Q-F0D0N8NCLPM/image.png"
+      ]
+    },
     {
       "id": "1798049875.714339",
       "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1798049875714339",
@@ -1146,37 +1179,6 @@
       "hasTeamMention": true,
       "images": [
         "https://files.slack.com/files-pri/T9HDDB78Q-F0CLFNPFX29/image.png"
-      ]
-    },
-    {
-      "id": "1795522881.950279",
-      "slackUrl": "https://adapty-team.slack.com/archives/C04SY70QZ0T/p1795522881950279",
-      "name": "hi guys! another day another feature in builder!",
-      "message": "hi guys! another day another feature in builder!\n*loader: ring, percentage and a finish you can use* in flow builder\n• builder: select a loader and pick type linear or radial, thickness, show percentage and autostart; loaders and spinners get show after delay. add on load complete actions, start a loader from any button with the start loader action, show the live percentage in a text with `&lt;element id&gt;.progress`, and use `&lt;element id&gt;.isFinished` in conditions, for example keep next disabled until the analysis ends.\n• note: works on the current ios and android sdks, no app update needed; a published flow gets it on its next publish. \n<@U0903TFULQ3> Andrii fully developed this feature, I just helped him release it, so all the hype should go to him!",
-      "releaseDate": "2026-11-24",
-      "thread": [
-        {
-          "userId": "U0A4F2RSMQQ",
-          "userName": "Denis Dolbilin",
-          "text": "hi guys! another day another feature in builder!\n*loader: ring, percentage and a finish you can use* in flow builder\n• builder: select a loader and pick type linear or radial, thickness, show percentage and autostart; loaders and spinners get show after delay. add on load complete actions, start a loader from any button with the start loader action, show the live percentage in a text with `&lt;element id&gt;.progress`, and use `&lt;element id&gt;.isFinished` in conditions, for example keep next disabled until the analysis ends.\n• note: works on the current ios and android sdks, no app update needed; a published flow gets it on its next publish. \n<@U0903TFULQ3> Andrii fully developed this feature, I just helped him release it, so all the hype should go to him!",
-          "date": "2026-11-24T12:21:21.950Z",
-          "images": [
-            "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2LDNMN3/canvas-loader.png"
-          ]
-        },
-        {
-          "userId": "U08EVBTE69E",
-          "userName": "Maxim Borisik",
-          "text": "<!subteam^S07BZPQDBUJ> <@U0A266T9SJE> LFG!",
-          "date": "2026-11-24T12:24:15.072Z",
-          "images": []
-        }
-      ],
-      "content": "[Denis Dolbilin]: hi guys! another day another feature in builder!\n*loader: ring, percentage and a finish you can use* in flow builder\n• builder: select a loader and pick type linear or radial, thickness, show percentage and autostart; loaders and spinners get show after delay. add on load complete actions, start a loader from any button with the start loader action, show the live percentage in a text with `&lt;element id&gt;.progress`, and use `&lt;element id&gt;.isFinished` in conditions, for example keep next disabled until the analysis ends.\n• note: works on the current ios and android sdks, no app update needed; a published flow gets it on its next publish. \n<@U0903TFULQ3> Andrii fully developed this feature, I just helped him release it, so all the hype should go to him!\n\n[Maxim Borisik]: <!subteam^S07BZPQDBUJ> <@U0A266T9SJE> LFG!",
-      "matchingReplies": [],
-      "hasTeamMention": true,
-      "images": [
-        "https://files.slack.com/files-pri/T9HDDB78Q-F0CL2LDNMN3/canvas-loader.png"
       ]
     }
   ]
